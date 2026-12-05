@@ -226,3 +226,14 @@ tbody tr:last-child td { border-bottom: 0; }
   .season-tabs { width: 100%; }
   .score-chart .axis { font-size: 18px; }
 }
+
+/* Injury and team news */
+.status { display: inline-block; font: 700 10px/1 system-ui, sans-serif; letter-spacing: .04em; text-transform: uppercase;
+  padding: 3px 5px; border-radius: 4px; margin-left: 4px; vertical-align: 2px; cursor: help; }
+.status-bad { background: #C8322A; color: #fff; }
+.status-warn { background: #e0a100; color: #1a1300; }
+.status-good { background: #15803D; color: #fff; }
+.status-note { font-size: 12px; color: var(--muted); margin-left: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 22ch; }
+.news-line { font-size: 13px; color: var(--muted); margin: -8px 0 14px; }
+.profile-news { display: flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 14px; }
+.profile-news .status { margin-left: 0; vertical-align: 0; }

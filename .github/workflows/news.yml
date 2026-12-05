@@ -1,0 +1,50 @@
+name: Team news
+
+# Checks the AFL injury list and the named teams, then re-runs the weekly projections so
+# injured and unselected players drop out. Runs from February to September only.
+# Times are UTC; Adelaide is 9.5 hours ahead in winter and 10.5 hours ahead in summer.
+on:
+  schedule:
+    # Every day, late morning in Adelaide: injury list (updated each Tuesday) and late news.
+    - cron: "30 1 * 2-9 *"
+    # Wednesday and Thursday evenings, after teams are announced.
+    - cron: "45 7,9 * 3-9 3,4"
+    # Thursday to Sunday, every two hours through the afternoon and evening, for final teams.
+    - cron: "0 2-10/2 * 3-9 4,5,6,0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  news:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - name: Injury list and named teams
+        env:
+          FIELDSOURCE_CONTACT: ${{ secrets.FIELDSOURCE_CONTACT }}
+        run: fieldsource news
+      - name: Re-run the weekly projections
+        run: fieldsource project
+      - name: Commit if anything changed
+        run: |
+          git config user.name "fieldsource-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news data/projections
+          if git diff --cached --quiet; then
+            echo "No new team news"
+          else
+            git commit -m "Team news $(date -u +%Y-%m-%d\ %H:%M)"
+            git pull --rebase
+            git push
+          fi

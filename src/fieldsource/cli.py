@@ -1,4 +1,4 @@
-"""Command line entry point: `fieldsource update` and `fieldsource build-db`."""
+"""Command line entry point: `fieldsource update`, `news`, `project`, `rankings` and more."""
 from __future__ import annotations
 
 import argparse
@@ -18,6 +18,8 @@ def main(argv: list[str] | None = None) -> None:
     up.add_argument("--fixture-seasons", type=int, nargs="+", default=[year, year + 1])
     up.add_argument("--limit", type=int, help="fetch at most this many new matches per season (testing)")
 
+    sub.add_parser("news", help="injury list and named teams for the next round -> data/news/")
+
     sub.add_parser("build-db", help="load data/ CSVs into data/fieldsource.db (SQLite)")
 
     pr = sub.add_parser("project", help="weekly projected scores for a round (default: the next one)")
@@ -36,6 +38,8 @@ def main(argv: list[str] | None = None) -> None:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     if args.command == "update":
         pipeline.run(args.stats_seasons, args.fixture_seasons, args.limit)
+    elif args.command == "news":
+        print(weekly.write_news())
     elif args.command == "build-db":
         print(pipeline.build_sqlite())
     elif args.command == "project":

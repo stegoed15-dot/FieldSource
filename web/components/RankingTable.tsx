@@ -92,7 +92,8 @@ export default function RankingTable({ rows, columns, tierKey, trendLegend, show
                     <td className="num rank-col">{pos === "All" ? r.rank : r[`rank_${pos}`]}</td>
                     <td>
                       <PlayerCell id={r.player_id} given={r.given_name} surname={r.surname} team={r.team} positions={r.positions}
-                        trend={r.trend} trendNote={r.trend_note} opponent={showOpponent ? r.opponent : undefined} />
+                        trend={r.status === "out" || r.status === "emergency" ? null : r.trend} trendNote={r.trend_note} opponent={showOpponent ? r.opponent : undefined}
+                        status={r.status} statusDetail={r.status_detail} />
                     </td>
                     {columns.map((c) => (
                       <td key={c.key}

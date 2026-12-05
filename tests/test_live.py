@@ -35,3 +35,44 @@ def test_fantasy_player_list():
     print(players.head())
     print(players.positions.value_counts().head(10))
     assert len(players) > 500
+
+
+def test_afl_injury_list():
+    from fieldsource import news
+    s = session()
+    for url in news.INJURY_URLS:
+        resp = s.get(url, timeout=30)
+        print(url, resp.status_code, len(resp.text))
+        if resp.ok:
+            from bs4 import BeautifulSoup
+            soup = BeautifulSoup(resp.text, "html.parser")
+            print("tables:", len(soup.find_all("table")))
+            print("headings:", [h.get_text(" ", strip=True)[:50] for h in soup.find_all(["h1", "h2", "h3", "h4", "strong"])][:40])
+            print("img alts:", [i.get("alt") for i in soup.find_all("img") if i.get("alt")][:40])
+            first = soup.find("table")
+            if first is not None:
+                print(str(first)[:1500])
+    inj = news.fetch_injury_list(s)
+    print(inj.to_string(max_rows=60))
+    print(inj.club.value_counts(dropna=False), inj.updated.value_counts(dropna=False))
+    assert len(inj) > 0
+    assert inj.club.notna().all()
+    assert inj.updated.notna().all()
+
+
+def test_afl_named_teams_one_match():
+    import json
+
+    from fieldsource import news
+    from fieldsource.http import get_json
+    s = session()
+    matches = afl.fetch_matches(SEASON, s)
+    match = matches[matches.status == "CONCLUDED"].iloc[-1].to_dict()
+    payload = get_json(s, news.ROSTER_URL.format(match=match["match_id"]),
+                       headers={"x-media-mis-token": afl.token(s)})
+    print(json.dumps(payload)[:3000])
+    lu = news.parse_roster(payload, match)
+    print(lu.to_string(max_rows=60))
+    print(lu.position.value_counts())
+    assert lu.groupby("team").size().ge(23).all()
+    assert lu.player_id.str.startswith("CD_I").all()

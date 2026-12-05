@@ -7,15 +7,17 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import backtest, draft, pipeline
+from . import backtest, draft, news, pipeline
 from . import fantasy as fantasy_lists
 from .players import link_fantasy
-from .projections import Weights, prepare, project_round
+from .projections import Weights, prepare, project_round, rank
 
 log = logging.getLogger(__name__)
 WEIGHTS_FILE = Path("data/model/weekly_weights.json")
+NEWS_DIR = Path("data/news")
 OUTPUT_COLUMNS = ["rank", "given_name", "surname", "team", "opponent", "positions", "proj", "low", "high",
-                  "rank_DEF", "rank_MID", "rank_RUC", "rank_FWD", "season_avg", "season_n", "matchup"]
+                  "rank_DEF", "rank_MID", "rank_RUC", "rank_FWD", "season_avg", "season_n", "matchup",
+                  "status", "status_detail"]
 
 
 # Squiggle team name -> AFL website team name
@@ -80,10 +82,74 @@ def write_projection(season: int | None = None, rnd: int | None = None) -> Path:
         squad = on_list.player_id
         current_team = on_list.set_index("player_id").current_team.dropna()
     proj = project_round(df, matches, season, rnd, saved_weights(), squad, current_team)
+    status = saved_status(season, rnd)
+    proj = rank(news.apply_status(proj, status))
+    if not status.empty:
+        log.info("team news: %s", status.status.value_counts().to_dict())
     out = Path(f"data/projections/{season}_round_{rnd:02d}.csv")
     out.parent.mkdir(parents=True, exist_ok=True)
     proj[OUTPUT_COLUMNS].round(1).to_csv(out, index_label="player_id")
     log.info("projected %d players for %d round %d", len(proj), season, rnd)
+    return out
+
+
+def current_players(linked: pd.DataFrame | None) -> pd.DataFrame:
+    """Every player with stats, at his current club where the Fantasy list says he moved."""
+    stats = pipeline.load("player_stats").sort_values(["season", "round"])
+    p = stats.groupby("player_id").tail(1)[["player_id", "given_name", "surname", "team"]]
+    if linked is not None:
+        moved = p.player_id.map(linked.set_index("player_id").current_team)
+        p["team"] = moved.fillna(p.team)
+    return p
+
+
+def saved_status(season: int, rnd: int) -> pd.DataFrame:
+    path = NEWS_DIR / "status.csv"
+    if not path.exists():
+        return pd.DataFrame(columns=news.STATUS_COLUMNS)
+    st = pd.read_csv(path)
+    return st[(st.season == season) & (st["round"] == rnd)]
+
+
+def write_news() -> Path:
+    """Pull the injury list and any named teams for the next round; save each player's status."""
+    linked = linked_players()
+    matches = fixture()
+    season, rnd = pipeline.next_round(matches)
+    s = news.session()
+    NEWS_DIR.mkdir(parents=True, exist_ok=True)
+
+    inj_path = NEWS_DIR / "injuries.csv"
+    try:
+        injuries = news.fetch_injury_list(s)
+        injuries.to_csv(inj_path, index=False)
+        log.info("injury list: %d players, updated %s", len(injuries),
+                 sorted(injuries.updated.dropna().unique().tolist()))
+    except Exception as exc:  # keep the last good copy
+        log.warning("injury list unavailable (%s); using the saved copy", exc)
+        injuries = pd.read_csv(inj_path) if inj_path.exists() else pd.DataFrame(columns=news.INJURY_COLUMNS)
+
+    # AFL match ids exist once the AFL has published the season's fixture.
+    afl_matches = pipeline.load("matches")
+    if not afl_matches.empty:
+        afl_matches = afl_matches[(afl_matches.season == season) & (afl_matches["round"] == rnd)
+                                  & (afl_matches.status != "CONCLUDED")]
+    lineups = news.fetch_lineups(afl_matches, s) if not afl_matches.empty else \
+        pd.DataFrame(columns=news.LINEUP_COLUMNS)
+    lineups.to_csv(NEWS_DIR / "lineups.csv", index=False)
+    log.info("named teams for %d round %d: %d players across %d clubs", season, rnd, len(lineups),
+             lineups.team.nunique())
+
+    status = news.player_status(current_players(linked), injuries, lineups, season, rnd)
+    out = NEWS_DIR / "status.csv"
+    if out.exists():
+        old = pd.read_csv(out)
+        same = [c for c in news.STATUS_COLUMNS if c != "checked"]
+        if old[same].astype(str).equals(status[same].astype(str).reset_index(drop=True)):
+            log.info("no change in player news")
+            return out  # keep the old file (and its time) so nothing new is committed
+    status.to_csv(out, index=False)
+    log.info("player news for %d round %d: %s", season, rnd, status.status.value_counts().to_dict())
     return out
 
 

@@ -37,6 +37,10 @@ jobs:
           else
             fieldsource update
           fi
+      - name: Injury list and named teams
+        env:
+          FIELDSOURCE_CONTACT: ${{ secrets.FIELDSOURCE_CONTACT }}
+        run: fieldsource news
       - name: Project the next round
         run: fieldsource project
       - name: Pre-season redraft and keeper rankings
@@ -50,5 +54,6 @@ jobs:
             echo "No new data"
           else
             git commit -m "Update data $(date -u +%Y-%m-%d)"
+            git pull --rebase
             git push
           fi
