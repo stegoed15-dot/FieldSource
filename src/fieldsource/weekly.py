@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import backtest, draft, news, pipeline
+from . import backtest, draft, draft_backtest, news, pipeline
 from . import fantasy as fantasy_lists
 from .players import link_fantasy
 from .projections import Weights, prepare, project_round, rank
@@ -175,10 +175,84 @@ def run_backtest(seasons: list[int]) -> pd.DataFrame:
 DRAFT_COLUMNS = {
     "redraft": ["rank", "given_name", "surname", "team", "positions", "age", "proj_avg", "proj_games",
                 "total", "value", "rank_DEF", "rank_MID", "rank_RUC", "rank_FWD",
-                "last_season_avg", "last_season_games"],
+                "last_season_avg", "last_season_games", "draft_pick"],
     "keeper": ["rank", "given_name", "surname", "team", "positions", "age", "y1_avg", "y2_avg", "y3_avg",
-               "y4_avg", "y5_avg", "value", "rank_DEF", "rank_MID", "rank_RUC", "rank_FWD"],
+               "y4_avg", "y5_avg", "y1_games", "y3_games", "y5_games", "value",
+               "rank_DEF", "rank_MID", "rank_RUC", "rank_FWD", "draft_pick"],
 }
+DRAFT_DIR = Path("data/draft")
+
+
+def unplayed_players(linked: pd.DataFrame, season: int) -> pd.DataFrame:
+    """Players on a season's official position list who have no AFL games yet (new draftees
+    and players still waiting to debut), with draft pick where known.
+
+    Ids are the AFL's where the club lists know the player, otherwise NEW-<club>-<name>.
+    Draft picks come from the club lists, or data/draft/<year>.csv (pick, player, club) for
+    the draft just held."""
+    from .players import _norm
+
+    official = fantasy_lists.season_positions(season)
+    if official is None:
+        return pd.DataFrame(columns=["player_id", "given_name", "surname", "positions", "current_team",
+                                     "dob", "draft_year", "draft_pick", "draft_type"])
+    stats = pipeline.load("player_stats")
+    played = stats.drop_duplicates("player_id").copy()
+    played["key"] = played.given_name.map(_norm) + " " + played.surname.map(_norm)
+    off = official.copy()
+    off["key"] = off.name.map(_norm).replace(fantasy_lists.NAME_ALIASES)
+    alias_back = {v: k for k, v in fantasy_lists.NAME_ALIASES.items()}
+    have = set(played.key) | set(played.key.map(lambda k: alias_back.get(k, k)))
+    have |= set(linked.dropna(subset=["positions"]).player_id.map(
+        played.set_index("player_id").key).dropna())
+    new = off[~off.key.isin(have)].copy()
+
+    # club names on the official list -> AFL website names
+    clubs = {c: t for c, t in zip(*_club_names(official, linked, played))}
+    new["current_team"] = new.club.map(clubs).fillna(new.club)
+    parts = new.name.str.split(" ", n=1)
+    new["given_name"], new["surname"] = parts.str[0], parts.str[1].fillna("")
+
+    details = pipeline.load("player_details")
+    new["player_id"] = "NEW-" + new.club.str.replace(" ", "") + "-" + new.key.str.replace(" ", "-")
+    for col in ("dob", "draft_year", "draft_pick", "draft_type"):
+        new[col] = pd.NA
+    if not details.empty:
+        d = details.sort_values("season").drop_duplicates("player_id", keep="last").copy()
+        d["key"] = d.given_name.map(_norm) + " " + d.surname.map(_norm)
+        d = d[~d.key.duplicated(keep=False)].set_index("key")
+        hit = new.key.isin(d.index)
+        for col in ("player_id", "dob", "draft_year", "draft_pick", "draft_type"):
+            new.loc[hit, col] = new.loc[hit, "key"].map(d[col]).values
+    # The draft just held (data/draft/<year>.csv) wins over older club-list details: a player
+    # re-drafted keeps only his new pick. Matched by full name, or surname and club.
+    new["surname_club"] = new.surname.map(_norm) + "|" + new.club.map(_norm)
+    for path in sorted(DRAFT_DIR.glob("*.csv")):
+        year = int(path.stem)
+        pk = pd.read_csv(path)
+        pk["key"] = pk.player.map(_norm)
+        pk["surname_club"] = pk.player.str.split(" ", n=1).str[1].map(_norm) + "|" + pk.club.map(_norm)
+        by_name = pk.drop_duplicates("key").set_index("key").pick
+        by_sc = pk[~pk.surname_club.duplicated(keep=False)].set_index("surname_club").pick
+        pick = new.key.map(by_name).fillna(new.surname_club.map(by_sc))
+        hit = pick.notna()
+        new.loc[hit, "draft_year"] = year
+        new.loc[hit, "draft_pick"] = pick[hit]
+        new.loc[hit, "draft_type"] = "National Draft"
+    new.loc[new.draft_year.isna(), "draft_year"] = season - 1   # rookie-list signings
+    return new[["player_id", "given_name", "surname", "positions", "current_team",
+                "dob", "draft_year", "draft_pick", "draft_type"]].reset_index(drop=True)
+
+
+def _club_names(official: pd.DataFrame, linked: pd.DataFrame, played: pd.DataFrame):
+    """Pairs (official club name, AFL website club name), learned from players on both."""
+    from .players import _norm
+
+    lk = linked.dropna(subset=["current_team"]).merge(played[["player_id", "key"]], on="player_id")
+    off = official.assign(key=official.name.map(_norm))
+    both = off.merge(lk, on="key")
+    pairs = both.groupby("club").current_team.agg(lambda t: t.value_counts().index[0])
+    return list(pairs.index), list(pairs.values)
 
 
 def write_draft_rankings(season: int | None = None, league: draft.League = draft.League()) -> list[Path]:
@@ -187,7 +261,15 @@ def write_draft_rankings(season: int | None = None, league: draft.League = draft
         raise SystemExit("No AFL Fantasy player list in data/players yet; run `fieldsource update` first.")
     df, _ = load_prepared(linked)
     season = season or int(df.season.max()) + 1
-    red, keep, curve = draft.rankings(df, linked, season, league)
+    details = pipeline.load("player_details")
+    rookies = unplayed_players(linked, season)
+    rookies = rookies[~rookies.player_id.isin(linked.player_id)]
+    if len(rookies):
+        log.info("adding %d players with no AFL games yet (%d with a known draft pick)",
+                 len(rookies), rookies.draft_pick.notna().sum())
+    everyone = pd.concat([linked.assign(given_name=pd.NA, surname=pd.NA), rookies], ignore_index=True)
+    red, keep, models = draft.rankings(df, everyone, season, league,
+                                       details=details if not details.empty else None)
     out_dir = Path("data/rankings")
     out_dir.mkdir(parents=True, exist_ok=True)
     paths = []
@@ -195,6 +277,21 @@ def write_draft_rankings(season: int | None = None, league: draft.League = draft
         path = out_dir / f"{kind}_{season}.csv"
         frame[DRAFT_COLUMNS[kind]].round(1).to_csv(path, index_label="player_id")
         paths.append(path)
-    curve.round(2).to_csv(Path("data/model/age_curve.csv"), index_label="age")
+    draft.describe(models).to_csv(Path("data/model/draft_model.csv"), index=False)
     log.info("ranked %d players for %d (%d teams, lineup %s)", len(red), season, league.teams, league.starters)
     return paths
+
+
+def run_draft_backtest(seasons: list[int]) -> pd.DataFrame:
+    """Redraft for every season given, keeper for those with five later seasons of results."""
+    linked = linked_players()
+    df, _ = load_prepared(linked)
+    details = pipeline.load("player_details")
+    players = draft_backtest.history_players(df, linked, details)
+    last = int(df.season.max())
+    seasons = [s for s in seasons if s <= last]
+    red = draft_backtest.compare(df, players, details, seasons)
+    keep = draft_backtest.compare(df, players, details, [s for s in seasons if s + 4 <= last], keeper=True)
+    out = pd.concat([red, keep], ignore_index=True)
+    out.to_csv(Path("data/model/draft_backtest.csv"), index=False)
+    return out

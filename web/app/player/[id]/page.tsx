@@ -126,7 +126,7 @@ export default async function PlayerPage({ params }: Props) {
       {outlook.length > 0 && (
         <section className="panel">
           <h2>Keeper outlook</h2>
-          <p className="note">Projected average for each of the next five seasons, allowing for age.</p>
+          <p className="note">Projected average for each of the next five seasons, if he plays, allowing for age.</p>
           <div className="outlook">
             {outlook.map((o) => (
               <div key={o.season} className="outlook-col">

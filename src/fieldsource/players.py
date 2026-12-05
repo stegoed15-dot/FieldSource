@@ -19,7 +19,7 @@ def link_fantasy(stats: pd.DataFrame, fantasy: pd.DataFrame) -> pd.DataFrame:
     club for each fantasy squad_id is learned from the players whose names are unique.
     """
     latest = (stats.sort_values(["season", "round"])
-                   .groupby("player_id").tail(1)[["player_id", "given_name", "surname", "team"]])
+                   .groupby("player_id").tail(1)[["player_id", "given_name", "surname", "team", "season"]])
     latest["key"] = (latest.given_name.map(_norm) + " " + latest.surname.map(_norm)).str.strip()
     fp = fantasy.copy()
     fp["key"] = (fp.first_name.map(_norm) + " " + fp.last_name.map(_norm)).str.strip()
@@ -37,6 +37,11 @@ def link_fantasy(stats: pd.DataFrame, fantasy: pd.DataFrame) -> pd.DataFrame:
     dupes = fp[fp.key.duplicated(keep=False)]
     by_club = latest.merge(dupes, on=["key", "team"], how="inner")
     by_club["team_f"] = by_club["team"]
+    # Two players years apart can share a name (an older, retired Sam Butler): the Fantasy
+    # list means the one who played most recently.
+    by_name = by_name.sort_values("season")
+    older = by_name.fantasy_id.notna() & by_name.duplicated("fantasy_id", keep="last")
+    by_name.loc[older, ["fantasy_id", "positions", "dob", "team_f"]] = pd.NA
     out = by_name.set_index("player_id")
     for col in ("fantasy_id", "positions", "dob", "team_f"):
         out.loc[by_club.player_id, col] = by_club.set_index("player_id")[col]

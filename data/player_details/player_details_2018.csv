@@ -1,0 +1,809 @@
+season,team,player_id,given_name,surname,dob,draft_year,draft_type,draft_pick,debut_year,height_cm,afl_position,recruited_from
+2018,Adelaide Crows,CD_I1000839,Matthew,Signorello,1998-10-30,,,,,186,,
+2018,Adelaide Crows,CD_I1000908,Myles,Poholke,1998-07-10,2016,nationalDraft,44,2018,187,,Sorrento (Vic)/Dandenong U18
+2018,Adelaide Crows,CD_I1000932,Tom,Doedee,1997-03-01,2015,National Draft,17,2018,190,,"St Joseph's, Geel (Vic)/St Joseph's College, Geel (Vic)/Geel U18/Adelaide Crows"
+2018,Adelaide Crows,CD_I1000998,Lachlan,Murphy,1998-12-04,2017,rookieElevation,38,2018,178,,Diamond Ck (Vic)/Ivanhoe Gram (Vic)/Northern U18/Adel (SANFL)
+2018,Adelaide Crows,CD_I1005199,Elliott,Himmelberg,1998-06-04,2016,National Draft,51,2018,196,,Mt Gravatt (Qld)/Redland (NEAFL)
+2018,Adelaide Crows,CD_I240060,Eddie,Betts,1986-11-26,2004,preseason,3,2005,174,,Templestowe (Vic)/Calder U18/Carlton/Adelaide
+2018,Adelaide Crows,CD_I240370,Richard,Douglas,1987-02-06,2005,nationalDraft,16,2006,181,,Broadford (Vic)/Calder U18
+2018,Adelaide Crows,CD_I250362,David,Mackay,1988-07-25,2006,nationalDraft,48,2008,181,,Beverley Hills (Vic)/Trinity Grammar (Vic)/Oakleigh U18
+2018,Adelaide Crows,CD_I250417,Bryce,Gibbs,1989-03-15,2020,rookieElevation,1,2007,188,,Plympton (SA)/Glenelg (SANFL)/Carlton
+2018,Adelaide Crows,CD_I250557,Sam,Gibson,1986-05-27,2012,rookieElevation,76,2012,185,,C&apos;Gram (Vic)/Oak U18/Box Hill (VFL)/Haw Rks/Box Hill (VFL)/N Melb
+2018,Adelaide Crows,CD_I270215,Kyle,Cheney,1989-08-25,2007,nationalDraft,53,2009,186,,Warrack Eagles (Vic)/North Ballarat U18/Melbourne/Hawthorn
+2018,Adelaide Crows,CD_I270296,Andy,Otten,1989-05-15,2007,nationalDraft,27,2008,192,,Whitefriars (Vic)/Oakleigh U18
+2018,Adelaide Crows,CD_I270811,Sam,Jacobs,1988-04-10,2009,rookieElevation,72,2009,202,,Ardrossan (SA)/Woodville-West Torrens (SANFL)/Carl/Adel
+2018,Adelaide Crows,CD_I270938,Tom,Lynch,1990-09-15,2008,nationalDraft,13,2010,193,,Beaumaris (Vic)/Haileybury Coll (Vic)/Sandr U18/St Kilda/Adel
+2018,Adelaide Crows,CD_I270963,Rory,Sloane,1990-03-17,2008,nationalDraft,44,2009,183,,Upwey-Tecoma (Vic)/Eastern U18
+2018,Adelaide Crows,CD_I280506,Taylor,Walker,1990-04-25,2007,Other,75,2009,192,,North Broken Hill (NSW)/NSW-ACT U18
+2018,Adelaide Crows,CD_I280934,Daniel,Talia,1991-10-02,2009,nationalDraft,13,2011,196,,Greenvale (Vic)/Assumption College (Vic)/Calder U18
+2018,Adelaide Crows,CD_I281091,Hugh,Greenwood,1992-03-06,,,,,191,,
+2018,Adelaide Crows,CD_I290228,Kyle,Hartigan,1991-11-07,2013,rookieElevation,76,2013,194,,Keilor (Vic)/Western U18/Werribee (VFL)/Adelaide
+2018,Adelaide Crows,CD_I290306,Curtly,Hampton,1993-03-10,2011,zone,,2012,185,,Pioneers (NT)/NT Thunder (NEAFL)/GWS Giants
+2018,Adelaide Crows,CD_I290797,Alex,Keath,1992-01-20,,,,,198,,
+2018,Adelaide Crows,CD_I291748,Brodie,Smith,1992-01-14,2010,nationalDraft,14,2011,194,,Henley (SA)/Woodville-West Torrens (SANFL)
+2018,Adelaide Crows,CD_I293193,Luke,Brown,1992-09-22,2011,other,,2012,181,,Tea Tree Gully (SA)/Norwood (SANFL)
+2018,Adelaide Crows,CD_I293222,Rory,Laird,1993-12-29,2013,Rookie Elevation,86,2013,178,,Kenilworth (SA)/West Adelaide (SANFL)
+2018,Adelaide Crows,CD_I293479,Cameron,Ellis-Yolmen,1993-01-28,2021,rookieElevation,14,2014,190,,Flinders Park (SA)/Woodville-West Torrens (SANFL)/Adelaide
+2018,Adelaide Crows,CD_I294307,Brad,Crouch,1994-01-14,2012,other,2,2013,186,,Beaufort (Vic)/North Ballarat U18/Adelaide
+2018,Adelaide Crows,CD_I294472,Rory,Atkins,1994-07-12,2012,nationalDraft,81,2015,185,,Maribyrnong Park (Vic)/Calder U18/Adelaide/Gold Coast SUNS
+2018,Adelaide Crows,CD_I294733,Paul,Seedsman,1992-01-22,2022,rookieElevation,21,2012,190,,Rowville (Vic)/Eastern U18/Collingwood
+2018,Adelaide Crows,CD_I294828,Josh,Jenkins,1989-02-08,2011,other,,2012,200,,Lake Boga (Vic)/Essendon List/Adelaide
+2018,Adelaide Crows,CD_I295103,Riley,Knight,1995-03-27,,,,,181,,
+2018,Adelaide Crows,CD_I295964,Patrick,Wilson,1994-12-11,,,,,190,,
+2018,Adelaide Crows,CD_I297255,Mitch,McGovern,1994-10-11,2014,National Draft,43,2016,190,,North Albany (WA)/Claremont (WAFL)/Adelaide
+2018,Adelaide Crows,CD_I297401,Matt,Crouch,1995-04-21,2013,nationalDraft,23,2014,181,,Beaufort (Vic)/North Ballarat U18
+2018,Adelaide Crows,CD_I297473,Jake,Kelly,1995-01-21,,,,,190,,
+2018,Adelaide Crows,CD_I297523,Reilly,O'Brien,1995-08-20,2016,Rookie Elevation,,2016,201,,Moonee Valley (Vic)/Calder U18
+2018,Adelaide Crows,CD_I298417,Ben,Davis,1997-05-19,,,,,187,,
+2018,Adelaide Crows,CD_I990882,Wayne,Milera,1997-09-14,2015,National Draft,11,2016,185,,Ingle Farm (SA)/Central District (SANFL)
+2018,Adelaide Crows,CD_I991945,Harry,Dear,1996-08-18,2014,nationalDraft,58,,197,,Beaumaris (Vic)/Sandringham U18
+2018,Adelaide Crows,CD_I992266,Ben,Jarman,1998-05-05,,,,,175,,
+2018,Adelaide Crows,CD_I992597,Paul,Hunter,1993-02-09,,,,,200,,
+2018,Adelaide Crows,CD_I997206,Andrew,McPherson,1999-06-20,,,,,186,,
+2018,Adelaide Crows,CD_I998106,Jordan,Gallucci,1998-05-04,,,,,182,,
+2018,Adelaide Crows,CD_I999331,Darcy,Fogarty,1999-09-25,2017,National Draft,12,2018,192,,Lucindale (SA)/Rostrevor College (SA)/Glenelg (SANFL)
+2018,Adelaide Crows,CD_I999335,Jackson,Edwards,1999-11-10,,,,,186,,
+2018,Brisbane Lions,CD_I1000978,Hugh,McCluggage,1998-03-03,2016,National Draft,3,2017,187,,South Warrnambool (Vic)/North Ballarat U18
+2018,Brisbane Lions,CD_I1002235,Cam,Rayner,1999-10-21,2017,National Draft,1,2018,187,,Hillside (Vic)/PEGS (Vic)/Western U18
+2018,Brisbane Lions,CD_I1002244,Toby,Wooller,1999-03-16,,,,,194,,
+2018,Brisbane Lions,CD_I1002312,Zac,Bailey,1999-09-23,2017,National Draft,15,2019,181,,Southern Dists (NT)/Prince Alfred College (SA)/Norwood (SANFL)
+2018,Brisbane Lions,CD_I1002347,Jack,Payne,1999-10-15,2017,National Draft,54,2018,196,,Noosa (Qld)/Brisbane (NEAFL)
+2018,Brisbane Lions,CD_I1002351,Connor,Ballenden,1999-03-29,,,,,200,,
+2018,Brisbane Lions,CD_I1002401,Brandon,Starcevich,1999-07-24,2017,National Draft,18,2018,188,,Mt Lawley-Inglewood (WA)/Trinity Coll (WA)/East Perth (WAFL)/Brisbane
+2018,Brisbane Lions,CD_I1004863,Mitchell,Hinge,1998-06-28,2020,Other,,2019,187,,Mundulla (SA)/Glenelg (SANFL)/Brisbane
+2018,Brisbane Lions,CD_I1005521,Oscar,McInerney,1994-07-10,,,,,205,,
+2018,Brisbane Lions,CD_I220047,Luke,Hodge,1984-06-15,2001,nationalDraft,1,2002,185,,Colac (Vic)/Geelong U18/Hawthorn
+2018,Brisbane Lions,CD_I261224,Dayne,Zorko,1989-02-09,2011,Other,,2013,175,,Surfers Paradise (Qld)/Broadbeach (Qld)
+2018,Brisbane Lions,CD_I271001,Dayne,Beams,1990-02-12,2008,nationalDraft,29,2009,187,,Southport (Qld)/Collingwood/Brisbane
+2018,Brisbane Lions,CD_I271072,Daniel,Rich,1990-06-07,2008,nationalDraft,7,2009,183,,Sorrento-Duncraig (WA)/Subiaco (WAFL)
+2018,Brisbane Lions,CD_I280763,Stefan,Martin,1986-11-17,2007,preseason,3,2008,198,,Old Haileybury (Vic)/Sandringham (VFL)/Melbourne/Brisbane
+2018,Brisbane Lions,CD_I280863,Ryan,Bastinac,1991-06-22,2009,nationalDraft,21,2010,186,,Rowville (Vic)/Dandenong U18/North Melbourne
+2018,Brisbane Lions,CD_I280918,Allen,Christensen,1991-05-19,2009,nationalDraft,40,2011,176,,Lara (Vic)/Geelong U18/Geelong
+2018,Brisbane Lions,CD_I281329,Rohan,Bewick,1989-10-10,2010,other,,2011,185,,Subiaco DFDC
+2018,Brisbane Lions,CD_I290311,Mitch,Robinson,1989-06-07,2008,nationalDraft,40,2009,184,,Lauderdale (Tas)/Tasmania U18/Tasmania (VFL)/Carlton
+2018,Brisbane Lions,CD_I290326,Matt,Eagles,1990-02-09,,,,,199,,
+2018,Brisbane Lions,CD_I290810,Jack,Frost,1992-02-25,2015,rookieElevation,,2013,195,,Ormond (Vic)/Williamstown (VFL)/Collingwood
+2018,Brisbane Lions,CD_I291548,Ryan,Lester,1992-08-26,2022,Rookie Elevation,15,2011,190,,Mulgrave (Vic)/Oakleigh U18
+2018,Brisbane Lions,CD_I291550,Josh,Walker,1992-11-12,2013,rookieElevation,54,2012,197,,Lara (Vic)/Geelong U18/Geelong/Brisbane
+2018,Brisbane Lions,CD_I292035,Claye,Beams,1991-09-01,2017,rookieElevation,1,2011,183,,Mudgeraba Saints (Qld)/Labrador (Qld)
+2018,Brisbane Lions,CD_I293603,Sam,Mayes,1994-05-20,2021,rookieElevation,30,2013,187,,Port Pirie (SA)/North Adelaide (SANFL)/Brisbane
+2018,Brisbane Lions,CD_I294618,Marco,Paparone,1994-09-03,2012,nationalDraft,23,2013,195,,Palmyra (WA)/East Fremantle (WAFL)
+2018,Brisbane Lions,CD_I294691,Tom,Bell,1991-06-13,2013,rookieElevation,94,2012,188,,Morningside (Qld)/Carlton
+2018,Brisbane Lions,CD_I296211,Lewis,Taylor,1995-02-17,,,,,174,,
+2018,Brisbane Lions,CD_I296214,Jake,Barrett,1995-11-08,2016,rookieElevation,2,2015,183,,Temora (NSW)/NSW-ACT U18/GWS Giants
+2018,Brisbane Lions,CD_I296269,Darcy,Gardiner,1995-09-22,2013,National Draft,22,2015,192,,Queenscliff (Vic)/St Joseph's College (Vic)/Geelong U18
+2018,Brisbane Lions,CD_I296270,Liam,Dawson,1996-01-23,,,,,189,,
+2018,Brisbane Lions,CD_I297258,Nicholas,Robertson,1995-06-03,,,,,190,,
+2018,Brisbane Lions,CD_I297406,Tom,Cutler,1995-02-20,,,,,192,,
+2018,Brisbane Lions,CD_I297504,Daniel,McStay,1995-06-24,2013,National Draft,25,2014,196,,Vermont (Vic)/Eastern U18/Brisbane
+2018,Brisbane Lions,CD_I990609,Charlie,Cameron,1994-07-05,2014,Rookie Elevation,,2014,180,,Newman Saints (WA)/Swan Districts (WAFL)/Adelaide
+2018,Brisbane Lions,CD_I992752,Archie,Smith,1995-07-19,,,,,201,,
+2018,Brisbane Lions,CD_I993828,Rhys,Mathieson,1997-01-10,,,,,186,,
+2018,Brisbane Lions,CD_I993836,Sam,Skinner,1997-06-29,,,,,198,,
+2018,Brisbane Lions,CD_I993946,Ben,Keays,1997-02-23,2019,Rookie Elevation,7,2016,185,,Morningside (Qld)/Redland (NEAFL)/Brisbane
+2018,Brisbane Lions,CD_I993953,Eric,Hipwood,1997-09-13,2015,National Draft,14,2016,204,,Caloundra (Qld)/Aspley (NEAFL)
+2018,Brisbane Lions,CD_I994047,Cedric,Cox,1997-08-19,2016,nationalDraft,24,2017,183,,Halls Creek (WA)/Camperdown (Vic)/North Ballarat U18
+2018,Brisbane Lions,CD_I996059,Harris,Andrews,1996-12-11,2014,National Draft,61,2015,200,,Aspley (NEAFL)
+2018,Brisbane Lions,CD_I998105,Corey,Lyons,1998-05-31,,,,,182,,
+2018,Brisbane Lions,CD_I998128,Alex,Witherden,1998-09-10,2016,nationalDraft,23,2017,188,,"St Joseph's, Geel (Vic)/Geel College (Vic)/Geelong U18/Brisbane"
+2018,Brisbane Lions,CD_I998133,Jarrod,Berry,1998-02-05,2016,National Draft,17,2018,193,,Horsham Saints (Vic)/Ballarat Clarendon College (Vic)/North Ballarat U18
+2018,Brisbane Lions,CD_I998268,Jacob,Allison,1998-04-16,,,,,195,,
+2018,Brisbane Lions,CD_I999240,Cian,Hanley,1996-03-14,2017,other,,,185,,County Mao (Ireland)
+2018,Collingwood,CD_I1000960,Max,Lynch,1998-09-12,,,,,199,,
+2018,Collingwood,CD_I1001448,Rupert,Wills,1993-05-20,2015,nationalDraft,63,2016,192,,Old Scotch (Vic)/Collingwood (VFL)
+2018,Collingwood,CD_I1002240,Jaidyn,Stephenson,1999-01-15,,,,,189,,
+2018,Collingwood,CD_I1002770,Callum,Brown,1998-04-27,,,,,178,,
+2018,Collingwood,CD_I1003029,Brayden,Sier,1997-12-12,,,,,191,,
+2018,Collingwood,CD_I1003620,Sam,Murray,1997-09-02,,,,,187,,
+2018,Collingwood,CD_I1005013,Flynn,Appleby,1999-01-21,,,,,187,,
+2018,Collingwood,CD_I1005054,Josh,Daicos,1998-11-26,2016,Father/Son,57,2017,178,,Greythorn (Vic)/Bulleen-Templestowe (Vic)/Oakleigh U18
+2018,Collingwood,CD_I1005107,Nathan,Murphy,1999-12-15,,,,,192,,
+2018,Collingwood,CD_I1008171,Tyler,Brown,1999-12-09,,,,,188,,
+2018,Collingwood,CD_I1010841,Jack,Madgen,1993-08-23,,,,,192,,
+2018,Collingwood,CD_I230232,Daniel,Wells,1985-02-03,2002,nationalDraft,2,2003,181,,Kwinana (WA)/Peel Thunder (WAFL)/North Melbourne
+2018,Collingwood,CD_I240232,Ben,Reid,1989-04-29,2006,nationalDraft,8,2007,196,,Wangaratta Rovers (Vic)/Murray U18
+2018,Collingwood,CD_I250290,Travis,Varcoe,1988-04-10,2005,nationalDraft,15,2007,180,,Smithfield (SA)/Central District (SANFL)/Geelong
+2018,Collingwood,CD_I250548,Lynden,Dunn,1987-05-14,2004,nationalDraft,15,2006,192,,Moonee Valley (Vic)/Calder U18/Melbourne
+2018,Collingwood,CD_I260246,Tyson,Goldsack,1987-05-22,2020,rookieElevation,16,2007,193,,Pakenham (Vic)/Gippsland U18/Collingwood
+2018,Collingwood,CD_I260257,Scott,Pendlebury,1988-01-07,2005,National Draft,5,2006,191,,Sale (Vic)/Gippsland U18
+2018,Collingwood,CD_I270861,Levi,Greenwood,1989-02-19,2007,nationalDraft,32,2009,181,,North Whyalla (SA)/Port Adelaide (SANFL)/North Melb
+2018,Collingwood,CD_I280104,Jarryd,Blair,1990-04-14,2010,rookieElevation,91,2010,174,,Wonthaggi (Vic)/Gippsland U18
+2018,Collingwood,CD_I280416,Chris,Mayne,1988-11-02,2007,nationalDraft,40,2008,188,,Belmont (WA)/Perth (WAFL)/Fremantle
+2018,Collingwood,CD_I280965,Steele,Sidebottom,1991-01-02,2008,National Draft,11,2009,184,,Congupna (Vic)/Murray U18
+2018,Collingwood,CD_I290289,Josh,Thomas,1991-10-01,2015,rookieElevation,42,2013,178,,Redland (Qld)/Gold Coast U18
+2018,Collingwood,CD_I290821,Alex,Fasolo,1992-06-08,2010,nationalDraft,45,2011,179,,Attadale (WA)/East Fremantle (WAFL)/Collingwood
+2018,Collingwood,CD_I291313,Jeremy,Howe,1990-06-29,2010,National Draft,33,2011,190,,Dodges Ferry (Tas)/Hobart (Tas)/Melbourne
+2018,Collingwood,CD_I291720,Will,Hoskin-Elliott,1993-09-02,2011,nationalDraft,4,2012,186,,North Sunshine (Vic)/Western U18/GWS
+2018,Collingwood,CD_I291776,Taylor,Adams,1993-09-20,2011,National Draft,13,2012,181,,"St Joseph's Geel (Vic)/St Joseph's Coll, Geel (Vic)/Geel U18/GWS/Collingwood"
+2018,Collingwood,CD_I291790,Adam,Treloar,1993-03-09,2011,Other,,2012,185,,Noble Park (Vic)/Dandenong U18/GWS/Collingwood
+2018,Collingwood,CD_I291849,Brody,Mihocek,1993-02-04,2025,Rookie Trade,,2018,192,,Burnie (Tas)/Tas U18/Maribyrnong Pk (Vic)/Werribee (VFL)/Port Melbourne (VFL)/Collingwood
+2018,Collingwood,CD_I292048,Adam,Oxley,1992-11-01,2017,rookieElevation,33,2013,193,,Redland (NEAFL)
+2018,Collingwood,CD_I293035,Tim,Broomhead,1994-03-22,2012,nationalDraft,20,2014,182,,Port District (SA)/Port Adelaide (SANFL)
+2018,Collingwood,CD_I293801,Jamie,Elliott,1992-08-21,2011,Other,,2012,177,,Euroa (Vic)/Murray U18
+2018,Collingwood,CD_I293871,Jack,Crisp,1993-10-02,2012,Rookie Elevation,86,2012,190,,Myrtleford (Vic)/Murray U18/Brisbane
+2018,Collingwood,CD_I293957,Brodie,Grundy,1994-04-15,2012,National Draft,18,2013,202,,Unley (SA)/Sturt (SANFL)/Collingwood/Melbourne
+2018,Collingwood,CD_I294650,Josh,Smith,1994-01-02,,,,,181,,
+2018,Collingwood,CD_I295012,Matthew,Scharenberg,1995-09-18,2013,nationalDraft,6,2015,191,,PHOS Camden (SA)/Glenelg (SANFL)
+2018,Collingwood,CD_I295067,James,Aish,1995-11-08,2013,nationalDraft,7,2014,183,,Payneham Norwood Union (SA)/Norwood (SANFL)/BL/Coll
+2018,Collingwood,CD_I295444,Tom,Langdon,1994-06-09,2013,nationalDraft,65,2014,190,,Melbourne Grammar (Vic)/Old Melburnians (Vic)/Sandr U18
+2018,Collingwood,CD_I298288,Darcy,Moore,1996-01-25,2014,Father/Son,9,2015,203,,Kew Comets (Vic)/Carey Grammar (Vic)/Oakleigh U18
+2018,Collingwood,CD_I992010,Brayden,Maynard,1996-09-20,2014,National Draft,30,2015,189,,Hampton Rovers (Vic)/Sandringham U18
+2018,Collingwood,CD_I993796,Ben,Crocker,1997-12-19,,,,,188,,
+2018,Collingwood,CD_I994185,Jordan,De Goey,1996-03-15,2014,National Draft,5,2015,188,,Ashburton (Vic)/St Kevin's College (Vic)/Oakleigh U18
+2018,Collingwood,CD_I996487,Tom,Phillips,1996-05-07,,,,,187,,
+2018,Collingwood,CD_I998119,Sam,McLarty,1998-05-11,,,,,198,,
+2018,Collingwood,CD_I998647,Mason,Cox,1991-03-14,2017,Rookie Elevation,,2016,211,,Oklahoma State University (USA)/Collingwood
+2018,Collingwood,CD_I998797,Kayle,Kirby,1998-10-26,2016,nationalDraft,50,,182,,Tyntynder (Vic)/Bendigo U18
+2018,Gold Coast SUNS,CD_I1001573,Max,Spencer,1997-04-10,,,,,190,KEY_DEFENDER,
+2018,Gold Coast SUNS,CD_I1002328,Jacob,Heron,1999-10-12,,,,,184,MEDIUM_DEFENDER,
+2018,Gold Coast SUNS,CD_I1002331,Jacob,Dawson,1999-03-11,,,,,182,MIDFIELDER,
+2018,Gold Coast SUNS,CD_I1002350,Brayden,Crossley,1999-08-16,,,,,199,KEY_FORWARD,
+2018,Gold Coast SUNS,CD_I1006241,Connor,Nutting,1999-10-09,,,,,191,MEDIUM_DEFENDER,
+2018,Gold Coast SUNS,CD_I1007881,Wil,Powell,1999-08-26,2017,National Draft,19,2018,188,MEDIUM_FORWARD,Scarborough (WA)/Claremont (WAFL)
+2018,Gold Coast SUNS,CD_I1008199,Josh,Jaska,1998-02-26,2017,rookieElevation,2,,193,KEY_DEFENDER,Anglesea (Vic)/Geelong U18
+2018,Gold Coast SUNS,CD_I1008882,Charlie,Ballard,1999-07-23,2017,National Draft,42,2018,196,KEY_DEFENDER,Mitcham Hawks (SA)/Sacred Heart College (SA)/Sturt (SANFL)
+2018,Gold Coast SUNS,CD_I240254,Jarrod,Harbrow,1988-07-18,2007,rookieElevation,,2007,178,MEDIUM_DEFENDER,Cairns (Qld)/Mooroopna (Vic)/Murray U18/Western Bulldogs
+2018,Gold Coast SUNS,CD_I240712,Michael,Rischitelli,1986-01-08,2003,nationalDraft,61,2004,185,MEDIUM_DEFENDER,Keilor (Vic)/Western U18/Brisbane
+2018,Gold Coast SUNS,CD_I250111,Matt,Rosa,1986-11-23,2004,nationalDraft,29,2005,191,MIDFIELDER,Warracknabeal (Vic)/North Ballarat U18/West Coast
+2018,Gold Coast SUNS,CD_I270512,Pearce,Hanley,1988-11-15,2009,rookieElevation,95,2008,185,MEDIUM_DEFENDER,County Mayo (Ireland)/Brisbane
+2018,Gold Coast SUNS,CD_I281075,Rory,Thompson,1991-03-12,2010,zone,,2011,200,KEY_DEFENDER,Southport (Qld)
+2018,Gold Coast SUNS,CD_I281085,Steven,May,1992-01-10,2010,Zone,,2011,193,KEY_DEFENDER,Southern Districts (NT)/Melbourne Grammar (Vic)/NT U18/GCS
+2018,Gold Coast SUNS,CD_I290546,Aaron,Young,1992-12-06,2010,nationalDraft,36,2012,189,MEDIUM_FORWARD,Wantirna Sth (Vic)/Yarra Valley Gram (Vic)/Eastern U18/Pt Adel
+2018,Gold Coast SUNS,CD_I290815,Tom,Nicholls,1992-03-04,2010,other,,2011,203,RUCK,Cheltenham (Vic)/Sandringham U18
+2018,Gold Coast SUNS,CD_I290832,David,Swallow,1992-11-19,,,,,186,MIDFIELDER,
+2018,Gold Coast SUNS,CD_I291753,Sam,Day,1992-09-06,,,,,199,KEY_FORWARD,
+2018,Gold Coast SUNS,CD_I291975,Jarrod,Witts,1992-09-13,2011,Other,67,2013,209,RUCK,St Ives (NSW)/Sydney University (NSW)/Collingwood
+2018,Gold Coast SUNS,CD_I292026,Michael,Barlow,1987-12-18,2010,rookieElevation,87,2010,189,MIDFIELDER,Shepparton United (Vic)/Werribee (VFL)/Fremantle
+2018,Gold Coast SUNS,CD_I293716,Jarryd,Lyons,1992-07-22,2010,nationalDraft,61,2012,184,MIDFIELDER,St Peters (Vic)/Sandringham U18/Adelaide/Gold Coast
+2018,Gold Coast SUNS,CD_I293813,Tom,Lynch,1992-10-31,2010,National Draft,11,2011,199,KEY_FORWARD,Sorrento (Vic)/Dandenong U18/Gold Coast
+2018,Gold Coast SUNS,CD_I294013,Sean,Lemmens,1994-11-02,,,,,184,MEDIUM_FORWARD,
+2018,Gold Coast SUNS,CD_I294583,Jesse,Lonergan,1994-11-14,2012,nationalDraft,13,2013,185,MIDFIELDER,Launceston (Tas)
+2018,Gold Coast SUNS,CD_I294643,Alex,Sexton,1993-12-03,,,,,185,MEDIUM_FORWARD,
+2018,Gold Coast SUNS,CD_I296190,Jack,Martin,1995-01-29,2013,Other,1,2014,186,MIDFIELDER_FORWARD,Towns (WA)/Claremont (WAFL)/Gold Coast
+2018,Gold Coast SUNS,CD_I296209,Kade,Kolodjashnij,1995-08-09,2013,nationalDraft,5,2014,190,MEDIUM_DEFENDER,Prospect (Tas)/Launceston (Tas)/Gold Coast
+2018,Gold Coast SUNS,CD_I296284,Mackenzie,Willis,1995-07-08,,,,,182,MEDIUM_DEFENDER,
+2018,Gold Coast SUNS,CD_I296322,Jack,Leslie,1995-04-27,,,,,198,KEY_DEFENDER,
+2018,Gold Coast SUNS,CD_I296735,Aaron,Hall,1990-11-09,2011,preseason,7,2012,186,MIDFIELDER,Hobart (Tas)/Gold Coast
+2018,Gold Coast SUNS,CD_I297456,Nick,Holman,1995-05-29,2017,Rookie Elevation,19,2014,188,MEDIUM_FORWARD,Kyabram (Vic)/Murray U18/Carlton/Central District (SANFL)
+2018,Gold Coast SUNS,CD_I297729,Harrison,Wigg,1996-10-16,,,,,181,MEDIUM_DEFENDER,
+2018,Gold Coast SUNS,CD_I298272,Touk,Miller,1996-02-22,2014,National Draft,29,2015,178,MIDFIELDER,Maribyrnong Park (Vic)/St Kevin's College (Vic)/Calder U18
+2018,Gold Coast SUNS,CD_I298289,Peter,Wright,1996-09-08,2014,National Draft,8,2015,203,KEY_FORWARD,Moonee Valley (Vic)/Calder U18/Gold Coast
+2018,Gold Coast SUNS,CD_I298437,Callum,Ah Chee,1997-10-09,2015,National Draft,8,2016,182,MEDIUM_DEFENDER,Kelmscott (WA)/South Fremantle (WAFL)/Gold Coast/Brisbane
+2018,Gold Coast SUNS,CD_I298524,Lachie,Weller,1996-02-23,2014,National Draft,13,2015,182,MIDFIELDER,Southport (Qld)/Broadbeach (Qld)/Fremantle
+2018,Gold Coast SUNS,CD_I993799,Brayden,Fiorini,1997-08-22,2015,National Draft,20,2016,187,MIDFIELDER,Greensborough (Vic)/Northern U18/Gold Coast
+2018,Gold Coast SUNS,CD_I996064,Jesse,Joyce,1997-08-17,,,,,183,MEDIUM_DEFENDER,
+2018,Gold Coast SUNS,CD_I996464,Darcy,Macpherson,1997-10-29,,,,,175,MEDIUM_FORWARD,
+2018,Gold Coast SUNS,CD_I998114,Jack,Scrimshaw,1998-09-04,2016,National Draft,7,2017,194,MEDIUM_DEFENDER,Beaumaris (Vic)/Haileybury College (Vic)/Sandr U18/Gold Coast
+2018,Gold Coast SUNS,CD_I998129,Will,Brodie,1998-08-23,2016,National Draft,9,2017,190,MIDFIELDER,Shepparton (Vic)/Murray U18/Gold Coast/Fremantle
+2018,Gold Coast SUNS,CD_I998130,Ben,Ainsworth,1998-02-10,2016,National Draft,4,2017,178,MIDFIELDER_FORWARD,Morwell (Vic)/Gippsland U18/Gold Coast
+2018,Gold Coast SUNS,CD_I998257,Brad,Scheer,1998-08-31,,,,,184,MIDFIELDER_FORWARD,
+2018,Gold Coast SUNS,CD_I998260,Jack,Bowes,1998-01-26,2016,National Draft,10,2017,189,MIDFIELDER,Surfers Paradise (Qld)/Cairns Saints (Qld)/Gold Coast
+2018,Gold Coast SUNS,CD_I998511,Joshua,Schoenfeld,1997-07-03,2019,rookieElevation,1,2016,188,MIDFIELDER,Rockingham JFC /GCS
+2018,Carlton,CD_I1000953,Harry,McKay,1997-12-24,2015,National Draft,10,2017,200,,Warragul (Vic)/Gippsland U18
+2018,Carlton,CD_I1001028,Jack,Silvagni,1997-12-17,2015,Father/Son,53,2016,194,,Greythorn (Vic)/Xavier College (Vic)/Oakleigh U18/Carlton
+2018,Carlton,CD_I1001398,Matthew,Kennedy,1997-04-06,2015,National Draft,13,2016,188,,Collingullie-Glenfield Park (NSW)/NSW-ACT U18/GWS Giants/Carlton
+2018,Carlton,CD_I1002256,Paddy,Dow,1999-10-16,2017,National Draft,3,2018,184,,Swan Hill (Vic)/Geelong Grammar (Vic)/Bendigo U18/Carlton
+2018,Carlton,CD_I1002259,Lochie,O'Brien,1999-09-18,,,,,184,,
+2018,Carlton,CD_I1004767,Angus,Schumacher,1999-03-16,,,,,193,,
+2018,Carlton,CD_I1004912,Tom,De Koning,1999-07-16,2017,National Draft,30,2018,201,,Mt Martha (Vic)/Padua College (Vic)/Dandenong U18/Carlton
+2018,Carlton,CD_I1010840,Cillian,McDaid,1997-08-14,2017,other,,,186,,County Galway (Ireland)
+2018,Carlton,CD_I230202,Kade,Simpson,1984-05-05,2002,nationalDraft,45,2003,183,,Emerald (Vic)/Eastern U18
+2018,Carlton,CD_I240359,Dale,Thomas,1987-06-21,2005,nationalDraft,2,2006,185,,Drouin (Vic)/Gippsland U18/Collingwood
+2018,Carlton,CD_I250105,Marc,Murphy,1987-07-19,2005,nationalDraft,1,2006,180,,Beverley Hills (Vic)/Whitefriars College (Vic)/Oakleigh U18
+2018,Carlton,CD_I260278,Samuel,Rowe,1987-11-19,2011,nationalDraft,44,2013,199,,Nth Albury (NSW)/Murray U18/Syd Rks/Norwood (SANFL)/Carl
+2018,Carlton,CD_I261230,Matthew,Lobbe,1989-02-12,2007,nationalDraft,16,2010,200,,Monbulk (Vic)/Eastern U18/Port Adelaide
+2018,Carlton,CD_I261299,Matthew,Kreuzer,1989-05-13,2007,nationalDraft,1,2008,200,,Bundoora (Vic)/Northern U18
+2018,Carlton,CD_I261384,Matthew,Wright,1989-12-14,2011,rookieElevation,82,2011,178,,Walkerville (SA)/North Adelaide (SANFL)/Adelaide
+2018,Carlton,CD_I270146,Ed,Curnow,1989-11-07,2022,rookieElevation,10,2011,181,,Modewarre (Vic)/Geel College (Vic)/Geel U18/Adel Rks/Box Hill (VFL)
+2018,Carlton,CD_I271433,Alex,Silvagni,1987-09-29,2016,rookieElevation,23,2010,192,,Berwick (Vic)/Casey (VFL)/Fremantle
+2018,Carlton,CD_I281078,Liam,Jones,1991-02-24,,,,,198,,
+2018,Carlton,CD_I281124,Levi,Casboult,1990-03-15,2021,rookieElevation,3,2012,199,,Beaconsfield (Vic)/Dandenong U18/Carlton
+2018,Carlton,CD_I290540,Cameron,O'Shea,1992-03-13,2010,nationalDraft,52,2011,193,,Emerald (Vic)/Eastern U18/Port Adel/Northern Blues (VFL)
+2018,Carlton,CD_I290790,Matt,Shaw,1992-02-05,2017,rookieElevation,3,2011,187,,Chelsea (Vic)/Dandenong U18/Gold Coast
+2018,Carlton,CD_I291445,Aaron,Mullett,1992-02-23,2012,rookieElevation,91,2011,184,,Vermont (Vic)/Eastern U18/North Melbourne
+2018,Carlton,CD_I291544,Jed,Lamb,1992-10-19,2010,nationalDraft,21,2013,181,,Yarram (Vic)/Gippsland U18/Sydney/GWS Giants
+2018,Carlton,CD_I291806,Sam,Kerridge,1993-04-26,2011,nationalDraft,27,2012,187,,Mildura (Vic)/Bendigo U18/Adelaide
+2018,Carlton,CD_I294068,Andrew,Phillips,1991-07-03,2012,rookieElevation,97,2012,201,,Lauderdale (Tas)/Tasmania U18/GWS/Carlton
+2018,Carlton,CD_I294624,Lachie,Plowman,1994-09-11,2012,nationalDraft,3,2013,191,,Macedon (Vic)/Calder U18/GWS
+2018,Carlton,CD_I295445,Nick,Graham,1994-06-12,2012,nationalDraft,54,2013,182,,Traralgon-Tyers United (Vic)/Gippsland U18
+2018,Carlton,CD_I295518,Sam,Docherty,1993-10-17,2011,nationalDraft,12,2013,187,,Phillip Island (Vic)/Gippsland U18/Brisbane
+2018,Carlton,CD_I296439,Darcy,Lang,1995-11-21,,,,,184,,
+2018,Carlton,CD_I298302,Caleb,Marchbank,1996-12-07,,,,,193,,
+2018,Carlton,CD_I990423,Jarrod,Pickett,1996-08-18,2014,nationalDraft,4,2017,178,,Jandakot (WA)/South Fremantle (WAFL)/GWS Giants List
+2018,Carlton,CD_I990424,Jarrod,Garlett,1996-05-03,2014,nationalDraft,15,2015,181,,Bibra Lake (WA)/S Frem (WAFL)/Gold Coast/S Frem (WAFL)
+2018,Carlton,CD_I990704,Patrick,Cripps,1995-03-18,2013,National Draft,13,2014,195,,Northampton (WA)/East Fremantle (WAFL)
+2018,Carlton,CD_I992276,Kym,LeBois,1998-05-22,,,,,175,,
+2018,Carlton,CD_I993795,David,Cuningham,1997-03-30,,,,,186,,
+2018,Carlton,CD_I993832,Jacob,Weitering,1997-11-23,2015,National Draft,1,2016,195,,Mt Martha (Vic)/Peninsula Grammar (Vic)/Dandenong U18
+2018,Carlton,CD_I994539,Sam,Petrevski-Seton,1998-02-19,,,,,181,,
+2018,Carlton,CD_I995121,Ciaran,Byrne,1994-12-06,2016,rookieElevation,,2015,187,,County Louth (Ireland)
+2018,Carlton,CD_I996731,Charlie,Curnow,1997-02-03,2015,National Draft,12,2016,194,,Torquay (Vic)/Geelong U18/Carlton
+2018,Carlton,CD_I998100,Cam,Polson,1998-03-11,,,,,178,,
+2018,Carlton,CD_I998116,Patrick,Kerr,1998-07-31,,,,,196,,
+2018,Carlton,CD_I998167,Thomas,Williamson,1998-12-12,,,,,190,,
+2018,Carlton,CD_I998226,Harrison,Macreadie,1998-04-11,,,,,196,,
+2018,Carlton,CD_I998622,Jesse,Glass-McCasker,1997-01-03,,,,,198,,
+2018,Carlton,CD_I999827,Zac,Fisher,1998-06-15,2016,National Draft,27,2017,175,,York Roos (WA)/Guildford (WA)/Perth (WAFL)/Carlton
+2018,North Melbourne,CD_I1000905,Thomas,Murphy,1998-01-19,,,,,190,MEDIUM_DEFENDER,
+2018,North Melbourne,CD_I1001017,Nick,Larkey,1998-06-06,2016,National Draft,73,2017,198,KEY_FORWARD,Hawthorn Citizens (Vic)/Oakleigh U18
+2018,North Melbourne,CD_I1002143,Ben,McKay,1997-12-24,2015,National Draft,21,2017,202,KEY_DEFENDER,Warragul (Vic)/Gippsland U18/North Melbourne
+2018,North Melbourne,CD_I1002267,Luke,Davies-Uniacke,1999-06-08,2017,National Draft,4,2018,188,MIDFIELDER,Rye (Vic)/Haileybury College (Vic)/Dandenong U18
+2018,North Melbourne,CD_I1003113,Gordon,Narrier,1998-11-27,2017,rookieElevation,20,,184,MEDIUM_FORWARD,PSA
+2018,North Melbourne,CD_I1004965,Tristan,Xerri,1999-03-15,2017,National Draft,72,2020,202,KEY_FORWARD,Caroline Springs (Vic)/Western U18
+2018,North Melbourne,CD_I1005084,William,Walker,1999-03-30,,,,,187,MEDIUM_FORWARD,
+2018,North Melbourne,CD_I1008800,Tom,Jeffries,1999-03-15,2017,other,,,200,RUCK,Werribee (VFL)
+2018,North Melbourne,CD_I220110,Jarrad,Waite,1983-02-04,2001,fatherSon,46,2003,194,KEY_FORWARD,Benalla (Vic)/Murray U18/Carlton
+2018,North Melbourne,CD_I260227,Shaun,Higgins,1988-03-04,2005,nationalDraft,11,2006,184,MIDFIELDER,"Newtown &amp; Chilwell (Vic)/St Joseph&apos;s Coll, Geel (Vic)/Geel U18/WB/NM"
+2018,North Melbourne,CD_I270325,Robbie,Tarrant,1989-04-25,2007,nationalDraft,15,2010,196,KEY_DEFENDER,South Mildura (Vic)/Bendigo U18/North Melbourne
+2018,North Melbourne,CD_I271129,Todd,Goldstein,1988-07-01,2006,nationalDraft,37,2008,201,RUCK,Trinity Grammar (Vic)/Oakleigh U18/North Melbourne
+2018,North Melbourne,CD_I280864,Sam,Wright,1990-07-15,2008,nationalDraft,27,2009,188,MEDIUM_DEFENDER,Katamatite (Vic)/Murray U18
+2018,North Melbourne,CD_I280921,Ben,Cunnington,1991-06-30,2009,nationalDraft,5,2010,185,MIDFIELDER,Cobden (Vic)/Geelong U18
+2018,North Melbourne,CD_I280944,Jack,Ziebell,1991-02-28,2008,nationalDraft,9,2009,188,MEDIUM_FORWARD,Wodonga (Vic)/Murray U18
+2018,North Melbourne,CD_I281395,Scott D.,Thompson,1986-05-09,2007,nationalDraft,37,2008,193,KEY_DEFENDER,South Barwon (VIc)/Geelong (VFL)
+2018,North Melbourne,CD_I290194,Jamie,Macmillan,1991-09-23,2009,nationalDraft,37,2010,188,MEDIUM_DEFENDER,Camberwell (Vic)Scotch College (Vic)/Oakleigh U18
+2018,North Melbourne,CD_I290199,Majak,Daw,1991-03-11,2012,rookieElevation,103,2013,195,KEY_DEFENDER,Wyndham Vale (Vic)/Western U18/North Melbourne
+2018,North Melbourne,CD_I290787,Shaun,Atley,1992-09-13,2010,nationalDraft,17,2011,189,MEDIUM_FORWARD,Wodonga Raiders (Vic)/Murray U18
+2018,North Melbourne,CD_I290802,Ben,Jacobs,1992-01-09,2010,nationalDraft,16,2011,185,MIDFIELDER,East Brighton (Vic)/Brighton Grammar (Vic)/Sandr U18/Port Adel
+2018,North Melbourne,CD_I291861,Jed,Anderson,1994-02-02,2012,other,,2013,182,MIDFIELDER,Darwin (NT)/NT Thunder (NEAFL)/Hawthorn/North Melbourne
+2018,North Melbourne,CD_I291867,Ben,Brown,1992-11-20,,,,,200,KEY_FORWARD,
+2018,North Melbourne,CD_I294556,Nathan,Hrovat,1994-06-07,2012,nationalDraft,21,2013,175,MEDIUM_FORWARD,Mill Park (Vic)/Carey Grammar (Vic)/Northern U18/W Bulldogs
+2018,North Melbourne,CD_I295256,Marley,Williams,1993-07-22,2012,rookieElevation,94,2012,181,MEDIUM_DEFENDER,North Albany (WA)/Claremont (WAFL)/Collingwood
+2018,North Melbourne,CD_I295340,Mason,Wood,1993-09-13,2012,National Draft,41,2014,192,MEDIUM_FORWARD,Geelong Amateur (Vic)/Geelong College (Vic)/Geelong U18/NM
+2018,North Melbourne,CD_I296035,Trent,Dumont,1995-06-30,,,,,186,MIDFIELDER,
+2018,North Melbourne,CD_I296078,Taylor,Garner,1994-01-08,2012,nationalDraft,15,2013,187,MEDIUM_FORWARD,Rowville (Vic)/Dandenong U18
+2018,North Melbourne,CD_I296198,William,Hartung,1995-01-24,2013,nationalDraft,24,2014,177,MIDFIELDER,Mornington (Vic)/Dandenong U18/Hawthorn
+2018,North Melbourne,CD_I296355,Luke,McDonald,1995-02-09,2013,Father/Son,8,2014,189,MEDIUM_DEFENDER,Kew Comets (Vic)/Oakleigh U18/Werribee (VFL)
+2018,North Melbourne,CD_I297767,Sam,Durdin,1996-06-06,,,,,198,KEY_DEFENDER,
+2018,North Melbourne,CD_I298271,Paul,Ahern,1996-08-01,,,,,182,MIDFIELDER,
+2018,North Melbourne,CD_I298285,Daniel,Nielson,1996-05-09,,,,,194,KEY_DEFENDER,
+2018,North Melbourne,CD_I298287,Ed,Vickers-Willis,1996-03-28,2014,nationalDraft,36,2017,190,MEDIUM_DEFENDER,East Malvern (Vic)/Melbourne Grammar (Vic)/Sandringham U18
+2018,North Melbourne,CD_I298407,Mitchell,Hibberd,1996-09-23,,,,,192,MEDIUM_DEFENDER,
+2018,North Melbourne,CD_I992023,Alex,Morgan,1996-01-28,2015,nationalDraft,29,2018,182,MEDIUM_DEFENDER,Forest Hill (Vic)/Oakleigh U18/Essendon List
+2018,North Melbourne,CD_I992499,Kayne,Turner,1995-12-31,,,,,180,MEDIUM_FORWARD,
+2018,North Melbourne,CD_I992644,Braydon,Preuss,1995-06-16,,,,,206,RUCK,
+2018,North Melbourne,CD_I993998,Jy,Simpkin,1998-03-05,2016,National Draft,12,2017,183,MIDFIELDER_FORWARD,Mooroopna (Vic)/Scotch College (Vic)/Murray U18
+2018,North Melbourne,CD_I996442,Ryan,Clarke,1997-06-17,,,,,186,MEDIUM_DEFENDER,
+2018,North Melbourne,CD_I998111,Oscar,Junker,1998-01-23,2016,rookieElevation,28,,192,MEDIUM_FORWARD,Werribee Districts (Vic)/Western U18
+2018,North Melbourne,CD_I998261,Josh,Williams,1998-06-12,,,,,191,MIDFIELDER,
+2018,North Melbourne,CD_I998266,Declan,Watson,1998-09-17,,,,,194,KEY_DEFENDER,
+2018,North Melbourne,CD_I998327,Kyron,Hayden,1999-06-06,,,,,186,MIDFIELDER_FORWARD,
+2018,North Melbourne,CD_I998484,Cameron,Zurhaar,1998-05-22,2016,Rookie Elevation,11,2017,190,MEDIUM_FORWARD,Melville (WA)/East Fremantle (WAFL)
+2018,North Melbourne,CD_I999724,Declan,Mountford,1997-02-13,,,,,183,MEDIUM_FORWARD,
+2018,Port Adelaide,CD_I1000972,Willem,Drew,1998-10-01,2016,National Draft,33,2019,188,,Koroit (Vic)/North Ballarat U18
+2018,Port Adelaide,CD_I1002248,Sam,Hayes,1999-06-09,2017,nationalDraft,47,2022,205,,Ferntree Gully (Vic)/Eastern U18
+2018,Port Adelaide,CD_I1002253,Kane,Farrell,1999-03-17,2017,National Draft,51,2018,182,,Castlemaine (Vic)/Bendigo U18
+2018,Port Adelaide,CD_I1002392,Jake,Patmore,1999-01-29,,,,,183,,
+2018,Port Adelaide,CD_I1004998,Todd,Marshall,1998-10-08,2016,National Draft,16,2017,198,,Deniliquin Rams (NSW)/Murray U18
+2018,Port Adelaide,CD_I250267,Paddy,Ryder,1988-03-14,2005,nationalDraft,7,2006,197,,"Rovers, Geraldton (WA)/East Fremantle (WAFL)/Ess/PA"
+2018,Port Adelaide,CD_I250365,Travis,Boak,1988-08-01,2006,nationalDraft,5,2007,183,,Torquay (Vic)/Geelong U18
+2018,Port Adelaide,CD_I260750,Justin,Westhoff,1986-10-01,2006,nationalDraft,71,2007,199,,Tanunda (SA)/Central District (SANFL)
+2018,Port Adelaide,CD_I261396,Robbie,Gray,1988-03-30,2006,nationalDraft,55,2007,183,,East Burwood (Vic)/Oakleigh U18
+2018,Port Adelaide,CD_I261892,Hamish,Hartlett,1990-08-14,2008,nationalDraft,4,2009,185,,Edwardstown (SA)/West Adelaide (SANFL)
+2018,Port Adelaide,CD_I261909,Lindsay,Thomas,1988-02-29,2017,rookieElevation,12,2007,181,,Mallee Park (SA)/Port Adelaide (SANFL)/North Melbourne
+2018,Port Adelaide,CD_I261911,Brad,Ebert,1990-04-02,2007,nationalDraft,13,2008,189,,Henley (SA)/St Michael's College (SA)/Port Adel (SANFL)/WCE
+2018,Port Adelaide,CD_I270919,Tom,Rockliff,1990-02-22,2008,preseason,5,2009,185,,Benalla (Vic)/Murray U18/Brisbane
+2018,Port Adelaide,CD_I271078,Matthew,Broadbent,1990-08-01,2008,nationalDraft,38,2009,189,,Henley (SA)/Woodville-West Torrens (SANFL)
+2018,Port Adelaide,CD_I280608,Jack,Trengove,1991-09-02,2009,nationalDraft,2,2010,185,,Kybybolite (SA)/Sturt (SANFL)/Melbourne
+2018,Port Adelaide,CD_I280711,Charlie,Dixon,1990-09-23,2010,zone,,2011,200,,Redlynch (Qld)/Cairns (Qld)/Redland (Qld)/Gold Coast
+2018,Port Adelaide,CD_I280972,Jack,Watts,1991-03-26,2008,nationalDraft,1,2009,196,,East Sandr (Vic)/Brighton Grammar (Vic)/Sandr U18/Melbourne
+2018,Port Adelaide,CD_I280990,Steven,Motlop,1991-03-12,2008,nationalDraft,39,2010,183,,Wanderers (NT)/Geelong
+2018,Port Adelaide,CD_I290156,Jasper,Pittard,1991-04-01,2009,nationalDraft,16,2011,186,,Torquay (Vic)/Geelong U18/Port Adelaide
+2018,Port Adelaide,CD_I290527,Trent,McKenzie,1992-04-03,2010,other,,2011,191,,Williamstown Juniors (Vic)/Western U18/Gold Coast
+2018,Port Adelaide,CD_I290722,Sam,Gray,1992-02-01,,,,,175,,
+2018,Port Adelaide,CD_I290738,Jared,Polec,1992-10-12,2021,rookieElevation,1,2011,187,,Seaton Ramblers (SA)/W-W Torrens (SANFL)/Brisbane/P Adel
+2018,Port Adelaide,CD_I291962,Chad,Wingard,1993-07-29,2011,nationalDraft,6,2012,183,,Imperials (SA)/Sturt (SANFL)/Port Adelaide
+2018,Port Adelaide,CD_I291964,Jack,Hombsch,1993-03-07,2020,rookieElevation,20,2012,194,,Roxby Downs (SA)/Rostrevor Coll (SA)/Sturt (SANFL)/GWS/PA
+2018,Port Adelaide,CD_I292145,Tom,Jonas,1991-01-09,2012,rookieElevation,85,2011,188,,Rostrevor College (SA)/Norwood (SANFL)
+2018,Port Adelaide,CD_I293042,Jimmy,Toumpas,1994-01-02,2012,nationalDraft,4,2013,183,,Flinders Park (SA)/W&apos;ville-West Torrens (SANFL)/Melbourne
+2018,Port Adelaide,CD_I293208,Emmanuel,Irra,1994-03-25,2016,rookieElevation,,,183,,Sacred Heart College (SA)/South Adelaide (SANFL)
+2018,Port Adelaide,CD_I293987,Jarrod,Lienert,1994-08-05,,,,,195,,
+2018,Port Adelaide,CD_I294318,Ollie,Wines,1994-10-07,2012,National Draft,7,2013,187,,Echuca (Vic)/Bendigo U18
+2018,Port Adelaide,CD_I294504,Tom,Clurey,1994-03-23,2012,nationalDraft,29,2014,193,,Katamatite (Vic)/Murray U18
+2018,Port Adelaide,CD_I294604,Jake,Neade,1994-05-29,2012,other,,2013,174,,Elliott (NT)/East Point (Vic)/St Pat&apos;s Coll (Vic)/North Ball U18
+2018,Port Adelaide,CD_I297354,Karl,Amon,1995-08-19,2013,National Draft,68,2015,181,,East Sandringham (Vic)/Sandringham U18/Port Adelaide
+2018,Port Adelaide,CD_I297362,Dominic,Barry,1994-03-07,2012,other,,2014,179,,"Federals, Alice Springs (NT)/E Point (Vic)/N Ball U18/Melb/Glen (SANFL)"
+2018,Port Adelaide,CD_I298430,Aidyn,Johnson,1997-10-31,2015,nationalDraft,45,2016,185,,Moama (NSW)/Scotch College (Vic)/Bendigo U18
+2018,Port Adelaide,CD_I990606,Will,Snelling,1997-08-06,,,,,175,,
+2018,Port Adelaide,CD_I991773,Billy,Frampton,1996-11-20,2014,National Draft,84,2018,201,,East Fremantle Power (WA)/South Fremantle (WAFL)/Port Adel/Adel
+2018,Port Adelaide,CD_I991930,Darcy,Byrne-Jones,1995-09-20,2013,National Draft,52,2016,181,,Camberwell (Vic)/Scotch College (Vic)/Oakleigh U18
+2018,Port Adelaide,CD_I992258,Cameron,Hewett,1997-02-26,,,,,188,,
+2018,Port Adelaide,CD_I993480,Dougal,Howard,1996-03-25,2014,National Draft,56,2016,199,,Wagga Tigers (NSW)/Murray U18/Port Adelaide
+2018,Port Adelaide,CD_I993979,Sam,Powell-Pepper,1998-01-08,2016,National Draft,18,2017,187,,Mount Hawthorn (WA)/Wesley College (WA)/East Perth (WAFL)
+2018,Port Adelaide,CD_I994295,Dan,Houston,1997-05-12,2024,Rookie Trade,,2017,186,,Greythorn (Vic)/Camberwell Grammar (Vic)/Oakleigh U18/Port Adelaide
+2018,Port Adelaide,CD_I994599,Riley,Bonner,1997-03-07,,,,,191,,
+2018,Port Adelaide,CD_I997142,Peter,Ladhams,1998-01-14,2021,Rookie Trade,,2019,204,,Modbury (SA)/Norwood (SANFL)/Port Adelaide
+2018,Port Adelaide,CD_I998126,Joe,Atley,1998-08-04,,,,,188,,
+2018,Port Adelaide,CD_I998321,Joel,Garner,1999-05-21,,,,,185,,
+2018,Western Bulldogs,CD_I1002383,Callum,Porter,1999-02-22,,,,,183,MIDFIELDER,
+2018,Western Bulldogs,CD_I1002404,Aaron,Naughton,1999-11-30,2017,National Draft,9,2018,196,KEY_DEFENDER,Rockingham (WA)/Peel Thunder (WAFL)
+2018,Western Bulldogs,CD_I1003130,Patrick,Lipinski,1998-07-17,2016,National Draft,28,2017,190,MIDFIELDER_FORWARD,Eltham (Vic)/Northern U18/Western Bulldogs
+2018,Western Bulldogs,CD_I1004592,Tim,English,1997-08-10,2016,National Draft,19,2017,208,RUCK,Brookton-Pingelly (WA)/South Fremantle (WAFL)
+2018,Western Bulldogs,CD_I1004922,Nathan,Mullenger-McHugh,1997-05-29,,,,,198,KEY_DEFENDER,
+2018,Western Bulldogs,CD_I1006303,Fergus,Greene,1997-12-20,,,,,186,MEDIUM_FORWARD,
+2018,Western Bulldogs,CD_I1008280,Ed,Richards,1999-07-03,2017,National Draft,16,2019,188,MEDIUM_DEFENDER,Hawthorn Citizens (Vic)/Carey Grammar (Vic)/Oakleigh U18
+2018,Western Bulldogs,CD_I250712,Dale,Morris,1982-12-29,2005,rookieElevation,,2005,190,KEY_DEFENDER,Doutta Stars (Vic)/Werribee (VFL)
+2018,Western Bulldogs,CD_I270732,Matthew,Suckling,1988-07-25,2009,rookieElevation,70,2009,187,MEDIUM_DEFENDER,East Wagga-Kooringal (NSW)/Wagga Tigers (NSW)/Hawthorn
+2018,Western Bulldogs,CD_I271439,Liam,Picken,1986-08-01,2009,rookieElevation,86,2009,184,MIDFIELDER_FORWARD,Hamilton (Vic)/North Ballarat U18/Williamstown (VFL)
+2018,Western Bulldogs,CD_I280012,Jordan,Roughead,1990-11-03,2008,nationalDraft,31,2010,200,RUCK,Lake Wendouree (Vic)/North Ballarat U18/Western Bulldogs
+2018,Western Bulldogs,CD_I280013,Jackson,Trengove,1990-11-02,2008,nationalDraft,22,2010,197,KEY_DEFENDER,Strathmore (Vic)/PEGS (Vic)/Calder U18/Port Adel
+2018,Western Bulldogs,CD_I281139,Easton,Wood,1989-09-04,2007,nationalDraft,43,2009,187,MEDIUM_DEFENDER,Camperdown (Vic)/Geelong Grammar (Vic)
+2018,Western Bulldogs,CD_I290246,Tom,Campbell,1991-11-02,2012,Rookie Elevation,98,2012,201,RUCK,Wesley Coll (Vic)/Sandr U18/Old Scotch (Vic)/Bendigo (VFL)/WB/NM
+2018,Western Bulldogs,CD_I290799,Tom,Liberatore,1992-05-16,2010,Father/Son,41,2011,184,MIDFIELDER,St Bernard's (Vic)/Calder U18
+2018,Western Bulldogs,CD_I291526,Luke,Dahlhaus,1992-08-21,2011,rookieElevation,70,2011,179,MIDFIELDER_FORWARD,Leopold (Vic)/Geelong U18/Western Bulldogs
+2018,Western Bulldogs,CD_I291545,Mitch,Wallis,1992-10-24,2010,fatherSon,22,2011,186,MIDFIELDER_FORWARD,St Bernard&apos;s(Vic)/Calder U18
+2018,Western Bulldogs,CD_I291814,Fletcher,Roberts,1993-06-03,2011,preseason,11,2012,196,KEY_DEFENDER,Murrumbeena (Vic)/Melbourne Gram (Vic)/Sandr U18
+2018,Western Bulldogs,CD_I292030,Jack,Redpath,1990-12-13,2014,rookieElevation,,2014,194,KEY_FORWARD,North Kyneton (Vic)/Kyneton (Vic)
+2018,Western Bulldogs,CD_I293651,Hayden,Crozier,1993-12-24,2011,nationalDraft,20,2012,187,MEDIUM_DEFENDER,Rowville (Vic)/Eastern U18/Fremantle
+2018,Western Bulldogs,CD_I293847,Clay,Smith,1993-05-11,2011,nationalDraft,17,2012,182,MEDIUM_FORWARD,Lucknow (Vic)/Gippsland U18
+2018,Western Bulldogs,CD_I294101,Jason,Johannisen,1992-11-08,2012,rookieElevation,105,2012,181,MEDIUM_DEFENDER,Willetton (WA)/East Fremantle (WAFL)
+2018,Western Bulldogs,CD_I294168,Marcus,Adams,1993-06-30,,,,,192,KEY_DEFENDER,
+2018,Western Bulldogs,CD_I294557,Lachie,Hunter,1994-12-13,2012,fatherSon,49,2013,183,MIDFIELDER,Williamstown Juniors (Vic)/St Kevin's College (Vic)/Western U18/Wstrn Bldgs
+2018,Western Bulldogs,CD_I295136,Caleb,Daniel,1996-07-07,2014,National Draft,46,2015,171,MEDIUM_FORWARD,Edwardstown (SA)/South Adelaide (SANFL)/Western Bulldogs
+2018,Western Bulldogs,CD_I295313,Lin,Jong,1993-06-04,2014,rookieElevation,,2012,188,MIDFIELDER_FORWARD,Mulgrave (Vic)/Oakleigh U18
+2018,Western Bulldogs,CD_I295467,Jack,Macrae,1994-08-03,2012,National Draft,6,2013,192,MIDFIELDER,Kew Rovers (Vic)/Carey Grammar (Vic)/Oakleigh U18/Western Bulldogs
+2018,Western Bulldogs,CD_I295608,Shane,Biggs,1991-08-05,2014,other,,2013,187,MEDIUM_DEFENDER,East Ringwood (Vic)/Bendigo Bombers (VFL)/Sydney
+2018,Western Bulldogs,CD_I295712,Tory,Dickson,1987-09-26,2011,nationalDraft,57,2012,184,MEDIUM_FORWARD,Beaconsfield (Vic)/Frankston (VFL)/Noble Pk (Vic)/Bendigo (VFL)
+2018,Western Bulldogs,CD_I296367,Tom,Boyd,1995-08-22,2013,nationalDraft,1,2014,200,RUCK,Norwood (Vic)/Eastern U18/GWS Giants
+2018,Western Bulldogs,CD_I296369,Mitch,Honeychurch,1995-03-02,2013,nationalDraft,60,2014,175,MIDFIELDER_FORWARD,Vermont (Vic)/Eastern U18
+2018,Western Bulldogs,CD_I297373,Marcus,Bontempelli,1995-11-24,2013,National Draft,4,2015,194,MIDFIELDER,Eltham (Vic)/Northern U18
+2018,Western Bulldogs,CD_I298277,Billy,Gowers,1996-06-10,,,,,187,MEDIUM_FORWARD,
+2018,Western Bulldogs,CD_I298307,Lukas,Webb,1996-03-04,,,,,186,MEDIUM_FORWARD,
+2018,Western Bulldogs,CD_I991939,Zaine,Cordy,1996-10-27,,,,,195,KEY_DEFENDER,
+2018,Western Bulldogs,CD_I992054,Roarke,Smith,1996-09-11,,,,,181,MEDIUM_DEFENDER,
+2018,Western Bulldogs,CD_I992351,Bailey,Williams,1997-10-10,2015,National Draft,48,2016,190,MEDIUM_DEFENDER,Brighton District &amp; Old Scholars (SA)/Glenelg (SANFL)
+2018,Western Bulldogs,CD_I993834,Josh,Dunkley,1997-01-09,2015,National Draft,25,2016,191,MIDFIELDER_FORWARD,Sale (Vic)/Gippsland U18/Western Bulldogs
+2018,Western Bulldogs,CD_I993840,Kieran,Collins,1997-12-14,,,,,194,KEY_DEFENDER,
+2018,Western Bulldogs,CD_I993841,Josh,Schache,1997-08-21,,,,,199,KEY_FORWARD,
+2018,Western Bulldogs,CD_I994410,Brad,Lynch,1997-07-11,,,,,187,MEDIUM_DEFENDER,
+2018,Western Bulldogs,CD_I996483,Toby,McLean,1996-01-31,,,,,182,MIDFIELDER_FORWARD,
+2018,Western Bulldogs,CD_I996708,Bailey,Dale,1996-07-22,2014,National Draft,45,2015,188,MIDFIELDER_FORWARD,Edithvale-Aspendale (Vic)/Dandenong U18
+2018,Western Bulldogs,CD_I997316,Lewis,Young,1998-12-20,2016,National Draft,49,2017,202,KEY_DEFENDER,Mitcham (SA)/Sturt (SANFL)/Western Bulldogs
+2018,Hawthorn,CD_I1000887,Mitch,Lewis,1998-10-14,2016,National Draft,76,2018,199,,Whittlesea (Vic)/Assumption College (Vic)/Calder U18
+2018,Hawthorn,CD_I1000959,James,Cousins,1998-03-19,,,,,185,,
+2018,Hawthorn,CD_I1000963,Harry,Morrison,1998-11-12,2016,National Draft,74,2017,184,,Benalla Saints (Vic)/Murray U18
+2018,Hawthorn,CD_I1001043,Oliver,Hanrahan,1998-08-27,,,,,181,,
+2018,Hawthorn,CD_I1002222,James,Worpel,1999-01-24,2017,National Draft,45,2018,186,,Bell Park (Vic)/Geelong U18/Hawthorn
+2018,Hawthorn,CD_I1003547,Conor,Glass,1997-09-28,2015,rookieElevation,62,2017,189,,County Derry (Ireland)
+2018,Hawthorn,CD_I1004919,Jackson,Ross,1999-06-22,,,,,193,,
+2018,Hawthorn,CD_I1004991,Harry,Jones,1999-03-15,,,,,187,,
+2018,Hawthorn,CD_I1006314,Dylan,Moore,1999-08-04,2017,National Draft,67,2019,177,,Rowville (Vic)/Caulfield Grammar (Vic)/Eastern U18
+2018,Hawthorn,CD_I1007124,Conor,Nash,1998-07-28,2016,Cat B Rookie,,2018,198,,County Meath (Ireland)
+2018,Hawthorn,CD_I210012,Shaun,Burgoyne,1982-10-21,2000,nationalDraft,12,2002,186,,Mallee Park (SA)/Port Adelaide (SANFL)/Port Adelaide
+2018,Hawthorn,CD_I240302,Grant,Birchall,1988-01-28,2020,rookieElevation,15,2006,190,,Devonport (Tas)/Tasmania U18/Hawthorn
+2018,Hawthorn,CD_I240357,Jarryd,Roughead,1987-01-23,2004,nationalDraft,2,2005,193,,Leongatha (Vic)/Gippsland U18
+2018,Hawthorn,CD_I260288,James,Frawley,1988-09-20,2006,nationalDraft,12,2007,193,,East Point (Vic)/North Ballarat U18/Melbourne/Hawthorn
+2018,Hawthorn,CD_I260710,Paul,Puopolo,1987-12-02,2010,nationalDraft,66,2011,173,,Hope Valley (SA)/Norwood (SANFL)
+2018,Hawthorn,CD_I260955,Cyril,Rioli,1989-07-14,2007,nationalDraft,12,2008,177,,St Marys (NT)/Scotch College (Vic)
+2018,Hawthorn,CD_I261323,Ben,McEvoy,1989-07-11,2007,nationalDraft,9,2008,200,,Dederang-Mt Beauty (Vic)/Murray U18/St Kilda
+2018,Hawthorn,CD_I261386,Brendan,Whitecross,1990-01-25,2007,nationalDraft,29,2009,183,,Zillmere (Qld)
+2018,Hawthorn,CD_I270941,Ty,Vickery,1990-05-31,2008,nationalDraft,8,2009,200,,East Brighton (Vic)/Haileybury College (Vic)/Sandr U18/Richmond
+2018,Hawthorn,CD_I280471,Ben,Stratton,1989-03-01,2009,nationalDraft,46,2010,189,,Margaret River (WA)/East Perth (WAFL)
+2018,Hawthorn,CD_I280737,Liam,Shiels,1991-04-29,2008,nationalDraft,34,2009,184,,The Basin (Vic)/Eastern U18/Hawthorn
+2018,Hawthorn,CD_I280744,Luke,Breust,1990-11-11,2011,rookieElevation,77,2011,182,,Temora (NSW)/NSW-ACT U18
+2018,Hawthorn,CD_I281301,Ryan,Schoenmakers,1990-11-08,2008,nationalDraft,16,2009,195,,Tea Tree Gully (SA)/Norwood (SANFL)
+2018,Hawthorn,CD_I290085,Taylor,Duryea,1991-04-24,2023,rookieElevation,21,2013,181,,Wahgunyah (Vic)/Caulfield Grammar (Vic)/Murray U18/Hawthorn
+2018,Hawthorn,CD_I290683,Will,Langford,1992-07-03,2013,rookieElevation,71,2013,187,,East Sydney (NSW)/NSW-ACT U18
+2018,Hawthorn,CD_I291201,Ricky,Henderson,1988-09-11,2010,rookieElevation,82,2010,188,,Trentham (Vic)/Adelaide
+2018,Hawthorn,CD_I291327,Jonathon,Ceglar,1991-02-14,2010,other,,2013,204,,Wodonga Raiders (Vic)/Murray U18/Collingwood List/Hawthorn
+2018,Hawthorn,CD_I291334,David,Mirra,1991-03-20,2017,rookieElevation,23,2018,186,,Scoresby (Vic)/Eastern U18/Box Hill Hawks (VFL)
+2018,Hawthorn,CD_I291351,Jack,Gunston,1991-10-16,2009,National Draft,29,2010,193,,Beaumaris (Vic)/Haileybury College (Vic)/Sandr U18/Adelaide Crows/Hawthorn/Brisbane Lions
+2018,Hawthorn,CD_I291856,Tom,Mitchell,1993-05-31,2011,fatherSon,21,2013,181,,Ashburton (Vic)/Claremont (WAFL)/Sydney/Hawthorn
+2018,Hawthorn,CD_I294613,Jaeger,O'Meara,1994-02-23,2012,Other,1,2013,184,,Dongara (WA)/Perth (WAFL)/Gold Coast/Hawthorn
+2018,Hawthorn,CD_I294615,Jonathan,O'Rourke,1994-04-21,2012,nationalDraft,2,2013,183,,Gisborne (Vic)/Calder U18/GWS Giants
+2018,Hawthorn,CD_I294877,Isaac,Smith,1988-12-30,2010,nationalDraft,19,2011,188,,Wagga Tigers (NSW)/NSW-ACT U18/Redan (Vic)/N Ballarat (VFL)/Haw
+2018,Hawthorn,CD_I295156,Kaiden,Brand,1994-04-08,2012,nationalDraft,66,2016,198,,Berri (SA)/West Adelaide (SANFL)/Hawthorn
+2018,Hawthorn,CD_I296041,Tim,O'Brien,1994-03-28,2012,nationalDraft,28,2014,193,,West Gambier (SA)/Glenelg (SANFL)/Hawthorn
+2018,Hawthorn,CD_I296254,Jarman,Impey,1995-07-09,2013,National Draft,21,2014,178,,Shepparton Swans (Vic)/Murray U18/Port Adelaide
+2018,Hawthorn,CD_I296279,Dallas,Willsmore,1995-05-29,2017,rookieElevation,34,2015,191,,Walpeup-Underbool (Vic)/St Pat&apos;s College (Vic)/North Ballarat U18
+2018,Hawthorn,CD_I296383,Kurt,Heatherley,1995-01-01,2015,rookieElevation,,2014,193,,New Zealand/Sandringham U18
+2018,Hawthorn,CD_I297566,James,Sicily,1995-01-06,2013,National Draft,56,2015,188,,Keilor (Vic)/Western U18
+2018,Hawthorn,CD_I298290,Marc,Pittonet,1996-06-03,2014,National Draft,50,2016,202,,Kew Comets (Vic)/Xavier College (Vic)/Oakleigh U18/Hawthorn
+2018,Hawthorn,CD_I992018,Teia,Miles,1996-11-02,,,,,180,,
+2018,Hawthorn,CD_I992128,Ryan,Burton,1997-01-31,,,,,195,,
+2018,Hawthorn,CD_I992462,Daniel,Howe,1995-12-04,,,,,193,,
+2018,Hawthorn,CD_I993794,Blake,Hardwick,1997-02-05,2015,National Draft,44,2016,183,,East Doncaster (Vic)/Eastern U18
+2018,Hawthorn,CD_I993960,Kieran,Lovell,1997-05-16,2015,nationalDraft,22,2016,174,,Kingborough (Tas)
+2018,Hawthorn,CD_I998390,Changkuoth,Jiath,1999-06-13,2017,Cat B Rookie,,2019,185,,Morwell (Vic)/Xavier College (Vic)/Gippsland U18/Hawthorn
+2018,Geelong Cats,CD_I1000937,Jack,Henry,1998-08-29,2016,Rookie Elevation,16,2018,192,,"St Mary's, Geelong (Vic)/St Joseph's College/Geelong U18"
+2018,Geelong Cats,CD_I1002220,Esava,Ratugolea,1998-07-24,2016,National Draft,43,2018,197,,Cobram (Vic)/Murray U18/Geelong Cats
+2018,Geelong Cats,CD_I1002228,Lachie,Fogarty,1999-04-01,2017,National Draft,22,2018,180,,Spotswood (Vic)/St Kevin's College (Vic)/Western U18/Geelong
+2018,Geelong Cats,CD_I1002242,Charlie,Constable,1999-05-18,,,,,192,,
+2018,Geelong Cats,CD_I1004870,Zach,Guthrie,1998-06-30,2016,Rookie Elevation,33,2017,188,,Sunbury (Vic)/Calder U18
+2018,Geelong Cats,CD_I1004938,Gryan,Miers,1999-03-30,2017,National Draft,57,2019,179,,Grovedale (Vic)/Geelong U18
+2018,Geelong Cats,CD_I1004940,Sam,Simpson,1998-06-14,,,,,182,,
+2018,Geelong Cats,CD_I1005530,Ryan,Abbott,1991-06-25,,,,,202,,
+2018,Geelong Cats,CD_I1007102,Mark,O'Connor,1997-01-17,2016,Cat B Rookie,,2017,189,,County Kerry (Ireland)
+2018,Geelong Cats,CD_I220001,Gary,Ablett,1984-05-14,2001,fatherSon,40,2002,182,,Modewarre (Vic)/Geelong U18/Geelong/Gold Coast
+2018,Geelong Cats,CD_I250321,Joel,Selwood,1988-05-26,2006,nationalDraft,7,2007,183,,Sandhurst (Vic)/Bendigo U18
+2018,Geelong Cats,CD_I261497,Harry,Taylor,1986-06-12,2007,nationalDraft,17,2008,195,,"Rovers, Geraldton (WA)/East Fremantle (WAFL)"
+2018,Geelong Cats,CD_I261510,Tom,Hawkins,1988-07-21,2006,fatherSon,41,2007,197,,Finley (NSW)/Melbourne Grammar (Vic)/Sandringham U18
+2018,Geelong Cats,CD_I270326,Lachie,Henderson,1989-12-14,2019,rookieElevation,35,2008,196,,Birregurra (Vic)/Geel Coll (Vic)/Geel U18/Brisbane/Carlton
+2018,Geelong Cats,CD_I270917,Patrick,Dangerfield,1990-04-05,2007,National Draft,10,2008,189,,Anglesea (Vic)/Geelong U18/Adelaide
+2018,Geelong Cats,CD_I270928,Scott,Selwood,1990-03-27,2007,nationalDraft,22,2008,186,,Sandhurst (Vic)/Bendigo U18/West Coast
+2018,Geelong Cats,CD_I280317,Rhys,Stanley,1990-12-01,2008,National Draft,47,2010,200,,Berri (SA)/West Adelaide (SANFL)/St Kilda
+2018,Geelong Cats,CD_I280722,Zac,Smith,1990-02-22,2010,zone,,2011,206,,"Glenmore, Rockhampton (Qld)/Zillmere (Qld)/Gold Coast/Geel"
+2018,Geelong Cats,CD_I281065,Mitch,Duncan,1991-06-10,2009,nationalDraft,28,2010,188,,Carine (WA)/East Perth (WAFL)
+2018,Geelong Cats,CD_I290550,Cameron,Guthrie,1992-08-19,2010,nationalDraft,23,2011,187,,Sunbury (Vic)/Calder U18
+2018,Geelong Cats,CD_I291307,Daniel,Menzel,1991-09-13,2009,nationalDraft,17,2010,188,,Golden Grove (SA)/Central District (SANFL)/Geelong
+2018,Geelong Cats,CD_I291672,Aaron,Black,1990-11-29,2009,nationalDraft,25,2011,192,,Kingsley (WA)/Peel Thunder (WAFL)/North Melbourne
+2018,Geelong Cats,CD_I291800,Tom,Stewart,1993-03-15,2016,National Draft,40,2017,190,,South Barwon (Vic)/Geelong U18/Geelong (VFL)
+2018,Geelong Cats,CD_I292503,Stewart,Crameri,1988-08-10,2017,rookieElevation,16,2010,190,,Maryborough (Vic)/Bendigo Bombers (VFL)/Essendon/WB
+2018,Geelong Cats,CD_I292511,Zach,Tuohy,1989-12-10,2012,rookieElevation,102,2011,187,,County Laois (Ireland)/Carlton
+2018,Geelong Cats,CD_I293255,George,Horlin-Smith,1992-12-22,2010,nationalDraft,37,2012,188,,Payneham Norwood Union (SA)/Sturt (SANFL)/Geelong
+2018,Geelong Cats,CD_I293581,Lincoln,McCarthy,1993-10-22,2025,Rookie Elevation,14,2014,176,,Bordertown (SA)/Glenelg (SANFL)/Geelong
+2018,Geelong Cats,CD_I293883,Jed,Bews,1993-12-14,2011,Father/Son,86,2014,186,,Leopold (Vic)/Geelong U18
+2018,Geelong Cats,CD_I294199,Sam,Menegola,1992-03-07,2015,nationalDraft,66,2016,189,,Attadale (WA)/E Frem (WAFL)/Haw Rks/Frem Rks/Subiaco (WAFL)
+2018,Geelong Cats,CD_I294663,Jackson,Thurlow,1994-03-28,2012,nationalDraft,16,2013,190,,Launceston (Tas)/Geelong
+2018,Geelong Cats,CD_I295898,Tim,Kelly,1994-07-26,2017,National Draft,24,2018,184,,Palmyra (WA)/South Fremantle (WAFL)/Geelong
+2018,Geelong Cats,CD_I295942,Jordan,Murdoch,1992-03-23,2020,rookieElevation,33,2012,190,,Port MacDonnell (SA)/Glenelg (SANFL)/Geelong
+2018,Geelong Cats,CD_I296161,Cory,Gregson,1996-09-04,2014,nationalDraft,47,2015,175,,Plympton (SA)/Sacred Heart College (SA)/Glenelg (SANFL)
+2018,Geelong Cats,CD_I296291,Jake,Kolodjashnij,1995-08-09,2013,National Draft,41,2015,193,,Prospect (Tas)/Launceston (Tas)
+2018,Geelong Cats,CD_I296733,Mark,Blicavs,1991-03-28,2014,Rookie Elevation,,2013,198,,Sunbury (Vic)
+2018,Geelong Cats,CD_I298305,Jordan,Cunico,1996-05-07,,,,,186,,
+2018,Geelong Cats,CD_I298336,Nakia,Cockatoo,1996-10-23,,,,,185,,
+2018,Geelong Cats,CD_I298419,Brandan,Parfitt,1998-04-27,,,,,180,,
+2018,Geelong Cats,CD_I993625,Timm,House,1995-05-26,,,,,195,,
+2018,Geelong Cats,CD_I993798,James,Parsons,1997-04-12,,,,,190,,
+2018,Geelong Cats,CD_I994144,Matthew,Hayball,1997-03-12,2017,rookieElevation,30,,186,,Roxby Downs (SA)/Sacred Heart Coll (SA)/West Adel (SANFL)
+2018,Geelong Cats,CD_I997501,Ryan,Gardner,1997-06-01,2015,National Draft,59,2019,197,,Burnie Dockers (Tas)/Geelong List/Footscray (VFL)
+2018,Geelong Cats,CD_I997770,Wylie,Buzza,1996-03-02,,,,,198,,
+2018,Geelong Cats,CD_I998791,Jamaine,Jones,1998-09-29,,,,,179,,
+2018,Geelong Cats,CD_I999824,Quinton,Narkle,1997-12-03,,,,,182,,
+2018,St Kilda,CD_I1002213,Ed,Phillips,1998-03-29,,,,,189,,
+2018,St Kilda,CD_I1002264,Hunter,Clark,1999-03-26,2017,National Draft,7,2018,186,,Mornington (Vic)/Padua College (Vic)/Dandenong U18
+2018,St Kilda,CD_I1002266,Oscar,Clavarino,1999-05-22,,,,,198,,
+2018,St Kilda,CD_I1003520,Darragh,Joyce,1997-04-23,2024,Rookie Elevation,15,2018,195,,County Kilkenny (Ireland)/St Kilda
+2018,St Kilda,CD_I1004985,Ben,Paton,1998-10-19,,,,,187,,
+2018,St Kilda,CD_I1004989,Doulton,Langlands,1999-07-29,2017,rookieElevation,8,2019,187,,North Albury (NSW)/Murray U18
+2018,St Kilda,CD_I1005717,Nick,Coffield,1999-10-23,2017,National Draft,8,2018,191,,Eltham (Vic)/Northern U18/St Kilda
+2018,St Kilda,CD_I1007158,Ray,Connellan,1994-06-29,2016,other,,,191,,County Westmeath (Ireland)
+2018,St Kilda,CD_I250134,Sam,Gilbert,1986-08-19,2005,nationalDraft,33,2006,194,,Southport (Qld)
+2018,St Kilda,CD_I250340,David,Armitage,1988-06-16,2006,nationalDraft,9,2007,185,,Mackay (Qld)/Morningside (Qld)
+2018,St Kilda,CD_I260113,Jarryn,Geary,1988-06-23,2007,rookieElevation,,2008,183,,Eaglehawk (Vic)/Bendigo U18
+2018,St Kilda,CD_I260310,Nathan,Brown,1988-12-17,2006,nationalDraft,10,2008,196,,Ballarat (Vic)/North Ballarat U18/Collingwood
+2018,St Kilda,CD_I270912,Jack,Steven,1990-03-28,2007,nationalDraft,42,2009,180,,Lorne (Vic)/Geelong U18/St Kilda
+2018,St Kilda,CD_I280858,Shane,Savage,1991-01-05,2008,nationalDraft,75,2009,187,,Noble Park (Vic)/Dandenong U18/Hawthorn
+2018,St Kilda,CD_I280933,Dylan,Roberton,1991-06-21,2009,nationalDraft,49,2010,194,,Frankston YCW (Vic)/Dandenong U18/Fremantle
+2018,St Kilda,CD_I280946,Koby,Stevens,1991-06-18,2009,nationalDraft,23,2010,189,,Lucknow (Vic)/Gippsland U18/West Coast/W Bulldogs
+2018,St Kilda,CD_I281024,Maverick,Weller,1992-02-13,2010,other,,2011,182,,Burnie Dockers (Tas)/Tasmania U18/Gold Coast/St Kilda
+2018,St Kilda,CD_I290641,Jake,Carlisle,1991-10-01,2009,nationalDraft,24,2010,201,,Craigieburn (Vic)/Calder U18/Essendon
+2018,St Kilda,CD_I290757,Jimmy,Webster,1993-06-28,2011,nationalDraft,42,2013,188,,Brighton (Tas)/Glenorchy (Tas)
+2018,St Kilda,CD_I291492,Josh,Bruce,1992-06-08,2011,zone,,2012,199,,Eastlake (NEAFL)/GWS/St Kilda
+2018,St Kilda,CD_I291773,Jack,Newnes,1993-02-24,2011,nationalDraft,37,2012,185,,Ivanhoe (Vic)/Northern U18/St Kilda
+2018,St Kilda,CD_I291828,Billy,Longer,1993-05-12,2011,nationalDraft,8,2012,203,,Macleod (Vic)/Northern U18/Brisbane
+2018,St Kilda,CD_I293846,Sebastian,Ross,1993-05-07,2011,nationalDraft,25,2012,187,,Horsham Demons (Vic)/North Ballarat U18
+2018,St Kilda,CD_I294266,Tom,Hickey,1991-03-06,2010,zone,,2011,201,,Morningside (Qld)/Gold Coast/St Kilda/West Coast
+2018,St Kilda,CD_I294317,Nathan,Wright,1994-02-16,2012,nationalDraft,24,2013,185,,Berwick (Vic)/Dandenong U18
+2018,St Kilda,CD_I294429,Luke,Dunstan,1995-01-29,,,,,185,,
+2018,St Kilda,CD_I294596,Tim,Membrey,1994-05-26,2012,National Draft,46,2014,188,,Traralgon (Vic)/Gippsland U18/Sydney Swans/St Kilda
+2018,St Kilda,CD_I294621,Lewis,Pierce,1994-11-16,2017,rookieElevation,24,2016,203,,Mt Eliza (Vic)/Dandenong U18
+2018,St Kilda,CD_I296205,Jack,Steele,1995-12-13,2014,National Draft,24,2015,187,,Belconnen (NEAFL)/NSW-ACT U18/GWS/St Kilda
+2018,St Kilda,CD_I296294,Blake,Acres,1995-10-07,2013,National Draft,19,2014,193,,Edgewater-Woodvale (WA)/West Perth (WAFL)/St Kilda/Fremantle
+2018,St Kilda,CD_I296351,Jack,Billings,1995-08-18,,,,,185,,
+2018,St Kilda,CD_I296452,Darren,Minchington,1993-12-09,2014,rookieElevation,,2013,179,,Dromana (Vic)/Dandenong U18/St Kilda
+2018,St Kilda,CD_I297433,Nathan,Freeman,1995-06-16,,,,,183,,
+2018,St Kilda,CD_I298091,Logan,Austin,1995-07-08,,,,,195,,
+2018,St Kilda,CD_I298265,Daniel,McKenzie,1996-05-17,,,,,184,,
+2018,St Kilda,CD_I298312,Paddy,McCartin,1996-04-19,,,,,195,,
+2018,St Kilda,CD_I298316,Hugh,Goddard,1996-08-24,2018,rookieElevation,1,2015,197,,Geelong Amateur (Vic)/Melb Grammar (Vic)/Geel U18/St Kilda
+2018,St Kilda,CD_I298421,Jade,Gresham,1997-08-24,2015,National Draft,18,2016,177,,South Morang (Vic)/Parade College (Vic)/Northern U18/St Kilda
+2018,St Kilda,CD_I992000,Jack,Lonie,1996-08-13,,,,,174,,
+2018,St Kilda,CD_I992468,Rowan,Marshall,1995-11-24,2026,Rookie Trade,,2017,201,,Heathmere (Vic)/North Ballarat U18/North Ballarat (VFL)
+2018,St Kilda,CD_I993821,Brandon,White,1997-01-13,2015,nationalDraft,40,2016,189,,Beaconsfield (Vic)/Dandenong U18
+2018,St Kilda,CD_I993917,Ben,Long,1997-08-21,2016,National Draft,25,2017,186,,St Marys (NT)/NT Thunder (NEAFL)/Melb Grammar (Vic)/Northern U18/Foots (VFL)/St Kilda
+2018,St Kilda,CD_I994389,Jack,Sinclair,1995-02-12,2015,Rookie Elevation,,2015,181,,Kew Comets (Vic)/Old Scotch (Vic)/Oakleigh U18
+2018,St Kilda,CD_I996716,Bailey,Rice,1997-02-10,2015,fatherSon,49,2018,186,,Endeavour Hills (Vic)/Dandenong U18
+2018,St Kilda,CD_I998134,Josh,Battle,1998-09-01,2016,National Draft,39,2017,193,,Doveton (Vic)/Haileybury College (Vic)/Dandenong U18/St Kilda
+2018,Essendon,CD_I1000057,Jordan,Houlahan,1999-02-19,2017,nationalDraft,49,,186,,Mt Barker (SA)/Sturt (SANFL)
+2018,Essendon,CD_I1001026,Jordan,Ridley,1998-10-20,2016,National Draft,22,2018,195,,East Burwood (Vic)/Box Hill High School (Vic)/Oakleigh U18
+2018,Essendon,CD_I1004034,Brandon,Zerk-Thatcher,1998-08-25,2017,National Draft,66,2019,195,,Imperial Murray Bridge (SA)/Sturt (SANFL)/Essendon
+2018,Essendon,CD_I1004917,Trent,Mynott,1999-10-04,,,,,185,,
+2018,Essendon,CD_I1005577,Sam,Draper,1998-09-28,2025,Other,,2018,205,,Reynella (SA)/South Adelaide (SANFL)/Essendon
+2018,Essendon,CD_I1005721,Joshua,Begley,1998-07-03,,,,,189,,
+2018,Essendon,CD_I1010816,Luke,Lavender,1996-07-08,2017,other,,,201,,Goodwood (SA)/West Adelaide (SANFL)
+2018,Essendon,CD_I230084,Brendon,Goddard,1985-05-20,2002,nationalDraft,1,2003,193,,Traralgon (Vic)/Gippsland U18/St Kilda
+2018,Essendon,CD_I250335,Matthew,Leuenberger,1988-06-07,2006,nationalDraft,4,2007,203,,Hale College (WA)/East Perth (WAFL)/Brisbane
+2018,Essendon,CD_I261314,David,Myers,1989-06-30,2007,nationalDraft,6,2008,191,,Victoria Park (WA)/Perth (WAFL)
+2018,Essendon,CD_I261320,Tom,Bellchambers,1989-07-09,2007,preseason,8,2008,201,,Northern Bombers (Tas)/Tasmania U18
+2018,Essendon,CD_I270588,Cale,Hooker,1988-10-13,2007,nationalDraft,54,2008,197,,Melville (WA)/East Fremantle (WAFL)
+2018,Essendon,CD_I270935,Michael,Hurley,1990-06-01,2008,nationalDraft,5,2009,193,,Macleod (Vic)/Northern U18
+2018,Essendon,CD_I270951,David,Zaharakis,1990-02-21,2008,nationalDraft,23,2009,182,,Eltham (Vic)/Marcellin College (Vic)/Northern U18
+2018,Essendon,CD_I280038,Shaun,McKernan,1990-09-01,2008,nationalDraft,28,2009,198,,Tullamarine (Vic)/Calder U18/Adelaide/Essendon
+2018,Essendon,CD_I280988,Travis,Colyer,1991-08-24,2009,nationalDraft,26,2010,173,,Marist (WA)/Claremont (WAFL)/Essendon
+2018,Essendon,CD_I290622,Mitch,Brown,1990-08-28,2008,nationalDraft,15,2011,196,,Cheltenham (Vic)/Ment Gram (Vic)/Sandr U18/Geel/Sandr (VFL)/Ess
+2018,Essendon,CD_I290629,Dyson,Heppell,1992-05-14,2010,nationalDraft,8,2011,189,,Leongatha (Vic)/Gippsland U18
+2018,Essendon,CD_I290748,Josh,Green,1992-08-24,2010,nationalDraft,32,2011,178,,Clarence (Tas)/Tasmania U18/Brisbane
+2018,Essendon,CD_I291771,Devon,Smith,1993-05-20,2011,nationalDraft,14,2012,176,,Lara (Vic)/Geelong U18/GWS
+2018,Essendon,CD_I292025,Matt,Dea,1991-10-13,2009,nationalDraft,44,2010,187,,Ballarat &amp; Clarendon College (Vic)/North Ballarat U18/Rich
+2018,Essendon,CD_I293884,Jake,Stringer,1994-04-25,2012,National Draft,5,2013,192,,Eaglehawk (Vic)/Bendigo U18/Western Bulldogs/Essendon
+2018,Essendon,CD_I294077,Michael,Hartley,1993-06-07,2015,nationalDraft,68,2016,199,,Penrith (NSW)/Sydney Uni (NSW)/Coll Rks/Coburg (VFL)/Ess
+2018,Essendon,CD_I294092,Anthony,McDonald-Tipungwuti,1993-04-22,,,,,171,,
+2018,Essendon,CD_I294339,Ben,McNiece,1992-03-22,2016,other,,2017,178,,Northcote Park (Vic)/Essendon (VFL)
+2018,Essendon,CD_I294518,Joe,Daniher,1994-03-04,2012,fatherSon,10,2013,201,,Aberfeldie (Vic)/Calder U18/Essendon
+2018,Essendon,CD_I294654,James,Stewart,1994-03-04,2012,nationalDraft,27,2013,199,,Glen Iris (Vic)/Scotch College (Vic)/Sandringham U18/GWS
+2018,Essendon,CD_I294798,Mark,Baguley,1987-05-21,2012,rookieElevation,106,2012,178,,Langwarrin (Vic)/Frankston (VFL)
+2018,Essendon,CD_I295285,Jackson,Merrett,1993-02-27,2011,nationalDraft,31,2012,184,,Essendon
+2018,Essendon,CD_I295461,Adam,Saad,1994-07-23,2015,Rookie Elevation,,2015,178,,West Coburg (Vic)/Calder U18/Coburg (VFL)/GCS/Essendon
+2018,Essendon,CD_I295599,Patrick,Ambrose,1991-09-01,,,,,191,,
+2018,Essendon,CD_I296334,Orazio,Fantasia,1995-09-14,,,,,180,,
+2018,Essendon,CD_I297438,Martin,Gleeson,1994-08-25,2020,rookieElevation,6,2014,190,,Koroit (Vic)/North Ballarat U18
+2018,Essendon,CD_I298280,Jayden,Laverde,1996-04-12,2014,National Draft,20,2015,193,,Keilor (Vic)/PEGS (Vic)/Western U18/Essendon
+2018,Essendon,CD_I298347,Jake,Long,1996-09-28,,,,,187,,
+2018,Essendon,CD_I298630,Kyle,Langford,1996-12-01,2014,National Draft,17,2015,192,,Macleod (Vic)/Ivanhoe Grammar (Vic)/Northern U18
+2018,Essendon,CD_I990816,Aaron,Francis,1997-08-10,,,,,192,,
+2018,Essendon,CD_I992016,Zach,Merrett,1995-10-03,2013,National Draft,26,2014,179,,Cobden (Vic)/Melbourne Grammar (Vic)/Sandringham U18
+2018,Essendon,CD_I993817,Darcy,Parish,1997-07-25,2015,National Draft,5,2016,180,,Winchelsea (Vic)/Geelong U18
+2018,Essendon,CD_I996232,Matt,Guelfi,1997-08-14,2017,National Draft,76,2018,184,,Wembley Downs (WA)/Claremont (WAFL)
+2018,Essendon,CD_I997078,Mason,Redman,1997-08-26,2015,National Draft,30,2016,187,,Millicent (SA)/Glenelg (SANFL)
+2018,Essendon,CD_I997846,Conor,McKenna,1996-03-28,2016,Rookie Elevation,,2015,184,,Eglish/Tyrone (Ireland)/Essendon
+2018,Essendon,CD_I998102,Andrew,McGrath,1998-06-02,2016,National Draft,1,2017,180,,East Brighton (Vic)/Brighton Grammar (Vic)/Sandringham U18
+2018,Essendon,CD_I998109,Dylan,Clarke,1998-09-06,,,,,187,,
+2018,Essendon,CD_I998212,Kobe,Mutch,1998-03-18,,,,,188,,
+2018,Sydney Swans,CD_I1002138,Toby,Pink,1998-08-11,2024,Rookie Elevation,1,2024,194,,Tantanoola (SA)/Glenelg (SANFL)
+2018,Sydney Swans,CD_I1002238,Angus,Styles,1999-05-03,,,,,185,,
+2018,Sydney Swans,CD_I1002291,James,Bell,1999-02-10,,,,,184,,
+2018,Sydney Swans,CD_I1004880,Ben,Ronke,1997-12-18,,,,,183,,
+2018,Sydney Swans,CD_I1004949,Matthew,Ling,1999-04-21,,,,,184,,
+2018,Sydney Swans,CD_I1008080,Ryley,Stoddart,1999-10-15,,,,,187,,
+2018,Sydney Swans,CD_I1008091,Joel,Amartey,1999-09-02,2026,Other,,2020,195,,Beaumaris (Vic)/Mentone Grammar (Vic)/Sandringham U18
+2018,Sydney Swans,CD_I1008198,Tom,McCartin,1999-12-30,2017,National Draft,33,2018,194,,"St Joseph's, Geel (Vic)/St Joseph's Coll, Geel (Vic)/Geel Gram (Vic)/Geel U18"
+2018,Sydney Swans,CD_I230253,Jarrad,McVeigh,1985-04-07,2002,nationalDraft,5,2004,184,,Pennant Hills (NSW)/NSW-ACT U18
+2018,Sydney Swans,CD_I240072,Heath,Grundy,1986-06-02,2005,rookieElevation,,2006,192,,Modbury (SA)/Norwood (SANFL)
+2018,Sydney Swans,CD_I240226,Kieren,Jack,1987-06-28,2007,rookieElevation,,2007,178,,Pennant Hills (NSW)/NSW-ACT U18
+2018,Sydney Swans,CD_I240399,Lance,Franklin,1987-01-30,2004,nationalDraft,5,2005,199,,Dowerin (WA)/Perth (WAFL)/Hawthorn
+2018,Sydney Swans,CD_I250338,Nick,Smith,1988-06-12,2008,rookieElevation,,2008,183,,Ashburton United (Vic)/Scotch Coll (Vic)/Oakleigh U18
+2018,Sydney Swans,CD_I260382,Josh P.,Kennedy,1988-06-20,2006,fatherSon,40,2008,188,,East Sandr (Vic)/Xavier Coll (Vic)/Sandr U18/Hawthorn
+2018,Sydney Swans,CD_I270742,Kurt,Tippett,1987-05-08,2006,nationalDraft,32,2008,202,,Southport (Qld)/Adelaide
+2018,Sydney Swans,CD_I290117,Dan,Hannebery,1991-02-24,2008,nationalDraft,30,2009,181,,Kew Rovers (Vic)/Xavier College (Vic)/Oakleigh U18/Sydney
+2018,Sydney Swans,CD_I290188,Sam,Reid,1991-12-27,2023,rookieElevation,11,2010,196,,Wangaratta Rovers (Vic)/Murray U18
+2018,Sydney Swans,CD_I290307,Dane,Rampe,1990-06-02,2025,Rookie Elevation,18,2013,187,,Williamstown (VFL)/Eastern Suburbs (NSW)/Uni of NSW (NSW)
+2018,Sydney Swans,CD_I290778,Luke,Parker,1992-10-25,2010,National Draft,40,2011,183,,Langwarrin (Vic)/Dandenong U18/Sydney Swans
+2018,Sydney Swans,CD_I291357,Gary,Rohan,1991-06-07,2009,nationalDraft,6,2010,189,,Cobden (Vic)/Geelong U18/Sydney
+2018,Sydney Swans,CD_I291450,Alex,Johnson,1992-03-02,2017,rookieElevation,36,2011,194,,Hawthorn Citizens (Vic)/Old Xavs (Vic)/Oakleigh U18
+2018,Sydney Swans,CD_I291848,Robbie,Fox,1993-04-16,,,,,185,,
+2018,Sydney Swans,CD_I291978,Harry,Cunningham,1993-12-06,2012,Rookie Elevation,107,2012,181,,Turvey Park (NSW)/NSW-ACT U18/Wagga (NSW)
+2018,Sydney Swans,CD_I294036,George,Hewett,1995-12-29,2013,National Draft,32,2016,187,,Broughton-Mundoora (SA)/North Adelaide (SANFL)/Sydney
+2018,Sydney Swans,CD_I294469,Aliir,Aliir,1994-09-05,2013,National Draft,44,2016,194,,Aspley (Qld)/East Fremantle (WAFL)/Sydney
+2018,Sydney Swans,CD_I294638,Daniel,Robinson,1994-07-03,2014,rookieElevation,,2015,184,,Mosman Swans (NSW)
+2018,Sydney Swans,CD_I294737,Callum,Sinclair,1989-09-23,2014,rookieElevation,,2013,199,,Beaumaris (Vic)/Port Melb (VFL)/Subiaco (WAFL)/West Coast
+2018,Sydney Swans,CD_I295342,Jake,Lloyd,1993-09-20,2025,Rookie Elevation,7,2014,182,,Horsham Demons (Vic)/North Ballarat U18
+2018,Sydney Swans,CD_I295695,Dean,Towers,1990-05-04,2012,nationalDraft,22,2014,189,,Colac (Vic)/North Ballarat (VFL)
+2018,Sydney Swans,CD_I296840,Harrison,Marsh,1994-01-13,2012,nationalDraft,44,2016,189,,SWFL
+2018,Sydney Swans,CD_I297107,James,Rose,1996-04-16,2014,nationalDraft,37,2016,186,,"Scotch College, Adelaide (SA)/Sturt (SANFL)"
+2018,Sydney Swans,CD_I297907,Nic,Newman,1993-01-15,2016,Rookie Elevation,,2017,186,,Mornington (Vic)/Frankston (VFL)/Sydney
+2018,Sydney Swans,CD_I298112,Jordan,Foote,1996-01-02,,,,,183,,
+2018,Sydney Swans,CD_I298144,Sam,Naismith,1992-07-16,2015,rookieElevation,,2014,206,,North Shore (NSW)/Sydney Swans/Port Melbourne (VFL)
+2018,Sydney Swans,CD_I298539,Isaac,Heeney,1996-05-05,2014,National Draft,18,2015,185,,Cardiff (NSW)
+2018,Sydney Swans,CD_I990291,Darcy,Cameron,1995-07-18,2016,National Draft,48,2018,204,,North Albany (WA)/Claremont (WAFL)/Sydney
+2018,Sydney Swans,CD_I991988,Zak,Jones,1995-03-15,,,,,182,,
+2018,Sydney Swans,CD_I992242,Jordan,Dawson,1997-04-09,2015,National Draft,56,2017,190,,Robe (SA)/Sturt (SANFL)/Sydney
+2018,Sydney Swans,CD_I993905,Callum,Mills,1997-04-02,2015,National Draft,3,2016,188,,North Shore (NSW)
+2018,Sydney Swans,CD_I996743,Lewis,Melican,1996-11-04,2017,Rookie Elevation,,2017,194,,Birregurra (Vic)/Geelong U18
+2018,Sydney Swans,CD_I996765,Tom,Papley,1996-07-13,2016,Rookie Elevation,,2016,177,,Bunyip (Vic)/Gippsland U18
+2018,Sydney Swans,CD_I997100,Will,Hayward,1998-10-26,2016,National Draft,21,2017,186,,Walkerville (SA)/St Peter's College (SA)/North Adelaide (SANFL)/Sydney Swans
+2018,Sydney Swans,CD_I997842,Colin,O'Riordan,1995-10-12,,,,,186,,
+2018,Sydney Swans,CD_I998103,Oliver,Florent,1998-07-22,2016,National Draft,11,2017,184,,Beaumaris (Vic)/Mentone Grammar (Vic)/Sandringham U18/Sydney Swans
+2018,Sydney Swans,CD_I998208,Jake,Brown,1998-03-19,,,,,181,,
+2018,Sydney Swans,CD_I998662,Jack,Maibaum,1998-03-27,,,,,195,,
+2018,Fremantle,CD_I1000980,Lloyd,Meek,1998-04-22,2017,National Draft,69,2021,203,,SMW Rovers (Vic)/GWV U18/North Ballarat (VFL)/Fremantle
+2018,Fremantle,CD_I1002232,Andrew,Brayshaw,1999-11-08,2017,National Draft,2,2018,185,,Hampton Rovers (Vic)/Haileybury College (Vic)/Sandringham U18
+2018,Fremantle,CD_I1002239,Adam,Cerra,1999-10-07,2017,National Draft,5,2018,188,,Norwood (Vic)/Wesley College (Vic)/Eastern U18/Fremantle
+2018,Fremantle,CD_I1002353,Mitch,Crowden,1999-04-28,,,,,175,,
+2018,Fremantle,CD_I1002354,Stefan,Giro,1999-03-10,,,,,177,,
+2018,Fremantle,CD_I1002372,Hugh,Dixon,1999-02-26,,,,,197,,
+2018,Fremantle,CD_I1003132,Tom,North,1999-02-14,,,,,185,,
+2018,Fremantle,CD_I220096,Aaron,Sandilands,1982-12-06,2002,rookieElevation,,2003,211,,Mt Barker (WA)/East Fremantle (WAFL)
+2018,Fremantle,CD_I230107,Michael,Johnson,1984-10-20,2003,preseason,8,2005,195,,Belmont (WA)/Perth (WAFL)
+2018,Fremantle,CD_I240052,David,Mundy,1985-07-20,2003,nationalDraft,19,2005,192,,Seymour (Vic)/Murray U18
+2018,Fremantle,CD_I240266,Lee,Spurr,1987-07-27,2012,rookieElevation,93,2012,182,,Morningside (Qld)/Central District (SANFL)
+2018,Fremantle,CD_I250063,Danyle,Pearce,1986-04-07,2005,rookieElevation,,2005,178,,Fitzroy (SA)/Sturt (SANFL)/Port Adelaide
+2018,Fremantle,CD_I260069,Hayden,Ballantyne,1987-07-16,2008,nationalDraft,21,2009,175,,Baldivis (WA)/Peel Thunder (WAFL)
+2018,Fremantle,CD_I280336,Stephen,Hill,1990-05-01,2008,nationalDraft,3,2009,182,,Quinns District (WA)/West Perth (WAFL)
+2018,Fremantle,CD_I281007,Michael,Walters,1991-01-07,2008,nationalDraft,53,2009,176,,Midvale (WA)/Swan Districts (WAFL)
+2018,Fremantle,CD_I290733,Cam,Sutcliffe,1992-05-23,2011,nationalDraft,71,2012,187,,Kadina (SA)Woodville-West Torrens (SA)/Frem/Port Adel (SANFL)
+2018,Fremantle,CD_I290817,Brandon,Matera,1992-03-11,2010,other,,2011,175,,Bullcreek Leeming (WA)/South Frem (WAFL)/Gold Coast
+2018,Fremantle,CD_I291570,Nat,Fyfe,1991-09-18,2009,nationalDraft,20,2010,191,,Lake Grace (WA)/Claremont (WAFL)
+2018,Fremantle,CD_I291594,Harley,Bennell,1992-10-02,2010,nationalDraft,2,2011,185,,Pinjarra (WA)/Peel Thunder (WAFL)/Gold Coast/Fremantle
+2018,Fremantle,CD_I291792,Tommy,Sheridan,1993-10-28,2019,rookieElevation,28,2012,187,,Riddells Creek (Vic)/Calder U18/Fremantle
+2018,Fremantle,CD_I291949,Shane,Kersten,1993-03-15,2011,nationalDraft,34,2014,191,,Lakes (WA)/South Fremantle (WAFL)/Geelong
+2018,Fremantle,CD_I293535,Lachie,Neale,1993-05-24,2011,National Draft,58,2012,177,,Kybybolite (SA)/St Peter's Coll (SA)/Glenelg (SANFL)/Fremantle
+2018,Fremantle,CD_I293854,Matt,Taberner,1993-06-17,2013,rookieElevation,70,2013,198,,Myrtleford (Vic)/Murray U18
+2018,Fremantle,CD_I294125,Nathan,Wilson,1993-01-07,2011,other,,2012,185,,Mandurah Centrals (WA)/Peel Thunder (WAFL)/GWS
+2018,Fremantle,CD_I295222,Joel,Hamling,1993-04-09,2024,Rookie Elevation,33,2015,194,,Cable Beach (WA)/Claremont (WAFL)/Geelong List/Western Bulldogs/Fremantle/Sydney Swans
+2018,Fremantle,CD_I295584,Bradley,Hill,1993-07-09,2011,National Draft,33,2012,182,,Quinns District (WA)/West Perth (WAFL)/Hawthorn/Fremantle
+2018,Fremantle,CD_I296317,Scott,Jones,1995-05-20,,,,,205,,
+2018,Fremantle,CD_I298264,Ed,Langdon,1996-02-01,2014,National Draft,54,2015,182,,Glen Iris (Vic)/Melb Grammar (Vic)/Sandringham U18/Fremantle
+2018,Fremantle,CD_I298352,Ryan,Nyhuis,1996-09-06,2018,rookieElevation,37,,189,,Nightcliff (NT)/NT Thunder (NEAFL)
+2018,Fremantle,CD_I298409,Alex,Pearce,1995-06-09,2013,National Draft,37,2015,201,,Ulverstone (Tas)/Devonport (Tas)
+2018,Fremantle,CD_I298450,Connor,Blakely,1996-03-02,,,,,187,,
+2018,Fremantle,CD_I991917,Michael,Apeness,1995-01-28,2013,nationalDraft,17,2015,200,,Donvale (Vic)/Eastern U18
+2018,Fremantle,CD_I992059,Sam,Switkowski,1996-11-20,2017,National Draft,73,2018,179,,Research (Vic)/Northern U18/Box Hill Hawks (VFL)
+2018,Fremantle,CD_I993192,Brady,Grey,1995-07-20,,,,,180,,
+2018,Fremantle,CD_I993816,Darcy,Tucker,1997-01-23,,,,,184,,
+2018,Fremantle,CD_I995192,Cam,McCarthy,1995-04-01,2013,nationalDraft,14,2014,194,,South Coogee (WA)/South Frem (WAFL)/GWS
+2018,Fremantle,CD_I996580,Ethan,Hughes,1994-12-07,,,,,187,,
+2018,Fremantle,CD_I997033,Brennan,Cox,1998-08-13,2016,National Draft,41,2017,195,,Woodville South (SA)/Woodville-West Torrens (SANFL)
+2018,Fremantle,CD_I997933,Griffin,Logue,1998-04-13,2016,National Draft,8,2017,193,,Kalamunda (WA)/Guildford Grammar (WA)/Swan Dists (WAFL)/Fremantle
+2018,Fremantle,CD_I998115,Taylin,Duman,1998-04-18,,,,,193,,
+2018,Fremantle,CD_I998145,Sean,Darcy,1998-06-12,2016,National Draft,38,2017,203,,Cobden (Vic)/Xavier College (Vic)/Geelong U18
+2018,Fremantle,CD_I998180,Bailey,Banfield,1998-02-26,2020,Rookie Elevation,22,2018,190,,Swanbourne (WA)/Scotch College (WA)/Claremont (WAFL)
+2018,Fremantle,CD_I998192,Luke,Strnadica,1998-01-01,,,,,204,,
+2018,Fremantle,CD_I998659,Luke,Ryan,1996-02-06,2016,National Draft,66,2017,186,,Moonee Valley (Vic)/Calder U18/Maribyrnong Park/Coburg (VFL)
+2018,GWS GIANTS,CD_I1001396,Isaac,Cumming,1998-08-11,2016,National Draft,20,2018,188,MEDIUM_DEFENDER,North Broken Hill (NSW)/North Adelaide (SANFL)/WSU (NEAFL)/GWS GIANTS
+2018,GWS GIANTS,CD_I1002251,Brent,Daniels,1999-03-09,2017,National Draft,27,2018,172,MEDIUM_FORWARD,Nyah-Nyah West United (Vic)/Geelong Gram (Vic)/Bendigo U18
+2018,GWS GIANTS,CD_I1002296,Nicholas,Shipley,1999-06-25,,,,,188,MIDFIELDER,
+2018,GWS GIANTS,CD_I1004286,Zac,Langdon,1995-11-13,2017,nationalDraft,56,2018,175,MEDIUM_FORWARD,Dampier Sharks / GGS
+2018,GWS GIANTS,CD_I1004894,Aiden,Bonar,1999-03-08,,,,,191,MEDIUM_FORWARD,
+2018,GWS GIANTS,CD_I1005247,Sam,Taylor,1999-05-05,2017,National Draft,28,2018,198,KEY_DEFENDER,Upper Swan (WA)/Guilford Grammar (WA)/Swan Dists (WAFL)
+2018,GWS GIANTS,CD_I1007238,Jake,Stein,1994-01-17,,,,,192,KEY_DEFENDER,
+2018,GWS GIANTS,CD_I1009708,Jack,Buckley,1997-12-17,2017,Cat B Rookie,,2020,195,MIDFIELDER_FORWARD,University of NSW-Eastern Suburbs (NSW)
+2018,GWS GIANTS,CD_I240156,Ryan,Griffen,1986-07-27,2004,nationalDraft,3,2005,192,MEDIUM_FORWARD,oolwa (SA)/South Adelaide (SANFL)/Western Bulldogs
+2018,GWS GIANTS,CD_I240336,Brett,Deledio,1987-04-18,2004,nationalDraft,1,2005,188,MIDFIELDER,Kyabram (Vic)/Murray U18/Richmond
+2018,GWS GIANTS,CD_I240700,Heath,Shaw,1985-11-27,2003,fatherSon,48,2005,183,MEDIUM_DEFENDER,Diamond Creek (Vic)/Northern U18/Collingwood
+2018,GWS GIANTS,CD_I261189,Tim,Mohr,1988-10-19,2018,rookieElevation,43,2012,196,KEY_DEFENDER,Launceston (Tas)/Tasmania U18/Tas (VFL)/Casey (VFL)/GWS
+2018,GWS GIANTS,CD_I261374,Sam,Reid,1989-11-07,2020,rookieElevation,9,2008,188,MEDIUM_FORWARD,Zillmere (Qld)/Western Bulldogs/GWS (NEAFL)
+2018,GWS GIANTS,CD_I270340,Dawson,Simpson,1989-02-17,2007,nationalDraft,34,2010,210,RUCK,Barnawartha (Vic)/Murray U18/Geelong
+2018,GWS GIANTS,CD_I271015,Matt,de Boer,1990-03-10,2010,rookieElevation,100,2009,189,MEDIUM_FORWARD,Swanbourne (WA)/Claremont (WAFL)/Fremantle
+2018,GWS GIANTS,CD_I280109,Callan,Ward,1990-04-10,2007,nationalDraft,19,2008,187,MIDFIELDER,Spotswood (Vic)/Western U18/Western Bulldogs
+2018,GWS GIANTS,CD_I280804,Phil,Davis,1990-08-30,2022,rookieElevation,3,2010,197,KEY_DEFENDER,St Peter's College (SA)/North Adelaide (SANFL)/Adelaide
+2018,GWS GIANTS,CD_I280969,Tom,Scully,1991-05-15,2009,nationalDraft,1,2010,181,MIDFIELDER,Narre Warren (Vic)/Haileybury Coll (Vic)/Dande U18/Melb/GWS
+2018,GWS GIANTS,CD_I290314,Lachlan,Keeffe,1990-04-14,2024,rookieElevation,11,2011,204,KEY_DEFENDER,Marist College Brisbane (Qld)/Collingwood
+2018,GWS GIANTS,CD_I290675,Daniel,Lloyd,1992-02-18,,,,,186,MEDIUM_FORWARD,
+2018,GWS GIANTS,CD_I291509,Adam,Kennedy,1992-07-12,2023,rookieElevation,14,2012,183,MEDIUM_DEFENDER,Melton (Vic)/Western U18
+2018,GWS GIANTS,CD_I291777,Dylan,Buckley,1993-03-16,2017,rookieElevation,15,2013,179,MEDIUM_FORWARD,Ivanhoe (Vic)/Ivanhoe Grammar (Vic)/Northern U18/Carlton
+2018,GWS GIANTS,CD_I291783,Dylan,Shiel,1993-03-09,2011,other,,2012,182,MIDFIELDER,Edithvale-Aspendale (Vic)/Caulfield Gram (Vic)/Dande U18/GWS
+2018,GWS GIANTS,CD_I291797,Matthew,Buntine,1993-10-19,2011,nationalDraft,5,2012,189,MEDIUM_DEFENDER,Berwick (Vic)/Dandenong U18
+2018,GWS GIANTS,CD_I291819,Adam,Tomlinson,1993-08-10,,,,,193,MIDFIELDER,
+2018,GWS GIANTS,CD_I291821,Jonathon,Patton,1993-05-20,2011,nationalDraft,1,2012,198,KEY_FORWARD,Scoresby (Vic)/Eastern U18/GWS
+2018,GWS GIANTS,CD_I291969,Stephen,Coniglio,1993-12-15,2011,National Draft,2,2012,182,MIDFIELDER,Upper Swan (WA)/Swan Districts (WAFL)
+2018,GWS GIANTS,CD_I293845,Jeremy,Cameron,1993-04-01,2011,Other,,2012,196,KEY_FORWARD,Dartmoor (Vic)/North Ballarat U18/GWS
+2018,GWS GIANTS,CD_I294305,Lachie,Whitfield,1994-07-18,2012,National Draft,1,2013,185,MEDIUM_DEFENDER,Mount Martha (Vic)/Mornington (Vic)/Peninsula Gram (Vic)/Dand U18
+2018,GWS GIANTS,CD_I294508,Aidan,Corr,1994-05-17,2012,National Draft,14,2013,195,KEY_DEFENDER,Macleod (Vic)/Northern U18/GWS
+2018,GWS GIANTS,CD_I294685,Zac,Williams,1994-09-20,2013,Rookie Elevation,95,2013,186,MEDIUM_DEFENDER,Albury (NSW)/NSW-ACT U18/Murray U18/GWS
+2018,GWS GIANTS,CD_I295265,Nick,Haynes,1992-05-18,2011,National Draft,7,2012,192,MEDIUM_DEFENDER,Frankston Bombers (Vic)/Dandenong U18
+2018,GWS GIANTS,CD_I295344,Toby,Greene,1993-09-25,2011,National Draft,11,2012,182,MEDIUM_FORWARD,Ashburton (Vic)/Wesley College (Vic)/Oakleigh U18
+2018,GWS GIANTS,CD_I296347,Josh,Kelly,1995-02-12,2013,National Draft,2,2014,184,MIDFIELDER,East Brighton (Vic)/Brighton Grammar (Vic)/Sandringham U18
+2018,GWS GIANTS,CD_I298111,Jeremy,Finlayson,1996-02-09,,,,,197,MEDIUM_DEFENDER,
+2018,GWS GIANTS,CD_I990740,Rory,Lobb,1993-02-09,2013,National Draft,29,2016,207,RUCK,Bassendean (WA)/Swan Districts (WAFL)/GWS/Fremantle
+2018,GWS GIANTS,CD_I993107,Harry,Himmelberg,1996-05-08,2015,National Draft,16,2016,195,KEY_FORWARD,Mangoplah-CUE (NSW)/NSW-ACT U18/Eastlake (NEAFL)
+2018,GWS GIANTS,CD_I993894,Lachie,Tiziani,1997-03-13,2016,nationalDraft,54,,189,MEDIUM_FORWARD,North Broken Hill (NSW)/Albury (NSW)/Murray U18
+2018,GWS GIANTS,CD_I993902,Matt,Flynn,1997-09-13,2015,National Draft,41,2021,202,RUCK,Narrandera (NSW)/NSW-ACT U18/GWS Giants
+2018,GWS GIANTS,CD_I993903,Jacob,Hopper,1997-02-06,2015,National Draft,7,2016,187,MIDFIELDER,Leeton-Whitton United (NSW)/North Ballarat U18/GWS
+2018,GWS GIANTS,CD_I998172,Tim,Taranto,1998-01-28,2016,National Draft,2,2017,188,MIDFIELDER,Mordialloc Braeside (Vic)/St Kevin's College (Vic)/Sandringham U18/GWS
+2018,GWS GIANTS,CD_I998205,Harry,Perryman,1998-12-19,2016,National Draft,14,2017,187,MEDIUM_DEFENDER,Collingullie-Glenfield Park (NSW)/NSW-ACT U18/GWS GIANTS
+2018,GWS GIANTS,CD_I998215,Will,Setterfield,1998-02-05,2016,National Draft,5,2017,192,MIDFIELDER_FORWARD,Albury (NSW)/Scots School (NSW)/Sandringham U18/GWS/Carlton
+2018,GWS GIANTS,CD_I998225,Zachary,Sproule,1998-05-12,,,,,198,MIDFIELDER_FORWARD,
+2018,Richmond,CD_I1000061,Callum,Coleman-Jones,1999-06-13,2017,National Draft,20,2019,200,,Unley (SA)/Scotch College (SA)/Sturt (SANFL)/Richmond
+2018,Richmond,CD_I1000223,Liam,Baker,1998-01-27,2024,Rookie Trade,,2018,173,,Lake Grace (WA)/West Perth (WAFL)/Subiaco (WAFL)/Richmond
+2018,Richmond,CD_I1000981,Daniel,Rioli,1997-04-16,2015,National Draft,15,2016,179,,St Mary's (NT)/East Point (Vic)/St Pat's Coll (Vic)/N Ball U18/Richmond
+2018,Richmond,CD_I1002227,Jack,Higgins,1999-03-19,2017,National Draft,17,2018,178,,East Malvern (Vic)/Oakleigh U18/Richmond
+2018,Richmond,CD_I1002231,Patrick,Naish,1999-01-15,,,,,183,,
+2018,Richmond,CD_I1002245,Noah,Balta,1999-10-23,2017,National Draft,25,2019,194,,Essendon Doutta Stars (Vic)/Calder U18
+2018,Richmond,CD_I1002403,Ben,Miller,1999-08-31,2017,National Draft,63,2021,198,,Railways Kalgoorlie (WA)/Subiaco (WAFL)
+2018,Richmond,CD_I1006276,Derek,Eggmolesse-Smith,1998-05-04,,,,,180,,
+2018,Richmond,CD_I250298,Shaun,Grigg,1988-04-19,2006,nationalDraft,19,2007,190,,Redan (Vic)/North Ballarat U18/Carlton
+2018,Richmond,CD_I250312,Bachar,Houli,1988-05-12,2006,nationalDraft,42,2007,180,,Spotswood (Vic)/Western U18/Essendon
+2018,Richmond,CD_I250395,Jack,Riewoldt,1988-10-31,2006,nationalDraft,13,2007,193,,Clarence (Tas)/Tasmania U18
+2018,Richmond,CD_I260930,Shane,Edwards,1988-10-25,2006,nationalDraft,26,2007,182,,Golden Grove (SA)/North Adelaide (SANFL)
+2018,Richmond,CD_I261362,Alex,Rance,1989-10-09,2007,nationalDraft,18,2009,194,,Noranda (WA)/Swan Districts (WAFL)
+2018,Richmond,CD_I270737,Shaun,Hampson,1988-03-21,2006,nationalDraft,17,2007,201,,Mt Gravatt (Qld)/Carlton
+2018,Richmond,CD_I270896,Trent,Cotchin,1990-04-07,2007,nationalDraft,2,2008,183,,PEGS (Vic)/Northern U18
+2018,Richmond,CD_I280747,Ben,Griffiths,1991-09-17,2009,nationalDraft,19,2010,200,,Blackburn (Vic)/Eastern U18
+2018,Richmond,CD_I280819,Dylan,Grimes,1991-07-16,2009,preseason,2,2010,194,,Hurstbridge (Vic)/Northern U18
+2018,Richmond,CD_I290032,Kane,Lambert,1991-11-26,,,,,178,,
+2018,Richmond,CD_I290073,Sam,Lloyd,1990-03-03,2013,nationalDraft,66,2014,181,,Deniliquin (NSW)/Geel Gram (Vic)/Geel U18/Frankston (VFL)/Rich
+2018,Richmond,CD_I290198,David,Astbury,1991-02-26,2009,nationalDraft,35,2010,195,,Tatyoon (Vic)/North Ballarat U18
+2018,Richmond,CD_I290623,Josh,Caddy,1992-09-28,2010,nationalDraft,7,2011,186,,Eltham (Vic)/Northern U18/Gold Coast/Geelong
+2018,Richmond,CD_I290627,Dion,Prestia,1992-10-12,2010,National Draft,9,2011,175,,West Lalor (Vic)/Assumption Coll (Vic)/Calder U18/Gold Coast
+2018,Richmond,CD_I290671,Anthony,Miles,1992-02-28,2011,zone,,2012,180,,North Albury (NSW)/Murray U18/GWS/Richmond
+2018,Richmond,CD_I290823,Reece,Conca,1992-08-12,2010,nationalDraft,6,2011,181,,Victoria Park (WA)/Perth (WAFL)/Richmond
+2018,Richmond,CD_I290847,Dustin,Martin,1991-06-26,2009,nationalDraft,3,2010,187,,Castlemaine (Vic)/Bendigo U18
+2018,Richmond,CD_I291891,Jacob,Townsend,1993-06-20,2020,rookieElevation,5,2012,187,,Leeton-Whitton (NSW)/NSW-ACT U18/GWS/Richmond/Essendon
+2018,Richmond,CD_I293713,Brandon,Ellis,1993-08-03,2011,nationalDraft,15,2012,181,,West Coburg (Vic)/Calder U18/Richmond
+2018,Richmond,CD_I294592,Kamdyn,McIntosh,1994-04-03,2012,nationalDraft,31,2015,191,,Pinjarra (WA)/Peel Thunder (WAFL)
+2018,Richmond,CD_I294674,Nick,Vlastuin,1994-04-19,2012,National Draft,9,2013,187,,Eltham (Vic)/Northern U18
+2018,Richmond,CD_I295203,Nathan,Broad,1993-04-15,2015,National Draft,67,2016,192,,Upper Swan (WA)/Swan Districts (WAFL)
+2018,Richmond,CD_I296306,Nathan,Drummond,1995-01-19,,,,,183,,
+2018,Richmond,CD_I298174,Toby,Nankervis,1994-08-12,2013,National Draft,35,2015,199,,Georgetown (Tas)/North Launceston (Tas)/Sydney
+2018,Richmond,CD_I298358,Oleg,Markov,1996-05-08,,,,,188,,
+2018,Richmond,CD_I990827,Jack,Graham,1998-02-25,2016,National Draft,53,2017,181,,Tea Tree Gully (SA)/North Adelaide (SANFL)
+2018,Richmond,CD_I991933,Jason,Castagna,1996-07-12,,,,,183,,
+2018,Richmond,CD_I991953,Corey,Ellis,1996-10-09,,,,,186,,
+2018,Richmond,CD_I992015,Connor,Menadue,1996-09-19,,,,,187,,
+2018,Richmond,CD_I992049,Jayden,Short,1996-01-24,2016,Rookie Elevation,,2016,178,,Bundoora (Vic)/Northern U18
+2018,Richmond,CD_I992374,Dan,Butler,1996-06-03,2014,National Draft,67,2017,182,,Lake Wendouree (Vic)/North Ballarat U18/Richmond
+2018,Richmond,CD_I993993,Shai,Bolton,1998-12-08,2016,National Draft,29,2017,176,,Forrestdale (WA)/South Fremantle (WAFL)/Richmond
+2018,Richmond,CD_I994077,Mabior,Chol,1997-01-29,2018,Rookie Elevation,45,2016,200,,Yeronga (Qld)/Aspley (NEAFL)/Richmond/Gold Coast Suns
+2018,Richmond,CD_I997230,Tyson,Stengle,1998-10-19,2018,Rookie Trade,,2017,175,,Portland (SA)/LeFevre HS (SA)W-WT (SANFL)/Rich/Adel/W-WT (SANFL)
+2018,Richmond,CD_I998218,Ryan,Garthwaite,1998-06-30,,,,,194,,
+2018,Richmond,CD_I998529,Ivan,Soldo,1996-04-14,2017,Rookie Elevation,,2017,204,,Northern U18/Richmond
+2018,Richmond,CD_I998569,Callum,Moore,1996-09-03,,,,,193,,
+2018,Melbourne,CD_I1000840,Lachlan,Filipovic,1998-08-29,2016,rookieElevation,8,,200,,Ormond (Vic)/Sandringham U18
+2018,Melbourne,CD_I1001438,Bayley,Fritsch,1996-12-06,2017,National Draft,31,2018,188,,Coldstream (Vic)/Casey (VFL)
+2018,Melbourne,CD_I1001449,Mitch,Hannan,1994-03-09,,,,,190,,
+2018,Melbourne,CD_I1002282,Charlie,Spargo,1999-11-25,2017,National Draft,29,2018,172,,Albury (NSW)/Murray U18/Melbourne
+2018,Melbourne,CD_I1003546,Joel,Smith,1996-02-25,,,,,191,,
+2018,Melbourne,CD_I1007125,Corey,Maynard,1991-10-07,2016,other,,2018,185,,Hampton Rovers (Vic)
+2018,Melbourne,CD_I1008855,Oskar,Baker,1998-05-25,2017,National Draft,48,2019,184,,Wilston Grange (Qld)/Aspley (NEAFL)/Melbourne
+2018,Melbourne,CD_I1008893,Harrison,Petty,1999-11-12,2017,National Draft,37,2018,197,,Wudinna United (SA)/Rostrevor College (SA)/Norwood (SANFL)
+2018,Melbourne,CD_I250089,Jordan,Lewis,1986-04-24,2004,nationalDraft,7,2005,186,,Warrnambool (Vic)/Geelong U18/Hawthorn
+2018,Melbourne,CD_I250222,Nathan,Jones,1988-01-20,2005,nationalDraft,12,2006,180,,Mt Eliza (Vic)/Dandenong U18
+2018,Melbourne,CD_I261142,Bernie,Vince,1985-10-02,2005,nationalDraft,32,2006,186,,CMS Crows (SA)/Woodville-West Torrens (SANFL)/Adelaide
+2018,Melbourne,CD_I270653,Jeff,Garlett,1989-08-03,2010,rookieElevation,85,2009,180,,Burracoppin (WA)/Swan Districts (WAFL)/Carlton
+2018,Melbourne,CD_I280824,Jake,Melksham,1991-08-29,2023,Rookie Elevation,12,2010,186,,Oak Park (Vic)/PEGS (Vic)/Calder U18/Essendon
+2018,Melbourne,CD_I281280,Neville,Jetta,1990-02-12,2008,nationalDraft,51,2009,180,,Carey Park (WA)/Swan Districts (WAFL)
+2018,Melbourne,CD_I290160,Michael,Hibberd,1990-01-03,2010,preseason,4,2011,187,,Somerville (Vic)/Dandenong U18/Frankston (VFL)/Essendon
+2018,Melbourne,CD_I290528,Max,Gawn,1991-12-30,2009,National Draft,34,2011,209,,Ormond (Vic)/Sandringham U18
+2018,Melbourne,CD_I291533,Tom,McDonald,1992-09-18,2010,National Draft,53,2011,195,,Edenhope-Apsley (Vic)/North Ballarat U18
+2018,Melbourne,CD_I291784,Dom,Tyson,1993-06-08,2011,nationalDraft,3,2012,186,,Camberwell (Vic)/Trinity Grammar (Vic)/Oakleigh U18/GWS/Melb
+2018,Melbourne,CD_I291802,Tomas,Bugg,1993-04-05,2018,rookieElevation,19,2012,183,,Gembrook (Vic)/Caulfield Gram (Vic)/Gippsland U18/GWS/Melb
+2018,Melbourne,CD_I291902,Jack,Viney,1994-04-13,2012,Father/Son,26,2013,179,,Ashburton (Vic)/Carey Grammar (Vic)/Oakleigh U18/Casey (VFL)
+2018,Melbourne,CD_I292029,Cameron,Pedersen,1987-03-17,2011,rookieElevation,84,2011,193,,Mooroolbark (Vic)/Box Hill Hawks (VFL)/North Melbourne
+2018,Melbourne,CD_I293738,Sam,Frost,1993-08-28,2012,rookieElevation,83,2012,194,,Ormond (Vic)/Wesley College (Vic)/Sandr U18/GWS/Melbourne
+2018,Melbourne,CD_I294570,Dean,Kent,1994-02-24,2012,nationalDraft,48,2013,181,,Federals (WA)/Perth (WAFL)/Melbourne
+2018,Melbourne,CD_I294675,Josh,Wagner,1994-06-24,2016,rookieElevation,,2016,189,,Aspley (NEAFL)
+2018,Melbourne,CD_I294823,Tim,Smith,1991-02-20,2016,rookieElevation,25,,192,,Upper Ferntree Gully (Vic)/Casey (VFL)
+2018,Melbourne,CD_I296324,Jesse,Hogan,1995-02-12,2013,Other,2,2015,196,,Marist (WA)/Claremont (WAFL)/Melbourne/Fremantle
+2018,Melbourne,CD_I296343,Jay,Kennedy Harris,1995-03-21,2013,nationalDraft,40,2014,173,,Kew Comets (Vic)/Oakleigh U18
+2018,Melbourne,CD_I296359,Christian,Salem,1995-07-15,2013,National Draft,9,2014,184,,Hampton Rovers (Vic)/Sandringham U18
+2018,Melbourne,CD_I296420,Alex,Neal-Bullen,1996-01-09,2014,National Draft,40,2015,182,,Plympton (SA)/Glenelg (SANFL)/Melbourne
+2018,Melbourne,CD_I297139,Billy,Stretch,1996-09-08,2014,fatherSon,42,2015,180,,Henley (SA)/Glenelg (SANFL)
+2018,Melbourne,CD_I297899,James,Harmes,1995-10-05,2015,Rookie Elevation,,2015,186,,Devon Meadows (Vic)/Dandenong U18/Melbourne
+2018,Melbourne,CD_I297990,Aaron,vandenBerg,1992-03-03,,,,,188,,
+2018,Melbourne,CD_I298210,Christian,Petracca,1996-01-04,2014,National Draft,2,2016,187,,Beverley Hills (Vic)/Eastern U18/Melbourne
+2018,Melbourne,CD_I298279,Angus,Brayshaw,1996-01-09,,,,,188,,
+2018,Melbourne,CD_I298281,Jake,Lever,1996-03-05,2014,National Draft,14,2015,194,,Romsey (Vic)/Calder U18/Adelaide
+2018,Melbourne,CD_I992465,Declan,Keilty,1995-05-08,2016,rookieElevation,41,2019,194,,Newborough Hawks (Vic)/Casey (VFL)
+2018,Melbourne,CD_I992472,Oscar,McDonald,1996-03-18,2014,National Draft,53,2015,196,,Edenhope-Apsley (Vic)/North Ballarat U18/Melbourne/Williamstown
+2018,Melbourne,CD_I993806,Sam,Weideman,1997-06-26,,,,,197,,
+2018,Melbourne,CD_I993823,Mitch,King,1997-01-01,2015,nationalDraft,42,,200,,Wodonga (Vic)/Murray U18
+2018,Melbourne,CD_I993996,Dion,Johnstone,1998-06-01,2016,nationalDraft,64,2017,180,,North Warrnambool (Vic)/Oakleigh U18
+2018,Melbourne,CD_I994385,Jayden,Hunt,1995-04-03,,,,,188,,
+2018,Melbourne,CD_I996498,Harley,Balic,1997-01-05,2015,nationalDraft,38,,187,,Mordialloc-Braeside (Vic)/Sandringham U18/Fremantle
+2018,Melbourne,CD_I996701,Clayton,Oliver,1997-07-22,2015,National Draft,4,2016,189,,Mooroopna (Vic)/Bendigo U18/Murray U18/Melbourne
+2018,Melbourne,CD_I999233,Pat,McKenna,1996-08-12,2014,nationalDraft,23,,186,,Gisborne (Vic)/GWS Giants List
+2018,West Coast Eagles,CD_I1002300,Jarrod,Brander,1999-02-11,,,,,197,,
+2018,West Coast Eagles,CD_I1002390,Callan,England,1999-10-15,,,,,177,,
+2018,West Coast Eagles,CD_I1004356,Brayden,Ainsworth,1998-11-21,2017,nationalDraft,32,2018,184,,Ports Esperance (WA)/Subiaco (WAFL)/Perth (WAFL)
+2018,West Coast Eagles,CD_I1004364,Liam,Ryan,1996-10-02,2017,National Draft,26,2018,181,,"Rovers, Geraldton (WA)/Subiaco (WAFL)/West Coast"
+2018,West Coast Eagles,CD_I1004385,Oscar,Allen,1999-03-19,2017,National Draft,21,2019,196,,Whitford (WA)/West Perth (WAFL)/West Coast
+2018,West Coast Eagles,CD_I1006550,Jack,Petruccelle,1999-04-12,,,,,188,,
+2018,West Coast Eagles,CD_I1009163,Ryan,Burrows,1998-11-13,2017,rookieElevation,13,,188,,WAFL
+2018,West Coast Eagles,CD_I240119,Mark,LeCras,1986-08-30,2004,nationalDraft,37,2005,183,,CMCFL
+2018,West Coast Eagles,CD_I240283,Shannon,Hurn,1987-09-04,2005,nationalDraft,13,2006,187,,Angaston (SA)/Central District (SANFL)
+2018,West Coast Eagles,CD_I240406,Josh J.,Kennedy,1987-08-25,2005,nationalDraft,4,2006,196,,Northampton (WA)/East Fremantle (WAFL)/Carlton
+2018,West Coast Eagles,CD_I250317,Eric,Mackenzie,1988-05-19,2006,nationalDraft,29,2007,197,,Claremont JFC (WA)/Claremont (WAFL)
+2018,West Coast Eagles,CD_I261214,Will,Schofield,1989-01-24,2006,nationalDraft,50,2007,197,,Newtown &amp; Chilwell (Vic)/Geelong College (Vic)/Geelong U18
+2018,West Coast Eagles,CD_I261290,Chris,Masten,1989-05-02,2007,nationalDraft,3,2008,180,,Rossmoyne (WA)/East Fremantle (WAFL)
+2018,West Coast Eagles,CD_I271045,Nic,Naitanui,1990-05-04,2008,nationalDraft,2,2009,202,,Midvale (WA)/Swan Districts (WAFL)
+2018,West Coast Eagles,CD_I280078,Luke,Shuey,1990-06-02,2008,nationalDraft,18,2010,184,,Bulleen-Templestowe (Vic)/Marcellin College (Vic)/Oakleigh U18
+2018,West Coast Eagles,CD_I280959,Nathan,Vardy,1991-06-25,2009,nationalDraft,42,2011,200,,Allies (Vic)/Gippsland U18/Geelong
+2018,West Coast Eagles,CD_I281052,Mark,Hutchings,1991-05-25,2012,nationalDraft,60,2013,181,,West Coast Eagles FC
+2018,West Coast Eagles,CD_I281080,Brad,Sheppard,1991-05-23,2009,nationalDraft,7,2010,187,,Attadale (WA)/East Fremantle (WAFL)
+2018,West Coast Eagles,CD_I281281,Lewis,Jetta,1989-05-04,2009,nationalDraft,14,2010,183,,Bridgetown (WA)/Swan Districts (WAFL)/Sydney
+2018,West Coast Eagles,CD_I281373,Jack,Redden,1990-12-09,2008,nationalDraft,25,2009,190,,Keith (SA)/Glenelg (SANFL)/Brisbane
+2018,West Coast Eagles,CD_I290746,Scott,Lycett,1992-09-26,2010,nationalDraft,29,2011,203,,Thevenard (SA)/Port Adelaide (SANFL)/West Coast
+2018,West Coast Eagles,CD_I290801,Andrew,Gaff,1992-06-16,2010,nationalDraft,4,2011,184,,Kew (Vic)/Carey Grammar (Vic)/Oakleigh U18
+2018,West Coast Eagles,CD_I290826,Jamie,Cripps,1992-04-23,2010,National Draft,24,2011,184,,Northampton (WA)/East Fremantle (WAFL)/St Kilda
+2018,West Coast Eagles,CD_I290838,Jack,Darling,1992-06-13,2010,National Draft,26,2011,191,,Sorrento-Duncraig (WA)/West Perth (WAFL)/West Coast
+2018,West Coast Eagles,CD_I291929,Fraser,McInnes,1993-07-19,2016,rookieElevation,44,2015,198,,South Perth (WA)/Perth (WAFL)
+2018,West Coast Eagles,CD_I291947,Brendon,Ah Chee,1993-12-21,2019,rookieElevation,33,2015,188,,Kelmscott (WA)/South Fremantle (WAFL)/Port Adel
+2018,West Coast Eagles,CD_I292128,Elliot,Yeo,1993-10-01,2011,National Draft,30,2012,191,,Booragoon (WA)/East Fremantle (WAFL)/Brisbane
+2018,West Coast Eagles,CD_I294859,Jeremy,McGovern,1992-04-15,2013,rookieElevation,74,2014,197,,North Albany (WA)/Claremont (WAFL)
+2018,West Coast Eagles,CD_I296225,Willie,Rioli,1995-06-04,,,,,175,,
+2018,West Coast Eagles,CD_I296296,Dom,Sheed,1995-04-10,2013,nationalDraft,11,2014,186,,Mines Rovers (WA)/Subiaco (WAFL)
+2018,West Coast Eagles,CD_I296432,Malcolm,Karpany,1995-06-01,2013,nationalDraft,31,2015,177,,Moonta (SA)/Woodville-West Torrens (SANFL)
+2018,West Coast Eagles,CD_I297703,Luke,Partington,1997-03-05,,,,,181,,
+2018,West Coast Eagles,CD_I298268,Liam,Duggan,1996-12-11,2014,National Draft,11,2015,186,,Bacchus Marsh (Vic)/Western U18
+2018,West Coast Eagles,CD_I298298,Jackson,Nelson,1996-03-15,2014,nationalDraft,51,2015,188,,Geelong Falcons FC
+2018,West Coast Eagles,CD_I298474,Francis,Watson,1995-09-29,,,,,187,,
+2018,West Coast Eagles,CD_I990290,Tom,Barrass,1995-10-08,2013,National Draft,43,2015,197,,Scarborough (WA)/Claremont (WAFL)/West Coast Eagles
+2018,West Coast Eagles,CD_I992111,Matthew,Allen,1997-10-18,,,,,193,,
+2018,West Coast Eagles,CD_I993820,Tom,Cole,1997-05-28,2015,National Draft,36,2016,188,,Sandhurst (Vic)/Bendigo U18
+2018,West Coast Eagles,CD_I993827,Kurt,Mutimer,1997-03-11,,,,,185,,
+2018,West Coast Eagles,CD_I993877,Tony,Olango,1998-09-02,2017,rookieElevation,27,,201,,NEAFL
+2018,West Coast Eagles,CD_I996554,Jake,Waterman,1998-05-06,2016,Father/Son,77,2018,192,,Marist (WA)/Claremont (WAFL)
+2018,West Coast Eagles,CD_I996562,Tarir,Bayok,1998-03-08,,,,,179,,
+2018,West Coast Eagles,CD_I997823,Josh,Rotham,1998-02-25,,,,,193,,
+2018,West Coast Eagles,CD_I998107,Hamish,Brayshaw,1998-02-09,,,,,188,,
+2018,West Coast Eagles,CD_I998414,Daniel,Venables,1998-11-19,2020,rookieElevation,27,2018,187,,Keilor (Vic)/PEGS (Vic)/Western U18

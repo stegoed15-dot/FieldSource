@@ -10,7 +10,8 @@ export default function Redraft() {
     <>
       <h1>Redraft rankings {label && <span className="sub">{label}</span>}</h1>
       <p className="lead">Draft order for this season only, as if every team drafts from scratch.
-        Value is projected season points above a replacement-level player at the same position.</p>
+        Value is expected games times projected points per game above a replacement-level player at
+        the same position, so games a player misses are covered from your bench instead of counting as zero.</p>
       <RankingTable rows={withNews(redraftTrends(rows))} tierKey="value"
         trendLegend="Projected to rank higher or lower by average than he finished last season."
         columns={[

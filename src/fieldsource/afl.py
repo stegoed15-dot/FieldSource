@@ -129,3 +129,50 @@ def fetch_player_stats(match: dict, tok: str, s=None) -> pd.DataFrame:
     payload = get_json(s, PLAYER_STATS_URL.format(match=match["match_id"]),
                        headers={"x-media-mis-token": tok})
     return parse_player_stats(payload, match)
+
+
+TEAMS_URL = "https://aflapi.afl.com.au/afl/v2/teams?pageSize=100"
+SQUAD_URL = "https://aflapi.afl.com.au/afl/v2/squads?teamId={team}&compSeasonId={cs}"
+# AFL field name -> our column name, for each player on a club's list
+DETAIL_FIELDS = {
+    "providerId": "player_id", "firstName": "given_name", "surname": "surname",
+    "dateOfBirth": "dob", "draftYear": "draft_year", "draftType": "draft_type",
+    "draftPosition": "draft_pick", "debutYear": "debut_year", "heightInCm": "height_cm",
+    "position": "afl_position", "recruitedFrom": "recruited_from",
+}
+DETAIL_COLUMNS = ["season", "team", *DETAIL_FIELDS.values()]
+
+
+def parse_squad(payload: dict, season: int, team: str) -> pd.DataFrame:
+    """One club's list for one season: id, date of birth, draft details."""
+    squad = payload.get("squad") or payload
+    players = squad.get("players") or []
+    if not players:
+        return pd.DataFrame(columns=DETAIL_COLUMNS)
+    flat = pd.json_normalize(players)
+    cols = list(flat.columns)
+    out = pd.DataFrame(index=flat.index)
+    for field, name in DETAIL_FIELDS.items():
+        col = _find(cols, field)
+        out[name] = flat[col] if col else pd.NA
+    out["season"] = season
+    out["team"] = team
+    return out[DETAIL_COLUMNS]
+
+
+def fetch_player_details(year: int, s=None) -> pd.DataFrame:
+    """Every men's club list for `year` (the AFL API's squads, as fitzRoy reads them)."""
+    s = s or session()
+    cs = comp_season_id(year, s)
+    if cs is None:
+        return pd.DataFrame(columns=DETAIL_COLUMNS)
+    teams = [t for t in get_json(s, TEAMS_URL).get("teams", [])
+             if str(t.get("teamType", "MEN")).upper().startswith("MEN")]
+    frames = []
+    for t in teams:
+        try:
+            frames.append(parse_squad(get_json(s, SQUAD_URL.format(team=t["id"], cs=cs)), year, t.get("name")))
+        except Exception:  # noqa: BLE001 - a club missing from one season is fine
+            continue
+    frames = [f for f in frames if not f.empty]
+    return pd.concat(frames, ignore_index=True) if frames else pd.DataFrame(columns=DETAIL_COLUMNS)

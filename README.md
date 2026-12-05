@@ -51,16 +51,32 @@ The **Team news** GitHub Action runs this from February to September: every day 
 
 ## Phase 3: pre-season redraft and keeper rankings
 
-`fieldsource rankings` writes `data/rankings/redraft_<season>.csv` and `data/rankings/keeper_<season>.csv`. Both are ranked as if every team drafts from scratch, overall and within each position. Only players on the current AFL Fantasy list are ranked; players with no AFL games yet are not.
+`fieldsource rankings` writes `data/rankings/redraft_<season>.csv` and `data/rankings/keeper_<season>.csv`. Both are ranked as if every team drafts from scratch, overall and within each position. Everyone on the season's official position list is ranked, including new draftees.
 
-How they are built (`draft.py`):
+How they are built (`draft.py`), learned from every season 2012 to 2026:
 
-- **Per-game projection:** the last three seasons weighted 0.6 / 0.25 / 0.15 (and by games played), pulled toward a typical player when there are few games, then moved by one year of the **age curve**. The curve is learned from the data (`data/model/age_curve.csv`): about +3 points a game per year at 19 to 21, flat at 25, about -1.5 to -2 a year from 27.
-- **Games:** recent games played, capped at 23.
-- **Value:** season total minus the replacement level at the player's best position. Replacement is the best player left after every team fills its starting lineup. Default league: 10 teams starting 5 DEF, 7 MID, 1 RUC, 5 FWD; change it with `--teams 8 --lineup 6 8 2 6`.
-- **Keeper value:** the same value over five seasons (weights 1, 0.85, 0.7, 0.55, 0.4), with each future season aged by the curve and discounted by the chance an older player has retired (assumed: 95% stay on at 30, 82% at 33, 65% at 35).
+- **Home-and-away only.** Finals don't count, games under 50% time on ground are left out of averages, and 2020 (16-minute quarters, 17 rounds) is scaled up to a normal season.
+- **Points per game** for next season: a model fitted on 2014 to 2026 from the last three seasons' averages, the end of last season (last 8 games), age in the coming season, and career games. Younger players are given more weight on their recent jump, older players less.
+- **Games played** comes from its own model (age, games in each of the last three seasons, scoring level). A star who missed half of last season injured is expected to play most of the next, not repeat the injury.
+- **Value** = expected games x (points per game - replacement points per game at the player's best position). Missed games are covered from the bench at replacement level instead of counting as zero. Replacement is the best per-game player left once every team has filled its starting lineup and 40% of it again on the bench (default league: 10 teams starting 5 DEF, 7 MID, 1 RUC, 5 FWD; change it with `--teams 8 --lineup 6 8 2 6`).
+- **Keeper value** adds the next four seasons (weights 1, 0.85, 0.7, 0.55, 0.4). Points and games two to five seasons ahead come from a second model fitted the same way, where players who retired or were delisted count as playing no games, so the age decline and retirement risk are learned rather than assumed.
+- **Draftees and players yet to debut** are valued from what past players taken at a similar pick (1-5, 6-10, 11-20, 21-35, 36-60, rookie list) went on to do in the same season after the draft. The latest national draft is read from `data/draft/<year>.csv` (pick, player, club); older picks come from the club lists.
+- The fitted weights are saved to `data/model/draft_model.csv`.
 
-Check against 2026 (projected from 2023 to 2025, 406 players with 10+ games): average miss 7.4 points a game, against 8.3 for "same as last season".
+Data: `fieldsource history --stats-seasons 2012 ... --details-seasons 2012 ...` backfills older seasons and the AFL's club lists (`data/player_details/`: date of birth, draft year, pick and type for every listed player). The weekly Action refreshes the current season's club list.
+
+### Testing on past drafts
+
+`fieldsource draft-backtest` replays the 2016 to 2026 drafts using only what was known before each season. Ten teams snake-draft 22-player squads, five using these rankings and five drafting by last season's average, then every round each team's best lineup is scored from what players actually scored (alternating slots, then swapped). Keeper drafts keep their squads for five seasons, weighted like the keeper value.
+
+| Ranking (points per round per team, vs drafting by last season's average) | Seasons | Average edge | Seasons ahead |
+| --- | --- | --- | --- |
+| Redraft, this method | 2016-2026 | +99 | 11 of 11 |
+| Redraft, previous method (3-season blend, age curve, total points over starters-only replacement) | 2016-2026 | +33 | 7 of 11 |
+| Keeper, this method (5 seasons) | 2016-2022 | +153 | 7 of 7 |
+| Keeper, previous method | 2016-2022 | +53 | 7 of 7 |
+
+Head to head, this method beat the previous one by 51 points per round in redraft (ahead in 7 of 11 seasons) and 85 in keeper (7 of 7), and in a 2026 redraft against AFL.com.au's published expert top 100 it finished 46 points per round ahead. Points per game are closer too: an average miss of 7.7 points a game on 2016 to 2026 (excluding 2020) against 8.5 before. Choices that tested worse and were dropped: counting more bench rucks in the replacement level (rucks valued higher), replacement from starters only, and valuing draftees by their best-case outcomes (drafted them too early).
 
 ## Phase 4: website
 

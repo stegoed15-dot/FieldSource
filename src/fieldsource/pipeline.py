@@ -69,6 +69,15 @@ def update_player_stats(year: int, s, limit: int | None = None) -> pd.DataFrame:
     return stats
 
 
+def update_player_details(year: int, s) -> pd.DataFrame:
+    """Club lists for `year`: date of birth and draft details for every listed player."""
+    details = afl.fetch_player_details(year, s)
+    if not details.empty:
+        details.to_csv(_path("player_details", f"player_details_{year}.csv"), index=False)
+    log.info("player details %s: %d players", year, len(details))
+    return details
+
+
 def update_players(s) -> pd.DataFrame | None:
     try:
         players = fantasy.fetch_players(s)
@@ -129,3 +138,16 @@ def run(stats_seasons: list[int], fixture_seasons: list[int], limit: int | None 
             log.info("stats %s: %d player games, standard scoring matches AFL points in %.1f%%",
                      year, len(stats), 100 * check_scoring(stats))
     update_players(s)
+
+
+def history(stats_seasons: list[int], details_seasons: list[int]) -> None:
+    """Backfill player stats for older seasons and club lists (dob, draft details)."""
+    s = session()
+    for year in stats_seasons:
+        stats = update_player_stats(year, s)
+        log.info("stats %s: %d player games", year, len(stats))
+    for year in details_seasons:
+        try:
+            update_player_details(year, s)
+        except Exception as exc:  # a season the API doesn't have yet
+            log.warning("player details %s unavailable: %s", year, exc)

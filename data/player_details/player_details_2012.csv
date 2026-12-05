@@ -1,0 +1,842 @@
+season,team,player_id,given_name,surname,dob,draft_year,draft_type,draft_pick,debut_year,height_cm,afl_position,recruited_from
+2012,Adelaide Crows,CD_I200092,Michael,Doughty,1979-08-05,1999,rookieElevation,4,2000,179,MEDIUM_DEFENDER,South Adelaide (SA)
+2012,Adelaide Crows,CD_I210016,Scott,Thompson,1983-03-14,2000,nationalDraft,16,2001,185,MIDFIELDER,North Haven (SA)/Port Adelaide (SANFL)/Melbourne
+2012,Adelaide Crows,CD_I210056,Graham,Johncock,1982-10-21,2000,nationalDraft,67,2002,178,MEDIUM_FORWARD,Port Adelaide (SANFL)
+2012,Adelaide Crows,CD_I220086,Brent,Reilly,1983-11-12,2001,nationalDraft,12,2002,183,MEDIUM_DEFENDER,Gisborne (Vic)/Calder U18
+2012,Adelaide Crows,CD_I220093,Ben,Rutten,1983-05-28,2002,rookieElevation,,2003,190,KEY_DEFENDER,West Adelaide (SA)
+2012,Adelaide Crows,CD_I230174,Jason,Porplyzia,1984-11-27,2005,preseason,9,2006,179,MEDIUM_FORWARD,West Adelaide (SA)
+2012,Adelaide Crows,CD_I230215,Bradley,Symes,1985-03-07,2003,nationalDraft,30,2004,187,MIDFIELDER,Central District (SA)/Port Adel
+2012,Adelaide Crows,CD_I230216,Richard,Tambling,1986-09-12,2004,nationalDraft,4,2005,180,MEDIUM_DEFENDER,Southern Districts (NT)/Richmond
+2012,Adelaide Crows,CD_I240032,Chris,Knights,1986-09-25,2004,nationalDraft,56,2005,184,MIDFIELDER_FORWARD,Vermont (Vic)/Eastern U18/Adelaide
+2012,Adelaide Crows,CD_I240370,Richard,Douglas,1987-02-06,2005,nationalDraft,16,2006,181,MIDFIELDER,Broadford (Vic)/Calder U18
+2012,Adelaide Crows,CD_I250118,Nathan,Van Berlo,1986-06-06,2004,nationalDraft,24,2005,185,MIDFIELDER,Whitfords (WA)/West Perth (WAFL)
+2012,Adelaide Crows,CD_I250362,David,Mackay,1988-07-25,2006,nationalDraft,48,2008,181,MIDFIELDER,Beverley Hills (Vic)/Trinity Grammar (Vic)/Oakleigh U18
+2012,Adelaide Crows,CD_I261138,Jared,Petrenko,1989-12-22,2008,rookieElevation,,2009,179,MEDIUM_FORWARD,Portland (SA)/Woodville-West Torrens (SANFL)/Adelaide
+2012,Adelaide Crows,CD_I261142,Bernie,Vince,1985-10-02,2005,nationalDraft,32,2006,186,MIDFIELDER,CMS Crows (SA)/Woodville-West Torrens (SANFL)/Adelaide
+2012,Adelaide Crows,CD_I261277,Timothy,McIntyre,1989-04-09,2011,rookieElevation,41,2012,179,MEDIUM_FORWARD,Corowa-Rutherglen (Vic)/Murray U18/Sturt (SANFL)
+2012,Adelaide Crows,CD_I261351,Matthew,Jaensch,1989-09-18,2010,rookieElevation,97,2010,182,MEDIUM_DEFENDER,Hahndorf (SA)/Sturt (SANFL)
+2012,Adelaide Crows,CD_I261384,Matthew,Wright,1989-12-14,2011,rookieElevation,82,2011,178,MIDFIELDER_FORWARD,Walkerville (SA)/North Adelaide (SANFL)/Adelaide
+2012,Adelaide Crows,CD_I261857,Ian,Callinan,1982-12-20,2012,rookieElevation,95,2011,172,MEDIUM_FORWARD,Kingston/Tasmania VFL/Central District (SA)
+2012,Adelaide Crows,CD_I270296,Andy,Otten,1989-05-15,2007,nationalDraft,27,2008,192,MEDIUM_DEFENDER,Whitefriars (Vic)/Oakleigh U18
+2012,Adelaide Crows,CD_I270742,Kurt,Tippett,1987-05-08,2006,nationalDraft,32,2008,202,KEY_FORWARD,Southport (Qld)/Adelaide
+2012,Adelaide Crows,CD_I270811,Sam,Jacobs,1988-04-10,2009,rookieElevation,72,2009,202,RUCK,Ardrossan (SA)/Woodville-West Torrens (SANFL)/Carl/Adel
+2012,Adelaide Crows,CD_I270917,Patrick,Dangerfield,1990-04-05,2007,National Draft,10,2008,189,MIDFIELDER,Anglesea (Vic)/Geelong U18/Adelaide
+2012,Adelaide Crows,CD_I270938,Tom,Lynch,1990-09-15,2008,nationalDraft,13,2010,193,MEDIUM_FORWARD,Beaumaris (Vic)/Haileybury Coll (Vic)/Sandr U18/St Kilda/Adel
+2012,Adelaide Crows,CD_I270963,Rory,Sloane,1990-03-17,2008,nationalDraft,44,2009,183,MIDFIELDER,Upwey-Tecoma (Vic)/Eastern U18
+2012,Adelaide Crows,CD_I280038,Shaun,McKernan,1990-09-01,2008,nationalDraft,28,2009,198,KEY_FORWARD,Tullamarine (Vic)/Calder U18/Adelaide/Essendon
+2012,Adelaide Crows,CD_I280281,Brodie,Martin,1988-11-06,2009,rookieElevation,74,2009,181,MEDIUM_DEFENDER,Meningie (SA)/Sturt (SANFL)
+2012,Adelaide Crows,CD_I280506,Taylor,Walker,1990-04-25,2007,Other,75,2009,192,KEY_FORWARD,North Broken Hill (NSW)/NSW-ACT U18
+2012,Adelaide Crows,CD_I280568,Lewis,Johnston,1991-03-03,2008,nationalDraft,12,2011,190,KEY_FORWARD,North Adelaide (SA)
+2012,Adelaide Crows,CD_I280571,James,Craig,1991-04-18,2009,nationalDraft,61,,195,RUCK,North Adelaide (SA)
+2012,Adelaide Crows,CD_I280934,Daniel,Talia,1991-10-02,2009,nationalDraft,13,2011,196,KEY_DEFENDER,Greenvale (Vic)/Assumption College (Vic)/Calder U18
+2012,Adelaide Crows,CD_I280949,Luke,Thompson,1991-02-08,2010,rookieElevation,107,2011,196,MEDIUM_DEFENDER,Timboon Demons/Geelong U18
+2012,Adelaide Crows,CD_I290211,Sam,Shaw,1991-04-05,2016,rookieElevation,13,2012,193,MEDIUM_DEFENDER,Xavier College (Vic)/Oakleigh U18
+2012,Adelaide Crows,CD_I290214,William,Young,1990-08-03,2008,nationalDraft,72,2010,194,MEDIUM_DEFENDER,North Ballarat JFC/North Ballarat U18
+2012,Adelaide Crows,CD_I290731,Mitchell,Grigg,1993-01-02,2011,nationalDraft,41,2013,183,MIDFIELDER,Athelstone (SA) /Norwood (SANFL)
+2012,Adelaide Crows,CD_I291201,Ricky,Henderson,1988-09-11,2010,rookieElevation,82,2010,188,MEDIUM_DEFENDER,Trentham (Vic)/Adelaide
+2012,Adelaide Crows,CD_I291402,Aidan,Riley,1991-12-13,2011,rookieElevation,89,2011,182,MIDFIELDER,Figtree Roos (NSW)/Wollongong (NSW)/Adelaide
+2012,Adelaide Crows,CD_I291748,Brodie,Smith,1992-01-14,2010,nationalDraft,14,2011,194,MEDIUM_DEFENDER,Henley (SA)/Woodville-West Torrens (SANFL)
+2012,Adelaide Crows,CD_I291806,Sam,Kerridge,1993-04-26,2011,nationalDraft,27,2012,187,MIDFIELDER_FORWARD,Mildura (Vic)/Bendigo U18/Adelaide
+2012,Adelaide Crows,CD_I291981,Nicholas,Joyce,1993-09-28,2011,nationalDraft,46,,177,MIDFIELDER,Crystal Brook (SA)/Woodville-West Torrens (SANFL)
+2012,Adelaide Crows,CD_I293193,Luke,Brown,1992-09-22,2011,other,,2012,181,MEDIUM_DEFENDER,Tea Tree Gully (SA)/Norwood (SANFL)
+2012,Adelaide Crows,CD_I293222,Rory,Laird,1993-12-29,2013,Rookie Elevation,86,2013,178,MEDIUM_DEFENDER,Kenilworth (SA)/West Adelaide (SANFL)
+2012,Adelaide Crows,CD_I293479,Cameron,Ellis-Yolmen,1993-01-28,2021,rookieElevation,14,2014,190,MIDFIELDER,Flinders Park (SA)/Woodville-West Torrens (SANFL)/Adelaide
+2012,Adelaide Crows,CD_I293683,Dylan,Orval,1993-07-29,2011,rookieElevation,23,,192,KEY_FORWARD,Rowville (Vic)/Oakleigh U18
+2012,Adelaide Crows,CD_I293716,Jarryd,Lyons,1992-07-22,2010,nationalDraft,61,2012,184,MIDFIELDER_FORWARD,St Peters (Vic)/Sandringham U18/Adelaide/Gold Coast
+2012,Adelaide Crows,CD_I294344,Sam,Martyn,1992-04-07,2010,other,84,,186,MIDFIELDER,Merimbula/NSW-ACT U18
+2012,Adelaide Crows,CD_I294828,Josh,Jenkins,1989-02-08,2011,other,,2012,200,KEY_FORWARD,Lake Boga (Vic)/Essendon List/Adelaide
+2012,Adelaide Crows,CD_I296731,Ben,Dowdell,1988-09-27,2011,rookieElevation,89,,201,RUCK,Nowra (NSW)
+2012,Brisbane Lions,CD_I200007,Jonathan,Brown,1981-10-29,1999,fatherSon,30,2000,195,,South Warrnambool/Geelong U18
+2012,Brisbane Lions,CD_I200121,Josh,Drummond,1983-04-19,2004,rookieElevation,60,2005,189,,Maroochydore/Northern Eagles (Qld)
+2012,Brisbane Lions,CD_I210013,Ashley,McGrath,1983-05-20,2000,nationalDraft,13,2001,182,,South Fremantle (WA)
+2012,Brisbane Lions,CD_I210045,Amon,Buchanan,1982-10-10,2000,nationalDraft,52,2002,179,,Colac/Geelong U18/Sydney
+2012,Brisbane Lions,CD_I220062,Matt,Maguire,1984-05-30,2001,nationalDraft,21,2002,192,,Barwon Heads (Vic)/South Warrnambool (Vic)/Geelong U18/St Kilda
+2012,Brisbane Lions,CD_I230147,Daniel,Merrett,1984-12-12,2002,nationalDraft,30,2005,195,,Surfers Paradise (Qld)/Southport (Qld)
+2012,Brisbane Lions,CD_I230170,Joel,Patfull,1984-12-07,2016,rookieElevation,32,2006,189,,Magill PS (SA)/Norwood (SANFL)/Port Adelaide Rookies/Brisbane
+2012,Brisbane Lions,CD_I230211,Brent,Staker,1984-05-23,2002,nationalDraft,37,2003,196,,West Broken Hill (NSW)/NSW-ACT U18/West Coast
+2012,Brisbane Lions,CD_I240013,Andrew,Raines,1986-03-08,2014,rookieElevation,71,2004,182,,Southport (Qld)/Richmond/Brisbane
+2012,Brisbane Lions,CD_I240087,Jed,Adcock,1985-11-15,2015,rookieElevation,46,2004,183,,Maryborough (Vic)/North Ballarat U18/Brisbane
+2012,Brisbane Lions,CD_I240710,Ben,Hudson,1979-02-24,2012,rookieElevation,47,2004,199,,Mt Gravatt (Qld)/Werribee/Adelaide
+2012,Brisbane Lions,CD_I250053,Cheynee,Stiller,1986-05-03,2005,rookieElevation,49,2006,187,,Northern Eagles (Qld)
+2012,Brisbane Lions,CD_I250335,Matthew,Leuenberger,1988-06-07,2006,nationalDraft,4,2007,203,,Hale College (WA)/East Perth (WAFL)/Brisbane
+2012,Brisbane Lions,CD_I260975,James,Polkinghorne,1989-01-21,2007,nationalDraft,41,2008,184,,Strathmore (Vic)/Calder U18/Brisbane
+2012,Brisbane Lions,CD_I261222,James,Hawksley,1989-02-05,2006,nationalDraft,38,2008,187,,Peel Thunder (WA)
+2012,Brisbane Lions,CD_I261224,Dayne,Zorko,1989-02-09,2011,Other,,2013,175,,Surfers Paradise (Qld)/Broadbeach (Qld)
+2012,Brisbane Lions,CD_I261250,Sam,Sheldon,1989-03-08,2006,nationalDraft,70,2009,183,,Haileybury College/Oakleigh U18
+2012,Brisbane Lions,CD_I261391,Aaron,Cornelius,1990-05-29,2008,nationalDraft,57,2009,194,,Glenorchy/Tas U18
+2012,Brisbane Lions,CD_I270512,Pearce,Hanley,1988-11-15,2009,rookieElevation,95,2008,185,,County Mayo (Ireland)/Brisbane
+2012,Brisbane Lions,CD_I270919,Tom,Rockliff,1990-02-22,2008,preseason,5,2009,185,,Benalla (Vic)/Murray U18/Brisbane
+2012,Brisbane Lions,CD_I270936,Jordan,Lisle,1990-07-12,2008,nationalDraft,50,2011,195,,Blackburn/Carey Grammar/Oakleigh U18
+2012,Brisbane Lions,CD_I271071,Todd,Banfield,1990-06-28,2013,rookieElevation,11,2010,186,,Swan Districts (WA)
+2012,Brisbane Lions,CD_I271072,Daniel,Rich,1990-06-07,2008,nationalDraft,7,2009,183,,Sorrento-Duncraig (WA)/Subiaco (WAFL)
+2012,Brisbane Lions,CD_I280572,Jesse,O'Brien,1991-02-13,2009,nationalDraft,73,2010,184,,North Adelaide (SA)
+2012,Brisbane Lions,CD_I280925,Callum,Bartlett,1991-06-19,2012,rookieElevation,21,,180,,North Geelong/Geelong U18
+2012,Brisbane Lions,CD_I281048,Ryan,Harwood,1991-08-07,2009,nationalDraft,47,2010,184,,Glenorchy (Tas)/Tasmania U18
+2012,Brisbane Lions,CD_I281329,Rohan,Bewick,1989-10-10,2010,other,,2011,185,,Subiaco DFDC
+2012,Brisbane Lions,CD_I281373,Jack,Redden,1990-12-09,2008,nationalDraft,25,2009,190,,Keith (SA)/Glenelg (SANFL)/Brisbane
+2012,Brisbane Lions,CD_I290095,Josh,Dyson,1991-08-12,2009,rookieElevation,32,2011,182,,Scoresby/Eastern U18
+2012,Brisbane Lions,CD_I290110,Mitch,Golby,1991-10-03,2011,rookieElevation,69,2011,183,,Kilcunda-Bass (Vic)/Gippsland U18
+2012,Brisbane Lions,CD_I290626,Brad,Harvey,1992-04-16,2010,rookieElevation,13,,185,,Coldstream/Yarra Valley Grammar/Eastern U18
+2012,Brisbane Lions,CD_I290738,Jared,Polec,1992-10-12,2021,rookieElevation,1,2011,187,,Seaton Ramblers (SA)/W-W Torrens (SANFL)/Brisbane/P Adel
+2012,Brisbane Lions,CD_I290748,Josh,Green,1992-08-24,2010,nationalDraft,32,2011,178,,Clarence (Tas)/Tasmania U18/Brisbane
+2012,Brisbane Lions,CD_I290808,Patrick,Karnezis,1992-04-23,2010,nationalDraft,25,2011,191,,Hawthorn Citizens (Vic)/Marcellin (Vic)/Oakleigh U18/Brisbane
+2012,Brisbane Lions,CD_I291548,Ryan,Lester,1992-08-26,2022,Rookie Elevation,15,2011,190,,Mulgrave (Vic)/Oakleigh U18
+2012,Brisbane Lions,CD_I291828,Billy,Longer,1993-05-12,2011,nationalDraft,8,2012,203,,Macleod (Vic)/Northern U18/Brisbane
+2012,Brisbane Lions,CD_I291873,Richard,Newell,1993-03-23,2011,rookieElevation,57,,183,,East Sydney (NSW)/North Shore (NSW)
+2012,Brisbane Lions,CD_I292035,Claye,Beams,1991-09-01,2017,rookieElevation,1,2011,183,,Mudgeraba Saints (Qld)/Labrador (Qld)
+2012,Brisbane Lions,CD_I292128,Elliot,Yeo,1993-10-01,2011,National Draft,30,2012,191,,Booragoon (WA)/East Fremantle (WAFL)/Brisbane
+2012,Brisbane Lions,CD_I292501,Bryce,Retzlaff,1991-06-29,2009,nationalDraft,84,2011,195,,Labrador (Qld)
+2012,Brisbane Lions,CD_I292508,Niall,McKeever,1989-02-16,2012,rookieElevation,99,2011,197,,Ireland
+2012,Brisbane Lions,CD_I293865,Patrick,Wearden,1993-08-06,2011,nationalDraft,47,,191,,Kyabram (Vic)/Murray U18
+2012,Brisbane Lions,CD_I293871,Jack,Crisp,1993-10-02,2012,Rookie Elevation,86,2012,190,,Myrtleford (Vic)/Murray U18/Brisbane
+2012,Brisbane Lions,CD_I294270,Sam,Michael,1993-07-05,2015,other,,2013,200,,
+2012,Brisbane Lions,CD_I295162,Justin,Clarke,1993-11-18,2013,rookieElevation,75,2013,195,,BMW (SA)/North Adelaide (SANFL)
+2012,Brisbane Lions,CD_I295518,Sam,Docherty,1993-10-17,2011,nationalDraft,12,2013,187,,Phillip Island (Vic)/Gippsland U18/Brisbane
+2012,Brisbane Lions,CD_I296033,Stephen,Wrigley,1987-04-18,2011,rookieElevation,22,2012,187,,Blackburn (Vic)/Labrador (Qld)
+2012,Brisbane Lions,CD_I980007,Simon,Black,1979-04-03,,other,,1998,185,,East Fremantle (WA)
+2012,Collingwood,CD_I200021,Ben,Johnson,1981-04-05,,other,,2000,183,,St Marys (VMFL)/Preston U18
+2012,Collingwood,CD_I210003,Alan,Didak,1983-02-15,2000,nationalDraft,3,2001,184,,Port Adelaide (SANFL)
+2012,Collingwood,CD_I210058,Andrew,Krakouer,1983-02-04,2000,nationalDraft,41,2001,176,,South Fremantle (WA)/Collingwood/Swan Districts (WA)
+2012,Collingwood,CD_I210099,Darren,Jolly,1981-11-06,2001,rookieElevation,,2001,200,,North Ballarat/Melbourne/Sydney
+2012,Collingwood,CD_I220005,Luke,Ball,1984-05-25,2001,nationalDraft,2,2003,184,,Xavier College/Sandringham U18/St Kilda
+2012,Collingwood,CD_I220105,Dane,Swan,1984-02-25,2001,nationalDraft,58,2003,185,,Westmeadows (Vic)/Calder U18
+2012,Collingwood,CD_I230263,Nick,Maxwell,1983-06-03,2004,rookieElevation,,2004,193,,St Josephs (VCFL)/Geel U18/North Ballarat
+2012,Collingwood,CD_I240073,Heritier,Lumumba,1986-11-15,2006,rookieElevation,,2005,188,,Rossmoyne (WA)/Claremont (WAFL)/Collingwood
+2012,Collingwood,CD_I240232,Ben,Reid,1989-04-29,2006,nationalDraft,8,2007,196,,Wangaratta Rovers (Vic)/Murray U18
+2012,Collingwood,CD_I240300,Cameron,Wood,1987-03-04,2013,rookieElevation,28,2005,204,,West Adelaide (SANFL)/Brisbane/Collingwood/W&apos;town (VFL)
+2012,Collingwood,CD_I240359,Dale,Thomas,1987-06-21,2005,nationalDraft,2,2006,185,,Drouin (Vic)/Gippsland U18/Collingwood
+2012,Collingwood,CD_I240366,Travis,Cloke,1987-03-05,2004,fatherSon,39,2005,196,,Park Orchards (Vic)/Eastern U18/Collingwood
+2012,Collingwood,CD_I240419,Alan,Toovey,1987-03-23,2006,rookieElevation,,2007,189,,Cranbrook (WA)/Claremont (WAFL)
+2012,Collingwood,CD_I240700,Heath,Shaw,1985-11-27,2003,fatherSon,48,2005,183,,Diamond Creek (Vic)/Northern U18/Collingwood
+2012,Collingwood,CD_I250683,Simon,Buckley,1987-04-18,2005,nationalDraft,53,2007,190,,St Pauls/Sandringham U18/Melbourne
+2012,Collingwood,CD_I260246,Tyson,Goldsack,1987-05-22,2020,rookieElevation,16,2007,193,,Pakenham (Vic)/Gippsland U18/Collingwood
+2012,Collingwood,CD_I260257,Scott,Pendlebury,1988-01-07,2005,National Draft,5,2006,191,,Sale (Vic)/Gippsland U18
+2012,Collingwood,CD_I260310,Nathan,Brown,1988-12-17,2006,nationalDraft,10,2008,196,,Ballarat (Vic)/North Ballarat U18/Collingwood
+2012,Collingwood,CD_I260394,Chris,Dawes,1988-05-16,2006,nationalDraft,28,2008,193,,Brighton Grammar (Vic)/Sandringham U18/Collingwood
+2012,Collingwood,CD_I261181,Brent,Macaffer,1988-02-29,2008,rookieElevation,,2009,187,,Kilcunda-Bass (Vic)/Gippsland U18
+2012,Collingwood,CD_I261799,Sharrod,Wellingham,1988-07-07,2008,rookieElevation,,2008,185,,Perth DFDC
+2012,Collingwood,CD_I271001,Dayne,Beams,1990-02-12,2008,nationalDraft,29,2009,187,,Southport (Qld)/Collingwood/Brisbane
+2012,Collingwood,CD_I272005,Martin,Clarke,1987-11-13,2007,rookieElevation,,2007,181,,County Down (Ireland)
+2012,Collingwood,CD_I280104,Jarryd,Blair,1990-04-14,2010,rookieElevation,91,2010,174,,Wonthaggi (Vic)/Gippsland U18
+2012,Collingwood,CD_I280948,Luke,Rounds,1991-02-10,2008,nationalDraft,46,2011,181,,Terang-Mortlake/Geelong U18
+2012,Collingwood,CD_I280965,Steele,Sidebottom,1991-01-02,2008,National Draft,11,2009,184,,Congupna (Vic)/Murray U18
+2012,Collingwood,CD_I290289,Josh,Thomas,1991-10-01,2015,rookieElevation,42,2013,178,,Redland (Qld)/Gold Coast U18
+2012,Collingwood,CD_I290314,Lachlan,Keeffe,1990-04-14,2024,rookieElevation,11,2011,204,,Marist College Brisbane (Qld)/Collingwood
+2012,Collingwood,CD_I290684,Trent,Stubbs,1992-03-26,2010,nationalDraft,77,,187,,East Coast Eagles/NSW-ACT U18
+2012,Collingwood,CD_I290803,Daniel,Farmer,1992-07-22,2010,nationalDraft,46,,189,,Mordi-Braeside/Sandringham U18
+2012,Collingwood,CD_I290821,Alex,Fasolo,1992-06-08,2010,nationalDraft,45,2011,179,,Attadale (WA)/East Fremantle (WAFL)/Collingwood
+2012,Collingwood,CD_I291327,Jonathon,Ceglar,1991-02-14,2010,other,,2013,204,,Wodonga Raiders (Vic)/Murray U18/Collingwood List/Hawthorn
+2012,Collingwood,CD_I291386,Ben,Sinclair,1991-10-01,2009,nationalDraft,62,2011,183,,Scotch College (Vic)/Oakleigh U18
+2012,Collingwood,CD_I291811,Jackson,Paine,1993-06-21,2015,rookieElevation,2,2012,194,,East Malvern (Vic)/Melb Grammar (Vic)/Sand U18/Collingwood
+2012,Collingwood,CD_I291883,Peter,Yagmoor,1993-10-20,2012,rookieElevation,49,2012,181,,Morningside (QLD)
+2012,Collingwood,CD_I291975,Jarrod,Witts,1992-09-13,2011,Other,67,2013,209,,St Ives (NSW)/Sydney University (NSW)/Collingwood
+2012,Collingwood,CD_I292504,Shae,McNamara,1985-06-02,2009,rookieElevation,47,,204,,United States
+2012,Collingwood,CD_I293801,Jamie,Elliott,1992-08-21,2011,Other,,2012,177,,Euroa (Vic)/Murray U18
+2012,Collingwood,CD_I294077,Michael,Hartley,1993-06-07,2015,nationalDraft,68,2016,199,,Penrith (NSW)/Sydney Uni (NSW)/Coll Rks/Coburg (VFL)/Ess
+2012,Collingwood,CD_I294172,Corey,Gault,1992-10-28,2013,rookieElevation,10,2014,200,,UGSFL
+2012,Collingwood,CD_I294733,Paul,Seedsman,1992-01-22,2022,rookieElevation,21,2012,190,,Rowville (Vic)/Eastern U18/Collingwood
+2012,Collingwood,CD_I294740,Kirk,Ugle,1992-05-06,2010,nationalDraft,60,2012,173,,Swan Districts (WA)
+2012,Collingwood,CD_I294826,Tom,Young,1992-04-26,2010,other,104,2011,191,,Campbelltown/NSW-ACT U18/Collingwood VFL
+2012,Collingwood,CD_I294913,Paul,Cribbin,1992-06-25,2010,rookieElevation,81,,191,,Ireland
+2012,Collingwood,CD_I295256,Marley,Williams,1993-07-22,2012,rookieElevation,94,2012,181,,North Albany (WA)/Claremont (WAFL)/Collingwood
+2012,Collingwood,CD_I295339,Lachlan,Smith,1993-09-09,2011,rookieElevation,17,,192,,
+2012,Collingwood,CD_I296732,Caolan,Mooney,1993-01-25,2011,rookieElevation,81,2012,184,,County Down (Ireland)
+2012,Collingwood,CD_I980023,Chris,Tarrant,1980-09-18,2006,other,,1998,193,,South Mildura/Bendigo U18/Collingwood
+2012,Gold Coast SUNS,CD_I200020,Josh,Fraser,1982-01-05,2010,other,,2000,202,RUCK,Mansfield/Murray U18/Collingwood
+2012,Gold Coast SUNS,CD_I220001,Gary,Ablett,1984-05-14,2001,fatherSon,40,2002,182,MIDFIELDER,Modewarre (Vic)/Geelong U18/Geelong/Gold Coast
+2012,Gold Coast SUNS,CD_I220009,Nathan,Bock,1983-03-20,2002,rookieElevation,,2004,193,KEY_FORWARD,Woodville-West Torrens (SA)/Adelaide
+2012,Gold Coast SUNS,CD_I220013,Campbell,Brown,1983-08-28,2001,nationalDraft,32,2002,179,MEDIUM_FORWARD,Hawthorn Citizens/Oakleigh U18/Hawthorn
+2012,Gold Coast SUNS,CD_I230015,Jared,Brennan,1984-07-28,2002,nationalDraft,3,2003,191,MEDIUM_DEFENDER,Southern Districts (NT)/Brisbane
+2012,Gold Coast SUNS,CD_I240012,Andrew,McQualter,1986-06-09,2011,rookieElevation,20,2005,177,MEDIUM_FORWARD,Traralgon/Gippsland U18
+2012,Gold Coast SUNS,CD_I240254,Jarrod,Harbrow,1988-07-18,2007,rookieElevation,,2007,178,MEDIUM_DEFENDER,Cairns (Qld)/Mooroopna (Vic)/Murray U18/Western Bulldogs
+2012,Gold Coast SUNS,CD_I240316,Sam,Iles,1987-06-19,2009,rookieElevation,3,2006,182,MEDIUM_DEFENDER,Clarence/Tas U18/Collingwood/Box Hill Hawks
+2012,Gold Coast SUNS,CD_I240712,Michael,Rischitelli,1986-01-08,2003,nationalDraft,61,2004,185,MIDFIELDER,Keilor (Vic)/Western U18/Brisbane
+2012,Gold Coast SUNS,CD_I250249,Danny,Stanley,1988-02-18,2015,rookieElevation,63,2007,186,MEDIUM_DEFENDER,Ocean Grove (Vic)/Geelong U18/Collingwood
+2012,Gold Coast SUNS,CD_I250260,Liam,Patrick,1988-03-04,2010,zone,,2011,185,MEDIUM_FORWARD,Wanderers (NT)
+2012,Gold Coast SUNS,CD_I250716,Matthew,Warnock,1984-04-03,2006,rookieElevation,,2006,195,KEY_DEFENDER,Sandringham
+2012,Gold Coast SUNS,CD_I260630,Michael,Coad,1983-09-13,2011,rookieElevation,38,2011,192,KEY_DEFENDER,Sturt (SA)
+2012,Gold Coast SUNS,CD_I261083,Nathan,Krakouer,1988-05-05,2006,nationalDraft,39,2007,181,MEDIUM_FORWARD,South Mt Barker (WA)/Claremont (WAFL)/Port Adelaide/Gold Coast/Port Adelaide (SANFL)
+2012,Gold Coast SUNS,CD_I280711,Charlie,Dixon,1990-09-23,2010,zone,,2011,200,KEY_DEFENDER,Redlynch (Qld)/Cairns (Qld)/Redland (Qld)/Gold Coast
+2012,Gold Coast SUNS,CD_I280722,Zac,Smith,1990-02-22,2010,zone,,2011,206,RUCK,"Glenmore, Rockhampton (Qld)/Zillmere (Qld)/Gold Coast/Geel"
+2012,Gold Coast SUNS,CD_I281024,Maverick,Weller,1992-02-13,2010,other,,2011,182,MEDIUM_DEFENDER,Burnie Dockers (Tas)/Tasmania U18/Gold Coast/St Kilda
+2012,Gold Coast SUNS,CD_I281025,Luke,Russell,1992-01-24,2010,other,,2011,186,MEDIUM_DEFENDER,Burnie Dockers (Tas)/Tasmania U18
+2012,Gold Coast SUNS,CD_I281075,Rory,Thompson,1991-03-12,2010,zone,,2011,200,KEY_DEFENDER,Southport (Qld)
+2012,Gold Coast SUNS,CD_I281076,Hayden,Jolly,1992-04-04,,other,,2011,184,MIDFIELDER,Glenelg (SA)
+2012,Gold Coast SUNS,CD_I281085,Steven,May,1992-01-10,2010,Zone,,2011,193,KEY_FORWARD,Southern Districts (NT)/Melbourne Grammar (Vic)/NT U18/GCS
+2012,Gold Coast SUNS,CD_I281279,Kyal,Horsley,1987-09-02,2012,rookieElevation,57,2012,183,MIDFIELDER,GFL
+2012,Gold Coast SUNS,CD_I290520,Alik,Magin,1991-04-13,2011,rookieElevation,80,2011,181,MEDIUM_FORWARD,Nambour (Qld)
+2012,Gold Coast SUNS,CD_I290527,Trent,McKenzie,1992-04-03,2010,other,,2011,191,MEDIUM_DEFENDER,Williamstown Juniors (Vic)/Western U18/Gold Coast
+2012,Gold Coast SUNS,CD_I290538,Taylor,Hine,1992-01-24,2010,other,,2011,184,MEDIUM_DEFENDER,Rupertswood/Calder U18
+2012,Gold Coast SUNS,CD_I290539,Joshua,Toy,1992-04-18,,other,,2011,184,MEDIUM_DEFENDER,Aberfeldie/Calder U18
+2012,Gold Coast SUNS,CD_I290623,Josh,Caddy,1992-09-28,2010,nationalDraft,7,2011,186,MIDFIELDER,Eltham (Vic)/Northern U18/Gold Coast/Geelong
+2012,Gold Coast SUNS,CD_I290627,Dion,Prestia,1992-10-12,2010,National Draft,9,2011,175,MIDFIELDER,West Lalor (Vic)/Assumption Coll (Vic)/Calder U18/Gold Coast
+2012,Gold Coast SUNS,CD_I290703,Joel,Wilkinson,1991-11-29,2010,zone,,2011,187,MEDIUM_DEFENDER,Broadbeach (Qld)
+2012,Gold Coast SUNS,CD_I290717,Lewis,Moss,1992-02-04,,other,,,195,KEY_FORWARD,Port Douglas (Qld)/Gold Coast U18
+2012,Gold Coast SUNS,CD_I290759,Jacob,Gillbee,1992-09-13,2010,nationalDraft,49,2011,184,MEDIUM_FORWARD,Lauderdale/Tasmania U18
+2012,Gold Coast SUNS,CD_I290790,Matt,Shaw,1992-02-05,2017,rookieElevation,3,2011,187,MEDIUM_DEFENDER,Chelsea (Vic)/Dandenong U18/Gold Coast
+2012,Gold Coast SUNS,CD_I290792,Piers,Flanagan,1992-03-31,,other,,2012,189,MIDFIELDER,Geelong Amateur/Geelong U18
+2012,Gold Coast SUNS,CD_I290811,Jack,Hutchins,1992-02-20,2010,other,,2011,192,KEY_DEFENDER,Haileybury College/Sandringham U18
+2012,Gold Coast SUNS,CD_I290815,Tom,Nicholls,1992-03-04,2010,other,,2011,203,RUCK,Cheltenham (Vic)/Sandringham U18
+2012,Gold Coast SUNS,CD_I290817,Brandon,Matera,1992-03-11,2010,other,,2011,175,MEDIUM_FORWARD,Bullcreek Leeming (WA)/South Frem (WAFL)/Gold Coast
+2012,Gold Coast SUNS,CD_I290832,David,Swallow,1992-11-19,,,,,186,MIDFIELDER,
+2012,Gold Coast SUNS,CD_I291304,Daniel,Gorringe,1992-06-02,2010,nationalDraft,10,2011,200,RUCK,Tea Tree Gully (SA)/Norwood (SANFL)/Gold Coast
+2012,Gold Coast SUNS,CD_I291594,Harley,Bennell,1992-10-02,2010,nationalDraft,2,2011,185,MIDFIELDER,Pinjarra (WA)/Peel Thunder (WAFL)/Gold Coast/Fremantle
+2012,Gold Coast SUNS,CD_I291753,Sam,Day,1992-09-06,,,,,199,KEY_FORWARD,
+2012,Gold Coast SUNS,CD_I291942,Jackson,Allen,1993-03-04,2011,zone,91,2012,180,MEDIUM_DEFENDER,Kenmore (Qld)/Morningside (Qld)
+2012,Gold Coast SUNS,CD_I292512,Karmichael,Hunt,1986-11-17,2010,other,,2011,186,MIDFIELDER,"Anglican Church Grammar, Brisbane (Qld)"
+2012,Gold Coast SUNS,CD_I293223,Seb,Tape,1992-08-06,2010,nationalDraft,13,2011,192,MEDIUM_DEFENDER,Kenilworth (SA)/Glenelg (SANFL)
+2012,Gold Coast SUNS,CD_I293795,Jeremy,Taylor,1992-06-17,2010,nationalDraft,39,2011,191,MEDIUM_DEFENDER,Geelong College/Geelong U18
+2012,Gold Coast SUNS,CD_I293813,Tom,Lynch,1992-10-31,2010,National Draft,11,2011,199,KEY_FORWARD,Sorrento (Vic)/Dandenong U18/Gold Coast
+2012,Gold Coast SUNS,CD_I294266,Tom,Hickey,1991-03-06,2010,zone,,2011,201,RUCK,Morningside (Qld)/Gold Coast/St Kilda/West Coast
+2012,Gold Coast SUNS,CD_I294291,Henry,Schade,1993-10-08,2016,rookieElevation,24,2015,197,KEY_DEFENDER,Sandy Bay (Tas)/North Hobart (Tas)/Gold Coast
+2012,Gold Coast SUNS,CD_I294643,Alex,Sexton,1993-12-03,,,,,185,MIDFIELDER,
+2012,Gold Coast SUNS,CD_I296735,Aaron,Hall,1990-11-09,2011,preseason,7,2012,186,MEDIUM_FORWARD,Hobart (Tas)/Gold Coast
+2012,Gold Coast SUNS,CD_I296736,Josh,Hall,1990-04-03,2014,rookieElevation,,2012,198,KEY_FORWARD,Curra Swans (Qld)
+2012,Carlton,CD_I220015,Andrew,Carrazzo,1983-12-15,2004,rookieElevation,,2004,187,,East Burwood (Vic)/Oakleigh U18/Geelong Rookie List
+2012,Carlton,CD_I220056,Chris,Judd,1983-09-08,2001,nationalDraft,3,2002,189,,East Sand (Vic)/Caulfield Gramm (Vic)/Sandringham U18/West Coast
+2012,Carlton,CD_I220108,Bret,Thornton,1983-11-15,2012,preseason,1,2002,192,,Mt Waverley Blues/Oakleigh U18
+2012,Carlton,CD_I220110,Jarrad,Waite,1983-02-04,2001,fatherSon,46,2003,194,,Benalla (Vic)/Murray U18/Carlton
+2012,Carlton,CD_I230202,Kade,Simpson,1984-05-05,2002,nationalDraft,45,2003,183,,Emerald (Vic)/Eastern U18
+2012,Carlton,CD_I240014,Andrew,Walker,1986-05-18,2003,nationalDraft,2,2004,190,,Echuca (Vic)/Bendigo U18
+2012,Carlton,CD_I240028,Brock,McLean,1986-03-11,2003,nationalDraft,5,2004,184,,Aberfeldie/Calder U18/Melbourne
+2012,Carlton,CD_I240060,Eddie,Betts,1986-11-26,2004,preseason,3,2005,174,,Templestowe (Vic)/Calder U18/Carlton/Adelaide
+2012,Carlton,CD_I250090,Jordan,Russell,1986-11-06,2004,nationalDraft,9,2005,188,,West Adelaide (SA)
+2012,Carlton,CD_I250105,Marc,Murphy,1987-07-19,2005,nationalDraft,1,2006,180,,Beverley Hills (Vic)/Whitefriars College (Vic)/Oakleigh U18
+2012,Carlton,CD_I250211,Paul,Bower,1988-01-09,2005,nationalDraft,20,2006,192,,Peel Thunder (WA)
+2012,Carlton,CD_I250417,Bryce,Gibbs,1989-03-15,2020,rookieElevation,1,2007,188,,Plympton (SA)/Glenelg (SANFL)/Carlton
+2012,Carlton,CD_I250672,Robert,Warnock,1987-01-19,2005,nationalDraft,42,2007,206,,Old Brighton (Vic)/Sandringham U18/Fremantle
+2012,Carlton,CD_I260104,Andrew,Collins,1988-11-17,2012,rookieElevation,23,2009,187,,Sandhurst/Bendigo U18/Richmond
+2012,Carlton,CD_I260278,Samuel,Rowe,1987-11-19,2011,nationalDraft,44,2013,199,,Nth Albury (NSW)/Murray U18/Syd Rks/Norwood (SANFL)/Carl
+2012,Carlton,CD_I260533,Dennis,Armfield,1986-12-22,2007,nationalDraft,46,2008,182,,Swan Districts
+2012,Carlton,CD_I261009,Nick,Duigan,1984-09-07,2010,nationalDraft,70,2011,186,,Norwood (SA)
+2012,Carlton,CD_I261043,Michael,Jamison,1986-06-11,2008,rookieElevation,,2007,193,,Newlyn (Vic)/North Ballarat (VFL)
+2012,Carlton,CD_I261258,David,Ellard,1989-03-13,2010,rookieElevation,99,2008,177,,Guildford Grammar (WA)/Swan Districts (WAFL)
+2012,Carlton,CD_I261299,Matthew,Kreuzer,1989-05-13,2007,nationalDraft,1,2008,200,,Bundoora (Vic)/Northern U18
+2012,Carlton,CD_I261318,Aaron,Joseph,1989-07-04,2009,rookieElevation,83,2009,176,,Glenorchy/Tas U18
+2012,Carlton,CD_I270146,Ed,Curnow,1989-11-07,2022,rookieElevation,10,2011,181,,Modewarre (Vic)/Geel College (Vic)/Geel U18/Adel Rks/Box Hill (VFL)
+2012,Carlton,CD_I270326,Lachie,Henderson,1989-12-14,2019,rookieElevation,35,2008,196,,Birregurra (Vic)/Geel Coll (Vic)/Geel U18/Brisbane/Carlton
+2012,Carlton,CD_I270637,Simon,White,1988-06-17,2010,rookieElevation,108,2010,190,,Carine (WA)/Subiaco (WAFL)
+2012,Carlton,CD_I270653,Jeff,Garlett,1989-08-03,2010,rookieElevation,85,2009,180,,Burracoppin (WA)/Swan Districts (WAFL)/Carlton
+2012,Carlton,CD_I270737,Shaun,Hampson,1988-03-21,2006,nationalDraft,17,2007,201,,Mt Gravatt (Qld)/Carlton
+2012,Carlton,CD_I270899,Jeremy,Laidler,1989-08-05,2009,rookieElevation,65,2009,190,,Doutta Stars (Vic)/Calder U18/Geelong/Carlton
+2012,Carlton,CD_I270910,Nick,Heyne,1990-07-22,2011,rookieElevation,32,2010,188,,Orbost-Snowy Rovers/Gippsland U18
+2012,Carlton,CD_I271110,Chris,Yarran,1990-12-19,2008,nationalDraft,6,2009,180,,Midvale (WA)/Swan Districts (WAFL)/Carlton
+2012,Carlton,CD_I280563,Rhys,O'Keeffe,1990-08-08,2010,rookieElevation,35,2011,189,,North Adelaide (SA)
+2012,Carlton,CD_I281049,Marcus,Davies,1991-04-06,2009,nationalDraft,43,2010,188,,North Hobart/Tas U18
+2012,Carlton,CD_I281054,Mitchell,Carter,1991-07-02,2010,rookieElevation,66,,184,,South Fremantle (WA)
+2012,Carlton,CD_I281079,Kane,Lucas,1991-06-26,2014,rookieElevation,10,2010,188,,Trinity College (WA)/East Fremantle (WAFL)/Carlton
+2012,Carlton,CD_I281124,Levi,Casboult,1990-03-15,2021,rookieElevation,3,2012,199,,Beaconsfield (Vic)/Dandenong U18/Carlton
+2012,Carlton,CD_I290311,Mitch,Robinson,1989-06-07,2008,nationalDraft,40,2009,184,,Lauderdale (Tas)/Tasmania U18/Tasmania (VFL)/Carlton
+2012,Carlton,CD_I290526,Matthew,Watson,1992-07-16,2010,nationalDraft,18,2011,195,,Pascoe Vale (Vic)/Calder U18
+2012,Carlton,CD_I290689,Blake,Bray,1992-07-07,2010,other,78,,191,,Western Suburbs/GWS U18
+2012,Carlton,CD_I290814,Luke,Mitchell,1992-02-28,2010,nationalDraft,42,2012,196,,St Bernards/Calder U18
+2012,Carlton,CD_I291397,Rohan,Kerr,1991-11-17,,,,,186,,
+2012,Carlton,CD_I291456,Andrew,McInnes,1992-03-20,2010,nationalDraft,67,2012,191,,Devon Meadows/Dandenong U18
+2012,Carlton,CD_I291777,Dylan,Buckley,1993-03-16,2017,rookieElevation,15,2013,179,,Ivanhoe (Vic)/Ivanhoe Grammar (Vic)/Northern U18/Carlton
+2012,Carlton,CD_I291979,Matthew,Lodge,1993-06-22,2011,other,67,,186,,
+2012,Carlton,CD_I292511,Zach,Tuohy,1989-12-10,2012,rookieElevation,102,2011,187,,County Laois (Ireland)/Carlton
+2012,Carlton,CD_I293329,Patrick,McCarthy,1992-03-11,2010,nationalDraft,34,2012,196,,Glenelg (SA)
+2012,Carlton,CD_I293684,Frazer,Dale,1993-11-10,2011,rookieElevation,50,2012,187,,Myrtleford (Vic)/Calder U18
+2012,Carlton,CD_I294691,Tom,Bell,1991-06-13,2013,rookieElevation,94,2012,188,,Morningside (Qld)/Carlton
+2012,Carlton,CD_I296531,Joshua,Bootsma,1993-02-22,2011,nationalDraft,22,2012,193,,Templestowe (Vic)/Morningside (Qld)
+2012,Carlton,CD_I990059,Heath,Scotland,1980-07-21,2013,rookieElevation,53,1999,182,,Darley/Western U18/Collingwood
+2012,North Melbourne,CD_I210023,Drew,Petrie,1982-10-15,2016,rookieElevation,29,2001,197,,Ballarat (Vic)/North Ballarat U18/North Melbourne
+2012,North Melbourne,CD_I230141,Hamish,McIntosh,1984-09-04,2002,nationalDraft,9,2005,203,,Lavington (NSW)/Murray U18/North Melbourne
+2012,North Melbourne,CD_I230232,Daniel,Wells,1985-02-03,2002,nationalDraft,2,2003,181,,Kwinana (WA)/Peel Thunder (WAFL)/North Melbourne
+2012,North Melbourne,CD_I230240,Aaron,Edwards,1984-03-02,2006,nationalDraft,82,2005,184,,Seaford/Dandenong U18/West Coast/Frankston
+2012,North Melbourne,CD_I230272,Michael,Firrito,1983-11-27,2003,rookieElevation,,2003,189,,Gembrook (Vic)/Eastern U18/Box Hill (VFL)
+2012,North Melbourne,CD_I240131,Nathan,Grima,1985-08-05,2008,rookieElevation,,2009,192,,South Launceston (Tas)/Central District (SANFL)
+2012,North Melbourne,CD_I240189,Matt,Campbell,1987-01-21,2006,rookieElevation,34,2007,176,,Pioneers (NT)/North Adelaide (SA)
+2012,North Melbourne,CD_I240379,Ben,McKinley,1987-03-04,2005,nationalDraft,29,2007,185,,Yarrambat/Northern U18/West Coast
+2012,North Melbourne,CD_I240417,Andrew,Swallow,1987-06-02,2005,nationalDraft,43,2006,183,,East Fremantle DFDC
+2012,North Melbourne,CD_I250135,Scott,McMahon,1986-06-02,2006,rookieElevation,,2007,184,,CMS Crows (SA)/Woodville-West Torrens (SANFL)
+2012,North Melbourne,CD_I250270,Malcolm,Lynch,1988-03-16,2011,rookieElevation,46,2007,184,,Southern Districts (NT)
+2012,North Melbourne,CD_I250285,Leigh,Adams,1988-04-06,2007,rookieElevation,,2007,176,,Woori Yallock (Vic)/Eastern U18
+2012,North Melbourne,CD_I250315,Gavin,Urquhart,1988-05-18,2006,nationalDraft,21,2008,181,,Morningside (Qld)
+2012,North Melbourne,CD_I250373,Lachlan,Hansen,1988-08-17,2006,nationalDraft,3,2007,197,,Nar Nar Goon (Vic)/Gippsland U18
+2012,North Melbourne,CD_I250557,Sam,Gibson,1986-05-27,2012,rookieElevation,76,2012,185,,C&apos;Gram (Vic)/Oak U18/Box Hill (VFL)/Haw Rks/Box Hill (VFL)/N Melb
+2012,North Melbourne,CD_I260545,Liam,Anthony,1987-09-09,2008,nationalDraft,43,2009,189,,East Fremantle (WA)
+2012,North Melbourne,CD_I261228,Benjamin,Warren,1989-02-11,,,,,187,,
+2012,North Melbourne,CD_I261909,Lindsay,Thomas,1988-02-29,2017,rookieElevation,12,2007,181,,Mallee Park (SA)/Port Adelaide (SANFL)/North Melbourne
+2012,North Melbourne,CD_I270303,Luke,Delaney,1989-06-24,2011,rookieElevation,74,2011,194,,Grovedale (Vic)/Geelong U18/North Melbourne
+2012,North Melbourne,CD_I270325,Robbie,Tarrant,1989-04-25,2007,nationalDraft,15,2010,196,,South Mildura (Vic)/Bendigo U18/North Melbourne
+2012,North Melbourne,CD_I270861,Levi,Greenwood,1989-02-19,2007,nationalDraft,32,2009,181,,North Whyalla (SA)/Port Adelaide (SANFL)/North Melb
+2012,North Melbourne,CD_I271129,Todd,Goldstein,1988-07-01,2006,nationalDraft,37,2008,201,,Trinity Grammar (Vic)/Oakleigh U18/North Melbourne
+2012,North Melbourne,CD_I271300,Cruize,Garlett,1989-03-06,2009,rookieElevation,80,2009,174,,Perth (WA)
+2012,North Melbourne,CD_I280300,Ben,Speight,1990-05-02,2012,rookieElevation,24,2010,183,,Norwood (SA)
+2012,North Melbourne,CD_I280612,Will,Sierakowski,1990-07-26,2011,other,,2013,186,,Riverview/NSW-ACT U18
+2012,North Melbourne,CD_I280863,Ryan,Bastinac,1991-06-22,2009,nationalDraft,21,2010,186,,Rowville (Vic)/Dandenong U18/North Melbourne
+2012,North Melbourne,CD_I280864,Sam,Wright,1990-07-15,2008,nationalDraft,27,2009,188,,Katamatite (Vic)/Murray U18
+2012,North Melbourne,CD_I280921,Ben,Cunnington,1991-06-30,2009,nationalDraft,5,2010,185,,Cobden (Vic)/Geelong U18
+2012,North Melbourne,CD_I280944,Jack,Ziebell,1991-02-28,2008,nationalDraft,9,2009,188,,Wodonga (Vic)/Murray U18
+2012,North Melbourne,CD_I281395,Scott D.,Thompson,1986-05-09,2007,nationalDraft,37,2008,193,,South Barwon (VIc)/Geelong (VFL)
+2012,North Melbourne,CD_I290143,Brad,Mangan,1991-04-27,2011,rookieElevation,28,,190,,
+2012,North Melbourne,CD_I290194,Jamie,Macmillan,1991-09-23,2009,nationalDraft,37,2010,188,,Camberwell (Vic)Scotch College (Vic)/Oakleigh U18
+2012,North Melbourne,CD_I290199,Majak,Daw,1991-03-11,2012,rookieElevation,103,2013,195,,Wyndham Vale (Vic)/Western U18/North Melbourne
+2012,North Melbourne,CD_I290547,Kieran,Harper,1992-06-15,2010,nationalDraft,27,2011,187,,Lilydale (Vic)/Yarra Valley Grammar (Vic)/Eastern U18
+2012,North Melbourne,CD_I290787,Shaun,Atley,1992-09-13,2010,nationalDraft,17,2011,189,,Wodonga Raiders (Vic)/Murray U18
+2012,North Melbourne,CD_I291394,Ayden,Kennedy,1991-10-30,2009,nationalDraft,41,,192,,Wantirna South/Eastern U18
+2012,North Melbourne,CD_I291445,Aaron,Mullett,1992-02-23,2012,rookieElevation,91,2011,184,,Vermont (Vic)/Eastern U18/North Melbourne
+2012,North Melbourne,CD_I291496,Ben,Mabon,1992-06-14,2010,nationalDraft,71,,200,,Hay (NSW)/Redan/North Ballarat U18
+2012,North Melbourne,CD_I291672,Aaron,Black,1990-11-29,2009,nationalDraft,25,2011,192,,Kingsley (WA)/Peel Thunder (WAFL)/North Melbourne
+2012,North Melbourne,CD_I291963,Bradley,McKenzie,1993-05-29,2011,nationalDraft,18,2012,186,,Marryatville High School (SA)/Sturt (SANFL)
+2012,North Melbourne,CD_I292029,Cameron,Pedersen,1987-03-17,2011,rookieElevation,84,2011,193,,Mooroolbark (Vic)/Box Hill Hawks (VFL)/North Melbourne
+2012,North Melbourne,CD_I292031,Cameron,Richardson,1987-12-02,2012,rookieElevation,34,2011,189,,North Ballarat
+2012,North Melbourne,CD_I293701,Max,Warren,1993-01-29,2014,rookieElevation,50,2014,181,,Healesville (Vic)/Eastern U18
+2012,North Melbourne,CD_I293757,Tom,Curran,1993-09-18,2011,nationalDraft,40,,196,,Ashburton (Vic)/Wesley College (Vic)/Oakleigh U18
+2012,North Melbourne,CD_I293796,Cameron,Delaney,1992-06-19,2014,rookieElevation,32,2012,195,,Grovedale (Vic)/Geelong U18/North Melbourne
+2012,North Melbourne,CD_I960491,Brent,Harvey,1978-05-14,1995,nationalDraft,47,1996,172,,Preston RSL (Vic)/Northern U18
+2012,Port Adelaide,CD_I210020,Kane,Cornes,1983-01-05,2000,nationalDraft,20,2001,183,,Sacred Heart College (SA)/Glenelg (SANFL)
+2012,Port Adelaide,CD_I210043,Dom,Cassisi,1982-09-22,2000,nationalDraft,50,2002,184,,East Fremantle (WA)
+2012,Port Adelaide,CD_I220090,David,Rodan,1983-10-08,2001,nationalDraft,33,2002,173,,Oak Park/Calder U18/Richmond
+2012,Port Adelaide,CD_I230124,Tom,Logan,1985-07-02,2014,rookieElevation,34,2005,183,,Waratahs (NT)/Brisbane
+2012,Port Adelaide,CD_I230192,Steven,Salopek,1985-06-21,2002,nationalDraft,6,2003,185,,Narre Warren/Dandenong U18
+2012,Port Adelaide,CD_I230195,Jay,Schulz,1985-04-18,2002,nationalDraft,12,2003,193,,Central Yorke (SA)/Woodville-West Torrens (SANFL)/Richmond
+2012,Port Adelaide,CD_I230242,Brett,Ebert,1983-11-18,2002,fatherSon,42,2004,179,,Port Adelaide (SANFL)
+2012,Port Adelaide,CD_I240074,Jacob,Surjan,1985-08-15,2003,preseason,10,2004,179,,South Fremantle (WA)
+2012,Port Adelaide,CD_I240180,Troy,Chaplin,1986-02-23,2003,nationalDraft,15,2004,195,,Maryborough Rovers (Vic)/North Ballarat U18/Port Adelaide
+2012,Port Adelaide,CD_I240294,Nick,Salter,1987-07-30,2007,rookieElevation,15,2008,192,,Woodville-West Torrens (SA)
+2012,Port Adelaide,CD_I240381,Simon,Phillips,1987-04-05,2010,other,,2006,176,,St Pauls/Sandringham U18/Sydney/Norwood (SA)
+2012,Port Adelaide,CD_I240385,Matt,Thomas,1987-02-27,2013,rookieElevation,42,2006,186,,Old Melburnians (Vic)/Sandringham U18/Port Adelaide
+2012,Port Adelaide,CD_I250063,Danyle,Pearce,1986-04-07,2005,rookieElevation,,2005,178,,Fitzroy (SA)/Sturt (SANFL)/Port Adelaide
+2012,Port Adelaide,CD_I250308,Brent,Renouf,1988-05-03,2013,rookieElevation,44,2008,200,,Southport (Qld)
+2012,Port Adelaide,CD_I250365,Travis,Boak,1988-08-01,2006,nationalDraft,5,2007,183,,Torquay (Vic)/Geelong U18
+2012,Port Adelaide,CD_I250688,Alipate,Carlile,1987-04-30,2005,nationalDraft,44,2006,192,,Wangaratta Rovers (Vic)/Murray U18
+2012,Port Adelaide,CD_I260201,Daniel,Stewart,1988-10-30,2009,rookieElevation,82,2010,199,,Norwood (VMFL)/Eastern U18/Labrador (Qld)/North Adel (SA)
+2012,Port Adelaide,CD_I260511,Darren,Pfeiffer,1987-09-28,2011,rookieElevation,3,2008,183,,Norwood (SA)
+2012,Port Adelaide,CD_I260750,Justin,Westhoff,1986-10-01,2006,nationalDraft,71,2007,199,,Tanunda (SA)/Central District (SANFL)
+2012,Port Adelaide,CD_I261230,Matthew,Lobbe,1989-02-12,2007,nationalDraft,16,2010,200,,Monbulk (Vic)/Eastern U18/Port Adelaide
+2012,Port Adelaide,CD_I261396,Robbie,Gray,1988-03-30,2006,nationalDraft,55,2007,183,,East Burwood (Vic)/Oakleigh U18
+2012,Port Adelaide,CD_I261892,Hamish,Hartlett,1990-08-14,2008,nationalDraft,4,2009,185,,Edwardstown (SA)/West Adelaide (SANFL)
+2012,Port Adelaide,CD_I261911,Brad,Ebert,1990-04-02,2007,nationalDraft,13,2008,189,,Henley (SA)/St Michael's College (SA)/Port Adel (SANFL)/WCE
+2012,Port Adelaide,CD_I270779,Paul,Stewart,1987-07-10,2006,nationalDraft,23,2008,191,,Henley (SA)/Woodville-West Torrens (SANFL)
+2012,Port Adelaide,CD_I270952,Mitch,Banner,1990-06-05,2008,nationalDraft,42,2010,179,,Werribee/Western U18
+2012,Port Adelaide,CD_I271078,Matthew,Broadbent,1990-08-01,2008,nationalDraft,38,2009,189,,Henley (SA)/Woodville-West Torrens (SANFL)
+2012,Port Adelaide,CD_I271128,John,McCarthy,1989-11-19,2007,nationalDraft,31,2008,189,,Sorrento/Dandenong U18
+2012,Port Adelaide,CD_I280013,Jackson,Trengove,1990-11-02,2008,nationalDraft,22,2010,197,,Strathmore (Vic)/PEGS (Vic)/Calder U18/Port Adel
+2012,Port Adelaide,CD_I280319,Daniel,Webb,1989-09-20,2009,rookieElevation,28,,196,,West Adelaide (SA)
+2012,Port Adelaide,CD_I280750,Andrew,Moore,1991-05-30,2009,nationalDraft,9,2010,189,,Yarra Valley Grammar (Vic)/Eastern U18/Port Adelaide
+2012,Port Adelaide,CD_I280877,John,Butcher,1991-07-03,2009,nationalDraft,8,2011,197,,Maffra (Vic)/Gippsland U18
+2012,Port Adelaide,CD_I281375,Cameron,Hitchcock,1990-07-03,2010,rookieElevation,68,2010,176,,Glenelg (SA)
+2012,Port Adelaide,CD_I290001,Nathan,Blee,1990-09-07,2011,nationalDraft,51,2012,191,,East Perth DFDC
+2012,Port Adelaide,CD_I290156,Jasper,Pittard,1991-04-01,2009,nationalDraft,16,2011,186,,Torquay (Vic)/Geelong U18/Port Adelaide
+2012,Port Adelaide,CD_I290277,Jarrad,Redden,1990-12-27,2008,nationalDraft,54,2012,205,,Southern Eagles (SA)/Woodville-West Torrens (SANFL)
+2012,Port Adelaide,CD_I290540,Cameron,O'Shea,1992-03-13,2010,nationalDraft,52,2011,193,,Emerald (Vic)/Eastern U18/Port Adel/Northern Blues (VFL)
+2012,Port Adelaide,CD_I290546,Aaron,Young,1992-12-06,2010,nationalDraft,36,2012,189,,Wantirna Sth (Vic)/Yarra Valley Gram (Vic)/Eastern U18/Pt Adel
+2012,Port Adelaide,CD_I290802,Ben,Jacobs,1992-01-09,2010,nationalDraft,16,2011,185,,East Brighton (Vic)/Brighton Grammar (Vic)/Sandr U18/Port Adel
+2012,Port Adelaide,CD_I291597,Jarrad,Irons,1992-09-20,2010,rookieElevation,50,2011,179,,Perth (WA)
+2012,Port Adelaide,CD_I291607,Benjamin,Newton,1992-08-08,2010,nationalDraft,35,2014,183,,South Fremantle DFDC
+2012,Port Adelaide,CD_I291947,Brendon,Ah Chee,1993-12-21,2019,rookieElevation,33,2015,188,,Kelmscott (WA)/South Fremantle (WAFL)/Port Adel
+2012,Port Adelaide,CD_I291962,Chad,Wingard,1993-07-29,2011,nationalDraft,6,2012,183,,Imperials (SA)/Sturt (SANFL)/Port Adelaide
+2012,Port Adelaide,CD_I292145,Tom,Jonas,1991-01-09,2012,rookieElevation,85,2011,188,,Rostrevor College (SA)/Norwood (SANFL)
+2012,Port Adelaide,CD_I293304,Mitchell,Curnow,1992-12-22,2010,rookieElevation,65,,202,,Sturt (SA)
+2012,Port Adelaide,CD_I293826,Danny,Butcher,1993-01-22,2011,rookieElevation,21,,181,,Maffra (Vic)/Gippsland U18
+2012,Western Bulldogs,CD_I200079,Daniel,Giansiracusa,1982-03-11,1999,nationalDraft,32,2001,182,,Williamstown/Western U18
+2012,Western Bulldogs,CD_I200080,Lindsay,Gilbee,1981-07-08,,other,,2001,180,,Coldstream/Eastern U18
+2012,Western Bulldogs,CD_I200082,Ryan,Hargrave,1981-07-26,,other,,2002,190,,Perth (WA)
+2012,Western Bulldogs,CD_I200083,Robert,Murphy,1982-06-09,1999,nationalDraft,13,2000,187,,Warragul (Vic)/Gippsland U18
+2012,Western Bulldogs,CD_I210049,Daniel,Cross,1983-03-30,2000,nationalDraft,56,2002,187,,Albury (NSW)/Murray U18/Western Bulldogs
+2012,Western Bulldogs,CD_I220010,Matthew,Boyd,1982-08-27,2003,rookieElevation,,2003,184,,Narre Warren (Vic)/Dandenong U18/Frankston (VFL)
+2012,Western Bulldogs,CD_I220039,Brian,Lake,1982-02-27,2001,nationalDraft,71,2002,195,,SMOSH West Lakes (SA)/W-West Torrens (SANFL)/Western Bulldogs
+2012,Western Bulldogs,CD_I230041,Adam,Cooney,1985-09-30,2003,nationalDraft,1,2004,187,,Flagstaff Hill (SA)/West Adelaide (SANFL)/Western Bulldogs
+2012,Western Bulldogs,CD_I230255,Will,Minson,1985-04-11,2002,nationalDraft,20,2004,199,,St Andrew&apos;s Primary School (SA)/Norwood (SANFL)
+2012,Western Bulldogs,CD_I240029,Brodie,Moles,1985-11-07,2010,rookieElevation,102,2010,184,,Glenorchy/Tas U18/Tas VFL/Geel Rookies
+2012,Western Bulldogs,CD_I240156,Ryan,Griffen,1986-07-27,2004,nationalDraft,3,2005,192,,oolwa (SA)/South Adelaide (SANFL)/Western Bulldogs
+2012,Western Bulldogs,CD_I240212,Dylan,Addison,1987-10-07,2005,nationalDraft,27,2006,185,,St George (NSW)/NSW-ACT U18/Western Bulldogs
+2012,Western Bulldogs,CD_I240325,Justin,Sherman,1987-01-26,2004,nationalDraft,45,2005,184,,Clarence/Tas U18/Brisbane
+2012,Western Bulldogs,CD_I250150,Tom,Williams,1986-07-17,2004,nationalDraft,6,2007,198,,Morningside (Qld)
+2012,Western Bulldogs,CD_I250383,Nathan,Djerrkura,1988-09-19,2006,nationalDraft,25,2009,178,,Wanderers (NT)
+2012,Western Bulldogs,CD_I250601,Lukas,Markovic,1987-01-05,2009,nationalDraft,63,2011,193,,South Croydon/Eastern U18/Hawthorn Rookies/Box Hill Hawks
+2012,Western Bulldogs,CD_I250712,Dale,Morris,1982-12-29,2005,rookieElevation,,2005,190,,Doutta Stars (Vic)/Werribee (VFL)
+2012,Western Bulldogs,CD_I260227,Shaun,Higgins,1988-03-04,2005,nationalDraft,11,2006,184,,"Newtown &amp; Chilwell (Vic)/St Joseph&apos;s Coll, Geel (Vic)/Geel U18/WB/NM"
+2012,Western Bulldogs,CD_I261243,Mark,Austin,1989-02-24,2011,rookieElevation,76,2007,194,,Jeparit-Rainbow/Glenelg (SA)
+2012,Western Bulldogs,CD_I261310,James,Mulligan,1989-06-14,2009,rookieElevation,92,2011,199,,Southport (Qld)
+2012,Western Bulldogs,CD_I261319,Jarrad,Grant,1989-07-06,2007,nationalDraft,5,2009,193,,Frankston Bombers (Vic)/Dandenong U18/Western Bulldogs
+2012,Western Bulldogs,CD_I270186,Patrick,Veszpremi,1989-09-01,2007,nationalDraft,11,2008,184,,Bundoora/Northern U18/Sydney
+2012,Western Bulldogs,CD_I271439,Liam,Picken,1986-08-01,2009,rookieElevation,86,2009,184,,Hamilton (Vic)/North Ballarat U18/Williamstown (VFL)
+2012,Western Bulldogs,CD_I280012,Jordan,Roughead,1990-11-03,2008,nationalDraft,31,2010,200,,Lake Wendouree (Vic)/North Ballarat U18/Western Bulldogs
+2012,Western Bulldogs,CD_I280056,Ayce,Cordy,1990-08-06,2008,fatherSon,14,2011,203,,Ocean Grove (Vic)/Geelong College (Vic)/Geelong U18
+2012,Western Bulldogs,CD_I280442,Zephaniah,Skinner,1989-06-27,2010,nationalDraft,88,2011,189,,Noonkanbah Blues/Claremont (WA)/Nightcliff/ NT Thunder
+2012,Western Bulldogs,CD_I280882,Tom,Hill,1991-04-07,2010,nationalDraft,89,,199,,Preston Bullants (VAFA)/Northern U18/GWS/NSW-ACT U18
+2012,Western Bulldogs,CD_I280919,Andrew,Hooper,1991-01-18,2010,rookieElevation,110,2010,173,,Golden Point/North Ballarat U18
+2012,Western Bulldogs,CD_I281013,Jason,Tutt,1991-05-15,2009,nationalDraft,31,2011,177,,Ainslie (ACT)/NSW-ACT U18/Western Bulldogs
+2012,Western Bulldogs,CD_I281078,Liam,Jones,1991-02-24,,,,,198,,
+2012,Western Bulldogs,CD_I281102,Matt,Panos,1991-01-25,,,,,191,,
+2012,Western Bulldogs,CD_I281139,Easton,Wood,1989-09-04,2007,nationalDraft,43,2009,187,,Camperdown (Vic)/Geelong Grammar (Vic)
+2012,Western Bulldogs,CD_I281374,Christian,Howard,1991-03-19,2009,nationalDraft,15,2011,187,,Glenelg (SA)
+2012,Western Bulldogs,CD_I290246,Tom,Campbell,1991-11-02,2012,Rookie Elevation,98,2012,201,,Wesley Coll (Vic)/Sandr U18/Old Scotch (Vic)/Bendigo (VFL)/WB/NM
+2012,Western Bulldogs,CD_I290799,Tom,Liberatore,1992-05-16,2010,Father/Son,41,2011,184,,St Bernard's (Vic)/Calder U18
+2012,Western Bulldogs,CD_I291526,Luke,Dahlhaus,1992-08-21,2011,rookieElevation,70,2011,179,,Leopold (Vic)/Geelong U18/Western Bulldogs
+2012,Western Bulldogs,CD_I291545,Mitch,Wallis,1992-10-24,2010,fatherSon,22,2011,186,,St Bernard&apos;s(Vic)/Calder U18
+2012,Western Bulldogs,CD_I291774,Alex,Greenwood,1993-10-24,2011,rookieElevation,45,,178,,Vermont/Eastern U18
+2012,Western Bulldogs,CD_I291810,Michael,Talia,1993-02-11,2011,nationalDraft,39,2012,192,,Greenvale (Vic)/Calder U18/Western Bulldogs
+2012,Western Bulldogs,CD_I291814,Fletcher,Roberts,1993-06-03,2011,preseason,11,2012,196,,Murrumbeena (Vic)/Melbourne Gram (Vic)/Sandr U18
+2012,Western Bulldogs,CD_I292030,Jack,Redpath,1990-12-13,2014,rookieElevation,,2014,194,,North Kyneton (Vic)/Kyneton (Vic)
+2012,Western Bulldogs,CD_I293676,Daniel,Pearce,1993-01-22,2014,rookieElevation,40,2012,182,,Bulleen-Templestowe (Vic)/Oakleigh U18
+2012,Western Bulldogs,CD_I293847,Clay,Smith,1993-05-11,2011,nationalDraft,17,2012,182,,Lucknow (Vic)/Gippsland U18
+2012,Western Bulldogs,CD_I294101,Jason,Johannisen,1992-11-08,2012,rookieElevation,105,2012,181,,Willetton (WA)/East Fremantle (WAFL)
+2012,Western Bulldogs,CD_I295313,Lin,Jong,1993-06-04,2014,rookieElevation,,2012,188,,Mulgrave (Vic)/Oakleigh U18
+2012,Western Bulldogs,CD_I295712,Tory,Dickson,1987-09-26,2011,nationalDraft,57,2012,184,,Beaconsfield (Vic)/Frankston (VFL)/Noble Pk (Vic)/Bendigo (VFL)
+2012,Hawthorn,CD_I200040,Chance,Bateman,1981-06-21,,other,,2000,173,,Perth (WA)
+2012,Hawthorn,CD_I200052,Cameron,Bruce,1979-09-30,2010,preseason,5,2000,190,,MHSOB/Melbourne
+2012,Hawthorn,CD_I200060,Brent,Guerra,1982-05-29,2003,other,,2000,182,,Barham-Koondrook/Bendigo U18/Port Adel/St K
+2012,Hawthorn,CD_I210012,Shaun,Burgoyne,1982-10-21,2000,nationalDraft,12,2002,186,,Mallee Park (SA)/Port Adelaide (SANFL)/Port Adelaide
+2012,Hawthorn,CD_I210092,Michael,Osborne,1982-07-29,2002,rookieElevation,23,2001,178,,Labrador (Qld)
+2012,Hawthorn,CD_I220036,David,Hale,1984-05-22,2001,nationalDraft,7,2003,201,,Broadbeach (Qld)/North Melbourne
+2012,Hawthorn,CD_I220047,Luke,Hodge,1984-06-15,2001,nationalDraft,1,2002,185,,Colac (Vic)/Geelong U18/Hawthorn
+2012,Hawthorn,CD_I220073,Sam,Mitchell,1982-10-12,2001,nationalDraft,36,2002,180,,Mooroolbark (Vic)/Eastern U18/Box Hill Hawks (VFL)/Hawthorn
+2012,Hawthorn,CD_I230082,Stephen,Gilham,1984-09-02,2002,nationalDraft,16,2005,191,,East Doncaster/Oakleigh U18/Port Adel
+2012,Hawthorn,CD_I230197,Brad,Sewell,1984-02-02,2003,rookieElevation,,2004,181,,Newlyn/North Ballarat U18
+2012,Hawthorn,CD_I240302,Grant,Birchall,1988-01-28,2020,rookieElevation,15,2006,190,,Devonport (Tas)/Tasmania U18/Hawthorn
+2012,Hawthorn,CD_I240357,Jarryd,Roughead,1987-01-23,2004,nationalDraft,2,2005,193,,Leongatha (Vic)/Gippsland U18
+2012,Hawthorn,CD_I240399,Lance,Franklin,1987-01-30,2004,nationalDraft,5,2005,199,,Dowerin (WA)/Perth (WAFL)/Hawthorn
+2012,Hawthorn,CD_I250055,Clinton,Young,1986-02-16,2005,rookieElevation,,2005,189,,Minyip-Murtoa (Vic)/North Ballarat U18/Hawthorn
+2012,Hawthorn,CD_I250089,Jordan,Lewis,1986-04-24,2004,nationalDraft,7,2005,186,,Warrnambool (Vic)/Geelong U18/Hawthorn
+2012,Hawthorn,CD_I250146,Tom,Murphy,1986-03-19,2004,nationalDraft,21,2005,189,,
+2012,Hawthorn,CD_I250257,Xavier,Ellis,1988-02-28,2005,nationalDraft,3,2007,186,,Lakes Entrance (Vic)/Gippsland U18/Hawthorn
+2012,Hawthorn,CD_I250690,Adam,Pattison,1986-03-05,2011,rookieElevation,69,2005,197,,Ruckman
+2012,Hawthorn,CD_I250715,Josh,Gibson,1984-03-13,2005,rookieElevation,,2006,189,,East Burwood (Vic)/Eastern U18/Port Melbourne (VFL)/North Melbourne
+2012,Hawthorn,CD_I260472,Max,Bailey,1986-10-23,2005,nationalDraft,18,2006,206,,West Perth (WA)
+2012,Hawthorn,CD_I260710,Paul,Puopolo,1987-12-02,2010,nationalDraft,66,2011,173,,Hope Valley (SA)/Norwood (SANFL)
+2012,Hawthorn,CD_I260955,Cyril,Rioli,1989-07-14,2007,nationalDraft,12,2008,177,,St Marys (NT)/Scotch College (Vic)
+2012,Hawthorn,CD_I261386,Brendan,Whitecross,1990-01-25,2007,nationalDraft,29,2009,183,,Zillmere (Qld)
+2012,Hawthorn,CD_I270215,Kyle,Cheney,1989-08-25,2007,nationalDraft,53,2009,186,,Warrack Eagles (Vic)/North Ballarat U18/Melbourne/Hawthorn
+2012,Hawthorn,CD_I270732,Matthew,Suckling,1988-07-25,2009,rookieElevation,70,2009,187,,East Wagga-Kooringal (NSW)/Wagga Tigers (NSW)/Hawthorn
+2012,Hawthorn,CD_I270783,Jarrad,Boumann,1989-08-18,2007,nationalDraft,48,2012,196,,Beaconsfield
+2012,Hawthorn,CD_I280471,Ben,Stratton,1989-03-01,2009,nationalDraft,46,2010,189,,Margaret River (WA)/East Perth (WAFL)
+2012,Hawthorn,CD_I280737,Liam,Shiels,1991-04-29,2008,nationalDraft,34,2009,184,,The Basin (Vic)/Eastern U18/Hawthorn
+2012,Hawthorn,CD_I280744,Luke,Breust,1990-11-11,2011,rookieElevation,77,2011,182,,Temora (NSW)/NSW-ACT U18
+2012,Hawthorn,CD_I280858,Shane,Savage,1991-01-05,2008,nationalDraft,75,2009,187,,Noble Park (Vic)/Dandenong U18/Hawthorn
+2012,Hawthorn,CD_I280947,Luke,Lowden,1991-02-22,2008,nationalDraft,63,2014,206,,Dookie Utd (Vic)/Wunghnu (Vic)/Shep Bears (Vic)/Sandr U18/Haw
+2012,Hawthorn,CD_I281301,Ryan,Schoenmakers,1990-11-08,2008,nationalDraft,16,2009,195,,Tea Tree Gully (SA)/Norwood (SANFL)
+2012,Hawthorn,CD_I290085,Taylor,Duryea,1991-04-24,2023,rookieElevation,21,2013,181,,Wahgunyah (Vic)/Caulfield Grammar (Vic)/Murray U18/Hawthorn
+2012,Hawthorn,CD_I290683,Will,Langford,1992-07-03,2013,rookieElevation,71,2013,187,,East Sydney (NSW)/NSW-ACT U18
+2012,Hawthorn,CD_I290781,Mitch,Hallahan,1992-08-23,2010,nationalDraft,38,2014,182,,Sorrento (Vic)/Dandenong U18/Hawthorn
+2012,Hawthorn,CD_I291300,Derick,Wanganeen,1991-02-05,2013,rookieElevation,33,2014,176,,Port Adelaide (SANFL)
+2012,Hawthorn,CD_I291351,Jack,Gunston,1991-10-16,2009,National Draft,29,2010,193,,Beaumaris (Vic)/Haileybury College (Vic)/Sandr U18/Adelaide Crows/Hawthorn/Brisbane Lions
+2012,Hawthorn,CD_I291537,Tom,Schneider,1992-09-30,2010,rookieElevation,36,,178,,Blackburn/Oakleigh U18
+2012,Hawthorn,CD_I291731,Broc,McCauley,1986-12-20,2011,rookieElevation,16,2011,202,,Southport (Qld)
+2012,Hawthorn,CD_I291772,Alex,Woodward,1993-06-11,2015,rookieElevation,52,2014,180,,Noble Park (Vic)/Sandringham U18
+2012,Hawthorn,CD_I291815,Jordan,Kelly,1993-06-27,2014,rookieElevation,23,,191,,Edithvale-Aspendale (Vic)/Dandenong U18/Hawthorn List
+2012,Hawthorn,CD_I292013,Sam,Grimley,1991-01-03,2009,nationalDraft,39,2013,200,,Ivanhoe Grammar (Vic)/Northern U18
+2012,Hawthorn,CD_I293803,Andrew,Boseley,1992-09-04,2011,rookieElevation,52,,193,,South Barwon (Vic)/Geelong U18
+2012,Hawthorn,CD_I294178,Angus,Dewar,1992-10-12,2010,nationalDraft,55,2014,190,,Ongerup / Hawthorn
+2012,Hawthorn,CD_I294877,Isaac,Smith,1988-12-30,2010,nationalDraft,19,2011,188,,Wagga Tigers (NSW)/NSW-ACT U18/Redan (Vic)/N Ballarat (VFL)/Haw
+2012,Hawthorn,CD_I295584,Bradley,Hill,1993-07-09,2011,National Draft,33,2012,182,,Quinns District (WA)/West Perth (WAFL)/Hawthorn/Fremantle
+2012,Hawthorn,CD_I296091,Amos,Frank,1988-05-23,2011,rookieElevation,34,,169,,Anangu (SA)/Woodville-West Torrens (SANFL)
+2012,Geelong Cats,CD_I200034,Joel,Corey,1982-02-17,,other,,2000,191,,East Perth (WA)
+2012,Geelong Cats,CD_I200035,Corey,Enright,1981-09-14,1999,nationalDraft,47,2001,187,,Kimba (SA)/Port Adelaide (SANFL)
+2012,Geelong Cats,CD_I200039,Paul,Chapman,1981-11-05,1999,nationalDraft,31,2000,179,,North Coburg Saints (Vic)/Calder U18/Geelong
+2012,Geelong Cats,CD_I200131,James,Podsiadly,1981-09-10,2010,rookieElevation,58,2010,193,,Yarraville (Vic)/Western U18/Ess Rookies/Coll Rookies/Werribee (VFL)/Geel VFL/Geelong
+2012,Geelong Cats,CD_I210059,Josh,Hunt,1982-03-14,2000,nationalDraft,44,2001,186,,Mildura Imperials/Bendigo U18
+2012,Geelong Cats,CD_I220007,Jimmy,Bartel,1983-12-04,2001,nationalDraft,8,2002,187,,Bell Park (Vic)/Geelong U18
+2012,Geelong Cats,CD_I220054,Steve,Johnson,1983-07-04,2001,nationalDraft,24,2002,189,,Wangaratta (Vic)/Murray U18/Geelong
+2012,Geelong Cats,CD_I220058,James,Kelly,1983-12-29,2001,nationalDraft,17,2002,183,,Rupertswood (Vic)/Calder U18/Geelong
+2012,Geelong Cats,CD_I230022,Shannon,Byrnes,1984-04-07,2004,rookieElevation,,2004,175,,Shepparton/Murray U18
+2012,Geelong Cats,CD_I230125,Tom,Lonergan,1984-05-17,2002,nationalDraft,23,2005,197,,Yarrawonga (Vic)/Calder U18
+2012,Geelong Cats,CD_I230214,Mathew,Stokes,1984-11-22,2005,nationalDraft,61,2006,178,,Palmerston (NT)/Woodville-West Torrens (SANFL)
+2012,Geelong Cats,CD_I230248,Andrew,Mackie,1984-08-07,2002,nationalDraft,7,2004,193,,Sacred Heart College (SA)/Glenelg (SANFL)
+2012,Geelong Cats,CD_I250290,Travis,Varcoe,1988-04-10,2005,nationalDraft,15,2007,180,,Smithfield (SA)/Central District (SANFL)/Geelong
+2012,Geelong Cats,CD_I250321,Joel,Selwood,1988-05-26,2006,nationalDraft,7,2007,183,,Sandhurst (Vic)/Bendigo U18
+2012,Geelong Cats,CD_I250343,Jackson,Sheringham,1988-06-22,2011,rookieElevation,36,2012,178,,Bell Park (Vic)/Geelong U18/Geelong VFL
+2012,Geelong Cats,CD_I250652,Jonathan,Simpkin,1987-10-28,2006,rookieElevation,,2012,181,,Colac (Vic)/Geelong U18/Sydney List/Geelong (VFL)/Geelong
+2012,Geelong Cats,CD_I260261,Trent,West,1987-10-17,2005,nationalDraft,31,2008,199,,Wonthaggi (Vic)/Gippsland U18/Geelong
+2012,Geelong Cats,CD_I261167,Orren,Stephenson,1982-07-15,2012,rookieElevation,33,2012,200,,North Ballarat (VFL)/Geelong
+2012,Geelong Cats,CD_I261497,Harry,Taylor,1986-06-12,2007,nationalDraft,17,2008,195,,"Rovers, Geraldton (WA)/East Fremantle (WAFL)"
+2012,Geelong Cats,CD_I261510,Tom,Hawkins,1988-07-21,2006,fatherSon,41,2007,197,,Finley (NSW)/Melbourne Grammar (Vic)/Sandringham U18
+2012,Geelong Cats,CD_I270193,Simon,Hogan,1988-08-16,2006,nationalDraft,57,2009,182,,Warrnambool/Geelong U18
+2012,Geelong Cats,CD_I270340,Dawson,Simpson,1989-02-17,2007,nationalDraft,34,2010,210,,Barnawartha (Vic)/Murray U18/Geelong
+2012,Geelong Cats,CD_I280125,Tom,Gillies,1990-03-07,2008,nationalDraft,33,2009,192,,Narre Warren/Dandenong U18
+2012,Geelong Cats,CD_I280822,Taylor,Hunt,1990-11-05,2008,nationalDraft,49,2010,184,,Beaumaris (Vic)/Sandringham U18/Geelong
+2012,Geelong Cats,CD_I280918,Allen,Christensen,1991-05-19,2009,nationalDraft,40,2011,176,,Lara (Vic)/Geelong U18/Geelong
+2012,Geelong Cats,CD_I280959,Nathan,Vardy,1991-06-25,2009,nationalDraft,42,2011,200,,Allies (Vic)/Gippsland U18/Geelong
+2012,Geelong Cats,CD_I280990,Steven,Motlop,1991-03-12,2008,nationalDraft,39,2010,183,,Wanderers (NT)/Geelong
+2012,Geelong Cats,CD_I281065,Mitch,Duncan,1991-06-10,2009,nationalDraft,28,2010,188,,Carine (WA)/East Perth (WAFL)
+2012,Geelong Cats,CD_I290106,Josh,Cowan,1991-03-16,2009,nationalDraft,56,2011,184,,Daylesford (Vic)/North Ballarat U18
+2012,Geelong Cats,CD_I290550,Cameron,Guthrie,1992-08-19,2010,nationalDraft,23,2011,187,,Sunbury (Vic)/Calder U18
+2012,Geelong Cats,CD_I290576,Jordan,Schroder,1992-12-05,2010,nationalDraft,54,2012,182,,St Bernards (Vic)/Calder U18/Geelong
+2012,Geelong Cats,CD_I290622,Mitch,Brown,1990-08-28,2008,nationalDraft,15,2011,196,,Cheltenham (Vic)/Ment Gram (Vic)/Sandr U18/Geel/Sandr (VFL)/Ess
+2012,Geelong Cats,CD_I290756,George,Burbury,1992-06-16,2013,rookieElevation,63,2013,186,,Hobart (Tas)
+2012,Geelong Cats,CD_I290783,Billie,Smedts,1992-06-08,2010,nationalDraft,15,2012,190,,North Warrnambool (Vic)/Geelong Grammar (Vic)/Geelong U18/Geelong
+2012,Geelong Cats,CD_I291307,Daniel,Menzel,1991-09-13,2009,nationalDraft,17,2010,188,,Golden Grove (SA)/Central District (SANFL)/Geelong
+2012,Geelong Cats,CD_I291309,Jesse,Stringer,1991-04-03,2012,rookieElevation,92,2012,182,,Port Adelaide (SANFL)
+2012,Geelong Cats,CD_I291550,Josh,Walker,1992-11-12,2013,rookieElevation,54,2012,197,,Lara (Vic)/Geelong U18/Geelong/Brisbane
+2012,Geelong Cats,CD_I291949,Shane,Kersten,1993-03-15,2011,nationalDraft,34,2014,191,,Lakes (WA)/South Fremantle (WAFL)/Geelong
+2012,Geelong Cats,CD_I292105,Cameron,Eardley,1993-06-24,2011,rookieElevation,18,,180,,East Fremantle DFDC
+2012,Geelong Cats,CD_I293255,George,Horlin-Smith,1992-12-22,2010,nationalDraft,37,2012,188,,Payneham Norwood Union (SA)/Sturt (SANFL)/Geelong
+2012,Geelong Cats,CD_I293581,Lincoln,McCarthy,1993-10-22,2025,Rookie Elevation,14,2014,176,,Bordertown (SA)/Glenelg (SANFL)/Geelong
+2012,Geelong Cats,CD_I293883,Jed,Bews,1993-12-14,2011,Father/Son,86,2014,186,,Leopold (Vic)/Geelong U18
+2012,Geelong Cats,CD_I294914,Ryan,Bathie,1987-04-15,2010,rookieElevation,71,,193,,Mowbray College
+2012,Geelong Cats,CD_I295222,Joel,Hamling,1993-04-09,2024,Rookie Elevation,33,2015,194,,Cable Beach (WA)/Claremont (WAFL)/Geelong List/Western Bulldogs/Fremantle/Sydney Swans
+2012,Geelong Cats,CD_I295942,Jordan,Murdoch,1992-03-23,2020,rookieElevation,33,2012,190,,Port MacDonnell (SA)/Glenelg (SANFL)/Geelong
+2012,Geelong Cats,CD_I296733,Mark,Blicavs,1991-03-28,2014,Rookie Elevation,,2013,198,,Sunbury (Vic)
+2012,Geelong Cats,CD_I980037,Matthew,Scarlett,1979-06-05,,other,,1998,192,,St Josephs (VCFL)/Geelong U18
+2012,Geelong Cats,CD_I990076,David,Wojcinski,1980-09-18,,other,,1999,180,,Heyfield/Gippsland U18
+2012,St Kilda,CD_I200068,Jason,Blake,1981-03-15,2011,nationalDraft,76,2000,189,,Beaumaris/Prahran U18
+2012,St Kilda,CD_I200108,Stephen,Milne,1980-03-08,1999,rookieElevation,23,2001,176,,Noble Park/Dandenong U18/Ess Res
+2012,St Kilda,CD_I210001,Nick,Riewoldt,1982-10-17,2000,nationalDraft,1,2001,193,,Broadbeach (Qld)/Southport (Qld)
+2012,St Kilda,CD_I210002,Justin,Koschitzke,1982-09-20,2000,nationalDraft,2,2001,197,,Brocklesby/Albury (NSW)/Murray U18
+2012,St Kilda,CD_I220023,Nick,Dal Santo,1984-02-22,2001,nationalDraft,13,2002,185,,Sandhurst (Vic)/Bendigo U18/St Kilda
+2012,St Kilda,CD_I220034,Jason,Gram,1984-04-27,2001,nationalDraft,19,2003,186,,Sale/Gippsland U18/Brisbane
+2012,St Kilda,CD_I220075,Leigh,Montagna,1983-11-02,2001,nationalDraft,37,2002,178,,Balwyn (Vic)/Northern U18
+2012,St Kilda,CD_I220098,Adam,Schneider,1984-05-12,2014,rookieElevation,54,2003,175,,Osborne (NSW)/NSW-ACT U18/Sydney
+2012,St Kilda,CD_I230035,Raph,Clarke,1985-09-24,2003,nationalDraft,8,2004,190,,St Marys (NT)
+2012,St Kilda,CD_I230084,Brendon,Goddard,1985-05-20,2002,nationalDraft,1,2003,193,,Traralgon (Vic)/Gippsland U18/St Kilda
+2012,St Kilda,CD_I230243,Sean,Dempster,1984-01-20,2002,fatherSon,34,2005,191,,Snowy Rovers (Vic)/Gippsland U18/Sydney
+2012,St Kilda,CD_I240062,Farren,Ray,1986-03-23,2015,rookieElevation,15,2004,187,,Mandurah Centrals (WA)/Peel Thunder (WAFL)/W Bulldogs/St Kilda
+2012,St Kilda,CD_I240701,Brett,Peake,1983-07-05,2003,fatherSon,43,2005,185,,East Fremantle (WA)/Fremantle
+2012,St Kilda,CD_I240708,Sam,Fisher,1982-07-10,2003,nationalDraft,55,2004,191,,Barmera (SA)/West Adelaide (SANFL)
+2012,St Kilda,CD_I250036,Beau,Maister,1986-03-20,2008,rookieElevation,,2008,194,,Claremont (WA)
+2012,St Kilda,CD_I250066,Dean,Polo,1986-08-05,2004,nationalDraft,20,2006,187,,Wy Yung/Gippsland U18/Richmond
+2012,St Kilda,CD_I250134,Sam,Gilbert,1986-08-19,2005,nationalDraft,33,2006,194,,Southport (Qld)
+2012,St Kilda,CD_I250340,David,Armitage,1988-06-16,2006,nationalDraft,9,2007,185,,Mackay (Qld)/Morningside (Qld)
+2012,St Kilda,CD_I250703,James,Gwilt,1986-08-11,2004,nationalDraft,63,2005,188,,Noble Park (Vic)/St Kilda
+2012,St Kilda,CD_I260113,Jarryn,Geary,1988-06-23,2007,rookieElevation,,2008,183,,Eaglehawk (Vic)/Bendigo U18
+2012,St Kilda,CD_I261323,Ben,McEvoy,1989-07-11,2007,nationalDraft,9,2008,200,,Dederang-Mt Beauty (Vic)/Murray U18/St Kilda
+2012,St Kilda,CD_I261743,Clinton,Jones,1984-02-02,2007,rookieElevation,,2007,183,,South Coogee (WA)/South Fremantle (WAFL)/St Kilda
+2012,St Kilda,CD_I270766,Terry,Milera,1988-01-08,2011,other,,2012,183,,Port Adelaide (SANFL)
+2012,St Kilda,CD_I270912,Jack,Steven,1990-03-28,2007,nationalDraft,42,2009,180,,Lorne (Vic)/Geelong U18/St Kilda
+2012,St Kilda,CD_I280053,Tom,Simpkin,1990-08-07,2010,rookieElevation,111,2011,191,,Colac (Vic)/Geelong U18
+2012,St Kilda,CD_I280317,Rhys,Stanley,1990-12-01,2008,National Draft,47,2010,200,,Berri (SA)/West Adelaide (SANFL)/St Kilda
+2012,St Kilda,CD_I281108,Daniel,Archer,1991-10-26,2009,rookieElevation,36,2011,193,,Clarence/Tas U18
+2012,St Kilda,CD_I281298,Cameron,Shenton,1990-09-27,2014,rookieElevation,,2013,188,,Golden Grove (SA)/Norwood (SANFL)
+2012,St Kilda,CD_I290456,Nicholas,Winmar,1991-04-27,2009,nationalDraft,32,2011,189,,Claremont JFC
+2012,St Kilda,CD_I290688,Jackson,Ferguson,1992-10-23,2010,rookieElevation,72,2013,194,,Pennant Hills/GWS U18
+2012,St Kilda,CD_I290757,Jimmy,Webster,1993-06-28,2011,nationalDraft,42,2013,188,,Brighton (Tas)/Glenorchy (Tas)
+2012,St Kilda,CD_I290826,Jamie,Cripps,1992-04-23,2010,National Draft,24,2011,184,,Northampton (WA)/East Fremantle (WAFL)/St Kilda
+2012,St Kilda,CD_I291454,Sam,Crocker,1992-03-12,2010,nationalDraft,43,,180,,Canterbury/Carey Grammar/Oakleigh U18
+2012,St Kilda,CD_I291518,Tom,Curren,1992-07-29,2013,rookieElevation,83,2013,178,,VFL
+2012,St Kilda,CD_I291773,Jack,Newnes,1993-02-24,2011,nationalDraft,37,2012,185,,Ivanhoe (Vic)/Northern U18/St Kilda
+2012,St Kilda,CD_I291823,Jay,Lever,1993-06-15,2011,nationalDraft,60,,198,,South Barwon/Geelong U18
+2012,St Kilda,CD_I292094,Warrick,Andreoli,1992-02-28,2010,rookieElevation,41,,0,,South Fremantle (WA)
+2012,St Kilda,CD_I293815,Arryn,Siposs,1992-11-25,2010,nationalDraft,75,2011,190,,Beaconsfield (Vic)/Dandenong U18
+2012,St Kilda,CD_I293846,Sebastian,Ross,1993-05-07,2011,nationalDraft,25,2012,187,,Horsham Demons (Vic)/North Ballarat U18
+2012,St Kilda,CD_I293859,Jordan,Staley,1993-07-14,2011,rookieElevation,48,,195,,Foster/Gippsland U18
+2012,St Kilda,CD_I294198,Thomas,Ledger,1992-03-17,2010,nationalDraft,59,2011,179,,Swanbourne / Scotch / STK
+2012,St Kilda,CD_I294818,Ahmed,Saad,1989-10-09,2014,rookieElevation,19,2012,178,,Roxburgh Park (Vic)/Northern Bullants (VFL)
+2012,St Kilda,CD_I295263,Daniel,Markworth,1992-04-03,2011,nationalDraft,35,,189,,Macedon (Vic)/Calder U18
+2012,St Kilda,CD_I296452,Darren,Minchington,1993-12-09,2014,rookieElevation,,2013,179,,Dromana (Vic)/Dandenong U18/St Kilda
+2012,St Kilda,CD_I296459,Sam,Dunell,1990-02-21,2012,rookieElevation,90,2012,189,,Old Melburnians/Bendigo Bombers
+2012,St Kilda,CD_I990028,Lenny,Hayes,1980-01-14,1998,nationalDraft,11,1999,186,,Pennant Hills/NSW-ACT U18
+2012,Essendon,CD_I200026,David,Hille,1981-06-02,,other,,2001,202,,Peninsula School/Dandenong U18
+2012,Essendon,CD_I210079,Nathan,Lovett-Murray,1982-11-18,2003,rookieElevation,27,2004,190,,Heywood/Nth Ball U18/Coll Rook/Bend Bomb/W&apos;town
+2012,Essendon,CD_I230051,Alwyn,Davey,1984-05-15,2006,nationalDraft,36,2007,174,,Palmerston (NT)/South Adelaide (SA)
+2012,Essendon,CD_I230060,Ricky,Dyson,1985-09-28,2003,nationalDraft,44,2004,183,,Epping/Northern U18
+2012,Essendon,CD_I230231,Jobe,Watson,1985-02-08,2002,fatherSon,40,2003,191,,East Sandringham (Vic)/Xavier College (Vic)/Sandringham U18
+2012,Essendon,CD_I230238,Jason,Winderlich,1984-10-10,2002,nationalDraft,11,2003,188,,Thorpdale(Vic)/Gippsland U18
+2012,Essendon,CD_I240027,Brent,Stanton,1986-05-01,2003,nationalDraft,13,2004,183,,Banyule (Vic)/Northern U18
+2012,Essendon,CD_I240245,Courtenay,Dempsey,1987-08-28,2005,nationalDraft,19,2006,187,,Manunda Hawks (Qld)/Morningside (Qld)
+2012,Essendon,CD_I240290,Angus,Monfries,1987-01-19,2004,nationalDraft,14,2005,184,,Walkerville (SA)/Sturt (SANFL)/Essendon
+2012,Essendon,CD_I240319,Samuel,Lonergan,1987-03-26,2012,rookieElevation,22,2006,184,,Launceston/Tas VFL
+2012,Essendon,CD_I250049,Brent,Prismall,1986-07-14,2004,nationalDraft,32,2006,185,,Werribee/Western U18/Geelong
+2012,Essendon,CD_I250071,Henry,Slattery,1986-01-22,2004,nationalDraft,46,2005,185,,West Adelaide (SA)
+2012,Essendon,CD_I250267,Paddy,Ryder,1988-03-14,2005,nationalDraft,7,2006,197,,"Rovers, Geraldton (WA)/East Fremantle (WAFL)/Ess/PA"
+2012,Essendon,CD_I250352,Leroy,Jetta,1988-07-06,2006,nationalDraft,18,2007,178,,Brookton Pingelly/Essendon
+2012,Essendon,CD_I250366,Scott,Gumbleton,1988-08-03,2006,nationalDraft,2,2007,197,,Peel Thunder (WA)
+2012,Essendon,CD_I250569,Heath,Hocking,1987-12-27,2007,rookieElevation,,2007,185,,Mooroolbark (Vic)/Eastern U18
+2012,Essendon,CD_I260004,Brendan,Lee,1987-09-24,2011,rookieElevation,78,2012,179,,
+2012,Essendon,CD_I260073,Ben,Howlett,1988-10-21,2010,rookieElevation,106,2010,179,,Donnybrook
+2012,Essendon,CD_I261314,David,Myers,1989-06-30,2007,nationalDraft,6,2008,191,,Victoria Park (WA)/Perth (WAFL)
+2012,Essendon,CD_I261320,Tom,Bellchambers,1989-07-09,2007,preseason,8,2008,201,,Northern Bombers (Tas)/Tasmania U18
+2012,Essendon,CD_I261324,Kyle,Reimers,1989-01-10,2006,nationalDraft,47,2007,182,,Peel Thunder (WA)
+2012,Essendon,CD_I270584,Kyle,Hardingham,1988-10-01,2009,preseason,7,2010,186,,East Fremantle (WA)
+2012,Essendon,CD_I270588,Cale,Hooker,1988-10-13,2007,nationalDraft,54,2008,197,,Melville (WA)/East Fremantle (WAFL)
+2012,Essendon,CD_I270935,Michael,Hurley,1990-06-01,2008,nationalDraft,5,2009,193,,Macleod (Vic)/Northern U18
+2012,Essendon,CD_I270951,David,Zaharakis,1990-02-21,2008,nationalDraft,23,2009,182,,Eltham (Vic)/Marcellin College (Vic)/Northern U18
+2012,Essendon,CD_I271022,Tayte,Pears,1990-03-24,2007,nationalDraft,23,2008,191,,LSWFL
+2012,Essendon,CD_I280413,Cory,Dell'Olio,1989-12-08,2011,rookieElevation,29,2012,176,,South Coogee (WA)/South Fremantle (WAFL)
+2012,Essendon,CD_I280824,Jake,Melksham,1991-08-29,2023,Rookie Elevation,12,2010,186,,Oak Park (Vic)/PEGS (Vic)/Calder U18/Essendon
+2012,Essendon,CD_I280956,Michael,Ross,1991-09-16,2010,nationalDraft,80,2011,185,,Warragul/Gippsland U18
+2012,Essendon,CD_I280988,Travis,Colyer,1991-08-24,2009,nationalDraft,26,2010,173,,Marist (WA)/Claremont (WAFL)/Essendon
+2012,Essendon,CD_I281008,Anthony,Long,1991-01-06,2009,nationalDraft,33,,187,,St Marys (NT)/Melbourne Grammar/Calder U18
+2012,Essendon,CD_I290160,Michael,Hibberd,1990-01-03,2010,preseason,4,2011,187,,Somerville (Vic)/Dandenong U18/Frankston (VFL)/Essendon
+2012,Essendon,CD_I290629,Dyson,Heppell,1992-05-14,2010,nationalDraft,8,2011,189,,Leongatha (Vic)/Gippsland U18
+2012,Essendon,CD_I290641,Jake,Carlisle,1991-10-01,2009,nationalDraft,24,2010,201,,Craigieburn (Vic)/Calder U18/Essendon
+2012,Essendon,CD_I291522,Alex,Browne,1992-08-09,2010,nationalDraft,48,2011,180,,Hawthorn Citizens (Vic)/Xavier College (Vic)/Oakleigh U18
+2012,Essendon,CD_I291804,Elliott,Kavanagh,1993-05-19,2011,nationalDraft,19,2012,185,,Williamstown (VFL)/PEGS (Vic)/Western U18
+2012,Essendon,CD_I291812,Nick,O'Brien,1993-06-26,2011,nationalDraft,59,2012,189,,"Carngham-Linton (Vic)/St Pats College, Ballarat (Vic)/North Ballarat U18"
+2012,Essendon,CD_I292138,Luke,Davis,1992-12-23,2010,nationalDraft,64,,191,,West Adelaide (SA)
+2012,Essendon,CD_I292503,Stewart,Crameri,1988-08-10,2017,rookieElevation,16,2010,190,,Maryborough (Vic)/Bendigo Bombers (VFL)/Essendon/WB
+2012,Essendon,CD_I293752,Hal,Hunter,1993-07-15,2011,rookieElevation,64,,187,,Fitzroy JFC (Vic)/Wesley College (Vic)/Calder U18
+2012,Essendon,CD_I294453,Ariel,Steinberg,1992-08-29,2012,rookieElevation,8,2014,191,,Mildura Imperials (Vic)/Bendigo U18
+2012,Essendon,CD_I294798,Mark,Baguley,1987-05-21,2012,rookieElevation,106,2012,178,,Langwarrin (Vic)/Frankston (VFL)
+2012,Essendon,CD_I295285,Jackson,Merrett,1993-02-27,2011,nationalDraft,31,2012,184,,Essendon
+2012,Essendon,CD_I295319,Lauchlan,Dalgleish,1993-06-22,2013,rookieElevation,64,2013,185,,Ararat (Vic)/North Ballarat U18
+2012,Essendon,CD_I960197,Dustin,Fletcher,1975-05-07,1992,fatherSon,,1993,198,,Essendon Grammar (Vic)/Western U18
+2012,Essendon,CD_I990046,Mark,McVeigh,1981-01-26,,other,,1999,184,,Pennant Hills/NSW-ACT U18
+2012,Sydney Swans,CD_I200023,Rhyce,Shaw,1981-10-16,1999,fatherSon,18,2000,182,MEDIUM_DEFENDER,Diamond Creek (Vic)/Preston U18/Collingwood
+2012,Sydney Swans,CD_I200071,Ryan,O'Keefe,1981-01-24,1999,nationalDraft,56,2000,187,MIDFIELDER,Strathmore/Calder U18
+2012,Sydney Swans,CD_I210027,Ted,Richards,1983-01-11,2000,nationalDraft,27,2002,193,KEY_DEFENDER,Xavier College (Vic)/Sandringham U18/Essendon
+2012,Sydney Swans,CD_I220063,Marty,Mattner,1982-08-06,2007,other,,2002,188,MEDIUM_DEFENDER,Sturt (SA)/Adelaide
+2012,Sydney Swans,CD_I220089,Lewis,Roberts-Thomson,1983-09-08,2001,nationalDraft,29,2003,194,KEY_FORWARD,North Shore (NSW)/NSW-ACT U18
+2012,Sydney Swans,CD_I220101,Mark,Seaby,1984-05-01,2001,nationalDraft,22,2004,200,RUCK,West Perth (WA)/West Coast
+2012,Sydney Swans,CD_I230132,Nick,Malceski,1984-08-15,2002,nationalDraft,64,2005,189,MEDIUM_DEFENDER,North Ringwood (Vic)/Eastern U18/Sydney
+2012,Sydney Swans,CD_I230140,Ben,McGlynn,1985-08-06,2006,rookieElevation,,2006,172,MEDIUM_FORWARD,Wentworth (NSW)/Bendigo U18/Box Hill (VFL)/Hawthorn
+2012,Sydney Swans,CD_I230253,Jarrad,McVeigh,1985-04-07,2002,nationalDraft,5,2004,184,MIDFIELDER,Pennant Hills (NSW)/NSW-ACT U18
+2012,Sydney Swans,CD_I240072,Heath,Grundy,1986-06-02,2005,rookieElevation,,2006,192,KEY_DEFENDER,Modbury (SA)/Norwood (SANFL)
+2012,Sydney Swans,CD_I240226,Kieren,Jack,1987-06-28,2007,rookieElevation,,2007,178,MIDFIELDER,Pennant Hills (NSW)/NSW-ACT U18
+2012,Sydney Swans,CD_I240412,Mitch,Morton,1987-01-28,2004,fatherSon,44,2005,188,MEDIUM_FORWARD,Claremont (WA)/West Coast
+2012,Sydney Swans,CD_I250080,Jarred,Moore,1986-03-06,2004,nationalDraft,31,2005,177,MEDIUM_FORWARD,Langwarrin/Dandenong U18
+2012,Sydney Swans,CD_I250212,Jesse,White,1988-01-09,2006,nationalDraft,79,2008,196,KEY_FORWARD,Surfers Paradise (Qld)/Southport (Qld)/Sydney
+2012,Sydney Swans,CD_I250338,Nick,Smith,1988-06-12,2008,rookieElevation,,2008,183,MEDIUM_DEFENDER,Ashburton United (Vic)/Scotch Coll (Vic)/Oakleigh U18
+2012,Sydney Swans,CD_I250654,Matt,Spangher,1987-04-23,2005,nationalDraft,34,2008,195,KEY_FORWARD,Old Xaverians (Vic)/Eastern U18/West Coast/Sydney
+2012,Sydney Swans,CD_I260382,Josh P.,Kennedy,1988-06-20,2006,fatherSon,40,2008,188,MIDFIELDER,East Sandr (Vic)/Xavier Coll (Vic)/Sandr U18/Hawthorn
+2012,Sydney Swans,CD_I261031,Brett,Meredith,1989-01-20,2007,nationalDraft,26,2009,181,MIDFIELDER,Bundoora/Northern U18
+2012,Sydney Swans,CD_I261212,Craig,Bird,1989-01-21,2007,other,59,2008,180,MIDFIELDER_FORWARD,Nelson Bay (NSW)/NSW-ACT U18/Sydney
+2012,Sydney Swans,CD_I261257,Andrejs,Everitt,1989-03-13,2006,nationalDraft,11,2007,194,MEDIUM_FORWARD,Somerville (Vic)/Dandenong U18/Western Bulldogs/Sydney
+2012,Sydney Swans,CD_I270170,Tony,Armstrong,1989-09-29,2014,rookieElevation,43,2010,183,MEDIUM_DEFENDER,B&apos;buttock (NSW)/NSW-ACT U18/Riddells Creek (Vic)/Calder U18/Adel/Sydn
+2012,Sydney Swans,CD_I270570,Trent,Dennis-Lane,1988-08-30,,,,,182,MEDIUM_FORWARD,
+2012,Sydney Swans,CD_I280018,Nathan,Gordon,1990-02-12,2011,rookieElevation,85,2011,186,MIDFIELDER,East Coast Eagles (NSW)/Sydney/North Adelaide (SANFL)
+2012,Sydney Swans,CD_I280762,Shane,Mumford,1986-07-05,2008,rookieElevation,,2008,198,RUCK,Bunyip (Vic)/Geelong (VFL)/Geelong/Sydney
+2012,Sydney Swans,CD_I280999,Dylan,McNeil,1991-03-20,2009,rookieElevation,75,,178,MIDFIELDER,Lavington (NSW)/Murray U18
+2012,Sydney Swans,CD_I281281,Lewis,Jetta,1989-05-04,2009,nationalDraft,14,2010,183,MIDFIELDER_FORWARD,Bridgetown (WA)/Swan Districts (WAFL)/Sydney
+2012,Sydney Swans,CD_I290117,Dan,Hannebery,1991-02-24,2008,nationalDraft,30,2009,181,MIDFIELDER,Kew Rovers (Vic)/Xavier College (Vic)/Oakleigh U18/Sydney
+2012,Sydney Swans,CD_I290171,Campbell,Heath,1991-04-01,2008,nationalDraft,61,2010,188,MEDIUM_DEFENDER,Maffra/Gippsland U18
+2012,Sydney Swans,CD_I290188,Sam,Reid,1991-12-27,2023,rookieElevation,11,2010,196,KEY_FORWARD,Wangaratta Rovers (Vic)/Murray U18
+2012,Sydney Swans,CD_I290778,Luke,Parker,1992-10-25,2010,National Draft,40,2011,183,MIDFIELDER,Langwarrin (Vic)/Dandenong U18/Sydney Swans
+2012,Sydney Swans,CD_I291206,Mike,Pyke,1984-03-24,2010,rookieElevation,101,2009,200,RUCK,Victoria BC (Canada)
+2012,Sydney Swans,CD_I291357,Gary,Rohan,1991-06-07,2009,nationalDraft,6,2010,189,MEDIUM_FORWARD,Cobden (Vic)/Geelong U18/Sydney
+2012,Sydney Swans,CD_I291450,Alex,Johnson,1992-03-02,2017,rookieElevation,36,2011,194,MEDIUM_DEFENDER,Hawthorn Citizens (Vic)/Old Xavs (Vic)/Oakleigh U18
+2012,Sydney Swans,CD_I291544,Jed,Lamb,1992-10-19,2010,nationalDraft,21,2013,181,MEDIUM_FORWARD,Yarram (Vic)/Gippsland U18/Sydney/GWS Giants
+2012,Sydney Swans,CD_I291856,Tom,Mitchell,1993-05-31,2011,fatherSon,21,2013,181,MIDFIELDER,Ashburton (Vic)/Claremont (WAFL)/Sydney/Hawthorn
+2012,Sydney Swans,CD_I291978,Harry,Cunningham,1993-12-06,2012,Rookie Elevation,107,2012,181,MIDFIELDER,Turvey Park (NSW)/NSW-ACT U18/Wagga (NSW)
+2012,Sydney Swans,CD_I291992,Jordan,Lockyer,1993-06-15,2011,nationalDraft,43,,192,KEY_DEFENDER,Joondalup Kinross JFC / Sydney Swans
+2012,Sydney Swans,CD_I292509,Tommy,Walsh,1988-02-26,2011,other,,2012,194,KEY_FORWARD,Ireland
+2012,Sydney Swans,CD_I293687,Alex,Brown,1993-09-26,2011,nationalDraft,61,,191,MEDIUM_DEFENDER,Doncaster Heights/Oakleigh U18
+2012,Sydney Swans,CD_I294085,Jack,Lynch,1993-01-07,2011,other,66,,190,KEY_DEFENDER,
+2012,Sydney Swans,CD_I294916,Eugene,Kruger,1991-01-25,2010,rookieElevation,88,,183,MIDFIELDER,East Coast Eagles (NSW)
+2012,Sydney Swans,CD_I295608,Shane,Biggs,1991-08-05,2014,other,,2013,187,MIDFIELDER,East Ringwood (Vic)/Bendigo Bombers (VFL)/Sydney
+2012,Sydney Swans,CD_I980073,Adam,Goodes,1980-01-08,1997,nationalDraft,43,1999,191,KEY_FORWARD,Horsham (Vic)/North Ballarat U18
+2012,Sydney Swans,CD_I990011,Jude,Bolton,1980-03-15,,other,,1999,181,MIDFIELDER_FORWARD,Aberfeldie/Calder U18
+2012,Fremantle,CD_I200032,Matthew,Pavlich,1981-12-31,1999,nationalDraft,4,2000,192,,Sacred Heart College (SA)/Woodville-West Torrens (SANFL)
+2012,Fremantle,CD_I200045,Luke,McPharlin,1981-12-01,1999,nationalDraft,10,2000,192,,Attadale (WA)/East Fremantle (WAFL)/Hawthorn
+2012,Fremantle,CD_I210037,Adam,McPhee,1982-10-06,2000,nationalDraft,39,2001,190,,Narre Warren/Dandenong U18/Fremantle/Essendon
+2012,Fremantle,CD_I220096,Aaron,Sandilands,1982-12-06,2002,rookieElevation,,2003,211,,Mt Barker (WA)/East Fremantle (WAFL)
+2012,Fremantle,CD_I230011,Kepler,Bradley,1985-11-13,2003,nationalDraft,6,2004,198,,West Perth (WA)/Essendon
+2012,Fremantle,CD_I230048,Ryan,Crowley,1984-03-05,2002,nationalDraft,55,2005,188,,Gisborne (Vic)/Calder U18
+2012,Fremantle,CD_I230107,Michael,Johnson,1984-10-20,2003,preseason,8,2005,195,,Belmont (WA)/Perth (WAFL)
+2012,Fremantle,CD_I240052,David,Mundy,1985-07-20,2003,nationalDraft,19,2005,192,,Seymour (Vic)/Murray U18
+2012,Fremantle,CD_I240139,Paul,Duffield,1985-02-05,2006,rookieElevation,,2006,187,,West Arthur (WA)/South Fremantle (WAFL)
+2012,Fremantle,CD_I240266,Lee,Spurr,1987-07-27,2012,rookieElevation,93,2012,182,,Morningside (Qld)/Central District (SANFL)
+2012,Fremantle,CD_I240552,Zac,Dawson,1986-02-22,2003,nationalDraft,41,2005,197,,Doutta Stars (Vic)/Calder U18/Hawthorn/St Kilda
+2012,Fremantle,CD_I250088,Jonathon,Griffin,1986-01-14,2005,rookieElevation,,2007,202,,East Fremantle DFDC
+2012,Fremantle,CD_I250268,Garrick,Ibbotson,1988-03-15,2005,nationalDraft,26,2007,186,,Bullcreek Leeming (WA)/East Fremantle (WAFL)
+2012,Fremantle,CD_I250301,Peter,Faulks,1988-04-24,2006,nationalDraft,65,2011,195,,Oak Park/Calder U18/Sydney List/Williamstown
+2012,Fremantle,CD_I260069,Hayden,Ballantyne,1987-07-16,2008,nationalDraft,21,2009,175,,Baldivis (WA)/Peel Thunder (WAFL)
+2012,Fremantle,CD_I260315,Jack,Anthony,1988-01-19,2005,nationalDraft,37,2008,191,,Diamond Creek/Northern U18/Collingwood
+2012,Fremantle,CD_I260713,Nick,Lower,1987-06-23,2005,nationalDraft,30,2006,188,,Norwood (SA)
+2012,Fremantle,CD_I261756,Greg,Broughton,1986-09-29,2014,rookieElevation,67,2009,180,,Kingsley (WA)/Subiaco (WAFL)/Fremantle
+2012,Fremantle,CD_I270681,Jay,Van Berlo,1988-09-18,2010,rookieElevation,112,2009,188,,West Perth DFDC
+2012,Fremantle,CD_I270908,Nicholas,Suban,1990-05-09,2008,nationalDraft,24,2009,180,,VFL
+2012,Fremantle,CD_I271015,Matt,de Boer,1990-03-10,2010,rookieElevation,100,2009,189,,Swanbourne (WA)/Claremont (WAFL)/Fremantle
+2012,Fremantle,CD_I271433,Alex,Silvagni,1987-09-29,2016,rookieElevation,23,2010,192,,Berwick (Vic)/Casey (VFL)/Fremantle
+2012,Fremantle,CD_I280336,Stephen,Hill,1990-05-01,2008,nationalDraft,3,2009,182,,Quinns District (WA)/West Perth (WAFL)
+2012,Fremantle,CD_I280386,Clancee,Pearce,1990-10-23,2012,rookieElevation,78,2009,182,,Noranda (WA)/Swan Districts (WAFL)
+2012,Fremantle,CD_I280416,Chris,Mayne,1988-11-02,2007,nationalDraft,40,2008,188,,Belmont (WA)/Perth (WAFL)/Fremantle
+2012,Fremantle,CD_I280726,Tendai,Mzungu,1986-02-28,2016,rookieElevation,15,2011,183,,WAAFL
+2012,Fremantle,CD_I280933,Dylan,Roberton,1991-06-21,2009,nationalDraft,49,2010,194,,Frankston YCW (Vic)/Dandenong U18/Fremantle
+2012,Fremantle,CD_I281007,Michael,Walters,1991-01-07,2008,nationalDraft,53,2009,176,,Midvale (WA)/Swan Districts (WAFL)
+2012,Fremantle,CD_I281111,Anthony,Morabito,1991-10-29,2015,rookieElevation,50,2010,189,,Harvey Brunswick (WA)/Peel Thunder (WAFL)
+2012,Fremantle,CD_I290251,Zac,Clarke,1990-03-28,2008,nationalDraft,37,2009,203,,Surrey Park (Vic)/Oakleigh U18/Fremantle/Subiaco (WAFL)
+2012,Fremantle,CD_I290296,Jesse,Crichton,1991-06-18,2009,nationalDraft,48,2010,184,,North Launceston/Tas U18
+2012,Fremantle,CD_I290733,Cam,Sutcliffe,1992-05-23,2011,nationalDraft,71,2012,187,,Kadina (SA)Woodville-West Torrens (SA)/Frem/Port Adel (SANFL)
+2012,Fremantle,CD_I291077,Gavin,Roberts,1991-03-13,2010,rookieElevation,20,,190,,Norwood (SA)
+2012,Fremantle,CD_I291446,Viv,Michie,1992-02-23,2015,rookieElevation,24,2013,185,,Fitzroy Juniors (Vic)/Oakleigh U18/Fremantle
+2012,Fremantle,CD_I291542,Jayden,Pitt,1992-10-07,2010,nationalDraft,20,2011,188,,St Albans (VCFL)/Geelong U18
+2012,Fremantle,CD_I291560,Joshua,Mellington,1992-11-29,2010,nationalDraft,56,2011,187,,Benalla/Murray U18
+2012,Fremantle,CD_I291570,Nat,Fyfe,1991-09-18,2009,nationalDraft,20,2010,191,,Lake Grace (WA)/Claremont (WAFL)
+2012,Fremantle,CD_I291792,Tommy,Sheridan,1993-10-28,2019,rookieElevation,28,2012,187,,Riddells Creek (Vic)/Calder U18/Fremantle
+2012,Fremantle,CD_I291912,Alex,Forster,1993-07-14,2011,nationalDraft,29,2013,189,,Payneham (SA)/Norwood (SANFL)
+2012,Fremantle,CD_I291986,Jordan,Wilson-King,1993-10-31,2011,rookieElevation,61,,179,,
+2012,Fremantle,CD_I292026,Michael,Barlow,1987-12-18,2010,rookieElevation,87,2010,189,,Shepparton United (Vic)/Werribee (VFL)/Fremantle
+2012,Fremantle,CD_I293535,Lachie,Neale,1993-05-24,2011,National Draft,58,2012,177,,Kybybolite (SA)/St Peter's Coll (SA)/Glenelg (SANFL)/Fremantle
+2012,Fremantle,CD_I293651,Hayden,Crozier,1993-12-24,2011,nationalDraft,20,2012,187,,Rowville (Vic)/Eastern U18/Fremantle
+2012,Fremantle,CD_I294199,Sam,Menegola,1992-03-07,2015,nationalDraft,66,2016,189,,Attadale (WA)/E Frem (WAFL)/Haw Rks/Frem Rks/Subiaco (WAFL)
+2012,Fremantle,CD_I295547,Haiden,Schloithe,1993-06-16,2011,rookieElevation,26,,184,,UGSFL
+2012,Fremantle,CD_I990092,Antoni,Grover,1980-03-11,,other,,1999,189,,Subiaco (WA)
+2012,GWS GIANTS,CD_I200111,Dean,Brogan,1978-12-14,2011,other,,2001,201,RUCK,South Adelaide (SA)
+2012,GWS GIANTS,CD_I240716,Setanta,O'hAilpin,1983-03-18,2011,nationalDraft,79,2005,199,RUCK,Ireland
+2012,GWS GIANTS,CD_I260290,Stephen,Clifton,1987-05-27,2010,rookieElevation,1,2012,182,MIDFIELDER,
+2012,GWS GIANTS,CD_I261189,Tim,Mohr,1988-10-19,2018,rookieElevation,43,2012,196,KEY_DEFENDER,Launceston (Tas)/Tasmania U18/Tas (VFL)/Casey (VFL)/GWS
+2012,GWS GIANTS,CD_I261231,Rhys,Palmer,1989-02-13,2007,nationalDraft,7,2008,181,MIDFIELDER,East Fremantle DFDC
+2012,GWS GIANTS,CD_I261374,Sam,Reid,1989-11-07,2020,rookieElevation,9,2008,188,MEDIUM_DEFENDER,Zillmere (Qld)/Western Bulldogs/GWS (NEAFL)
+2012,GWS GIANTS,CD_I261841,Jonathan,Giles,1988-01-08,2005,nationalDraft,70,2012,201,RUCK,Kapunda (SA)/Centr Dist (SANFL)/Port Adelaide List/Sturt (SANFL)/GWS Giants/Essendon
+2012,GWS GIANTS,CD_I280109,Callan,Ward,1990-04-10,2007,nationalDraft,19,2008,187,MIDFIELDER,Spotswood (Vic)/Western U18/Western Bulldogs
+2012,GWS GIANTS,CD_I280804,Phil,Davis,1990-08-30,2022,rookieElevation,3,2010,197,KEY_DEFENDER,St Peter's College (SA)/North Adelaide (SANFL)/Adelaide
+2012,GWS GIANTS,CD_I280969,Tom,Scully,1991-05-15,2009,nationalDraft,1,2010,181,MIDFIELDER,Narre Warren (Vic)/Haileybury Coll (Vic)/Dande U18/Melb/GWS
+2012,GWS GIANTS,CD_I290306,Curtly,Hampton,1993-03-10,2011,zone,,2012,185,MEDIUM_DEFENDER,Pioneers (NT)/NT Thunder (NEAFL)/GWS Giants
+2012,GWS GIANTS,CD_I290671,Anthony,Miles,1992-02-28,2011,zone,,2012,180,MIDFIELDER,North Albury (NSW)/Murray U18/GWS/Richmond
+2012,GWS GIANTS,CD_I290673,Sam,Schulz,1992-09-19,2013,rookieElevation,1,2012,182,MIDFIELDER,Culcairn (NSW)/Murray U18
+2012,GWS GIANTS,CD_I290687,Kurt,Aylett,1992-04-02,2014,rookieElevation,30,2012,189,MEDIUM_DEFENDER,Leeton-Whitton (NSW)/North Ballarat U18/GWS Giants
+2012,GWS GIANTS,CD_I290765,Sam,Darley,1993-02-15,2011,other,,2012,184,MEDIUM_DEFENDER,North Hobart (Tas)/Tasmania U18/GWS Giants
+2012,GWS GIANTS,CD_I291425,Tim,Segrave,1992-02-03,2011,zone,,,193,MEDIUM_DEFENDER,
+2012,GWS GIANTS,CD_I291492,Josh,Bruce,1992-06-08,2011,zone,,2012,199,KEY_FORWARD,Eastlake (NEAFL)/GWS/St Kilda
+2012,GWS GIANTS,CD_I291509,Adam,Kennedy,1992-07-12,2023,rookieElevation,14,2012,183,MEDIUM_DEFENDER,Melton (Vic)/Western U18
+2012,GWS GIANTS,CD_I291720,Will,Hoskin-Elliott,1993-09-02,2011,nationalDraft,4,2012,186,MIDFIELDER,North Sunshine (Vic)/Western U18/GWS
+2012,GWS GIANTS,CD_I291771,Devon,Smith,1993-05-20,2011,nationalDraft,14,2012,176,MIDFIELDER_FORWARD,Lara (Vic)/Geelong U18/GWS
+2012,GWS GIANTS,CD_I291776,Taylor,Adams,1993-09-20,2011,National Draft,13,2012,181,MIDFIELDER_FORWARD,"St Joseph's Geel (Vic)/St Joseph's Coll, Geel (Vic)/Geel U18/GWS/Collingwood"
+2012,GWS GIANTS,CD_I291783,Dylan,Shiel,1993-03-09,2011,other,,2012,182,MIDFIELDER,Edithvale-Aspendale (Vic)/Caulfield Gram (Vic)/Dande U18/GWS
+2012,GWS GIANTS,CD_I291784,Dom,Tyson,1993-06-08,2011,nationalDraft,3,2012,186,MIDFIELDER,Camberwell (Vic)/Trinity Grammar (Vic)/Oakleigh U18/GWS/Melb
+2012,GWS GIANTS,CD_I291790,Adam,Treloar,1993-03-09,2011,Other,,2012,185,MIDFIELDER,Noble Park (Vic)/Dandenong U18/GWS/Collingwood
+2012,GWS GIANTS,CD_I291797,Matthew,Buntine,1993-10-19,2011,nationalDraft,5,2012,189,MEDIUM_DEFENDER,Berwick (Vic)/Dandenong U18
+2012,GWS GIANTS,CD_I291802,Tomas,Bugg,1993-04-05,2018,rookieElevation,19,2012,183,MEDIUM_DEFENDER,Gembrook (Vic)/Caulfield Gram (Vic)/Gippsland U18/GWS/Melb
+2012,GWS GIANTS,CD_I291817,Tim,Golds,1993-04-06,2015,rookieElevation,55,2012,193,MEDIUM_DEFENDER,Balwyn (Vic)/Xavier College (Vic)/Oakleigh U18/GWS Giants
+2012,GWS GIANTS,CD_I291819,Adam,Tomlinson,1993-08-10,,,,,193,KEY_FORWARD,
+2012,GWS GIANTS,CD_I291821,Jonathon,Patton,1993-05-20,2011,nationalDraft,1,2012,198,KEY_FORWARD,Scoresby (Vic)/Eastern U18/GWS
+2012,GWS GIANTS,CD_I291891,Jacob,Townsend,1993-06-20,2020,rookieElevation,5,2012,187,MIDFIELDER,Leeton-Whitton (NSW)/NSW-ACT U18/GWS/Richmond/Essendon
+2012,GWS GIANTS,CD_I291928,Gerald,Ugle,1993-01-31,2011,other,,2012,180,MEDIUM_DEFENDER,Beverley/Perth/GWS
+2012,GWS GIANTS,CD_I291936,Shaun,Edwards,1993-12-13,2016,rookieElevation,49,2012,189,MEDIUM_DEFENDER,St Marys (NT)/Melbourne Grammar (Vic)/GWS Giants/Essendon
+2012,GWS GIANTS,CD_I291964,Jack,Hombsch,1993-03-07,2020,rookieElevation,20,2012,194,KEY_DEFENDER,Roxby Downs (SA)/Rostrevor Coll (SA)/Sturt (SANFL)/GWS/PA
+2012,GWS GIANTS,CD_I291969,Stephen,Coniglio,1993-12-15,2011,National Draft,2,2012,182,MIDFIELDER,Upper Swan (WA)/Swan Districts (WAFL)
+2012,GWS GIANTS,CD_I291980,Joshua,Growden,1993-04-17,2011,other,,,183,MIDFIELDER_FORWARD,Blyth-Snowtown (SA)/Woodville-West Torrens (SANFL)
+2012,GWS GIANTS,CD_I293662,Liam,Sumner,1993-08-16,2011,nationalDraft,10,2012,178,MIDFIELDER,St Paul&apos;s-McKinnon (Vic)/Sandringham U18/GWS Giants
+2012,GWS GIANTS,CD_I293738,Sam,Frost,1993-08-28,2012,rookieElevation,83,2012,194,KEY_DEFENDER,Ormond (Vic)/Wesley College (Vic)/Sandr U18/GWS/Melbourne
+2012,GWS GIANTS,CD_I293816,Mark,Whiley,1992-12-01,2011,zone,,2012,188,MEDIUM_DEFENDER,Finley (NSW)/Murray U18/GWS Giants
+2012,GWS GIANTS,CD_I293845,Jeremy,Cameron,1993-04-01,2011,Other,,2012,196,KEY_FORWARD,Dartmoor (Vic)/North Ballarat U18/GWS
+2012,GWS GIANTS,CD_I294068,Andrew,Phillips,1991-07-03,2012,rookieElevation,97,2012,201,RUCK,Lauderdale (Tas)/Tasmania U18/GWS/Carlton
+2012,GWS GIANTS,CD_I294125,Nathan,Wilson,1993-01-07,2011,other,,2012,185,MEDIUM_FORWARD,Mandurah Centrals (WA)/Peel Thunder (WAFL)/GWS
+2012,GWS GIANTS,CD_I294283,Rhys,Cooyou,1991-03-22,2010,rookieElevation,2,2012,182,MEDIUM_FORWARD,
+2012,GWS GIANTS,CD_I294917,Israel,Folau,1989-04-03,,other,,2012,195,KEY_FORWARD,
+2012,GWS GIANTS,CD_I295265,Nick,Haynes,1992-05-18,2011,National Draft,7,2012,192,MIDFIELDER_FORWARD,Frankston Bombers (Vic)/Dandenong U18
+2012,GWS GIANTS,CD_I295344,Toby,Greene,1993-09-25,2011,National Draft,11,2012,182,MIDFIELDER,Ashburton (Vic)/Wesley College (Vic)/Oakleigh U18
+2012,GWS GIANTS,CD_I296559,Tom,Downie,1993-04-27,2011,nationalDraft,56,2013,203,RUCK,"Benalla (Vic)/St Pat's College, Ballarat (Vic)/North Ballarat U18"
+2012,GWS GIANTS,CD_I970130,James,McDonald,1976-10-05,2011,nationalDraft,87,1997,180,MIDFIELDER,Ballarat YCW/Ballarat U18/Old Xaverians
+2012,GWS GIANTS,CD_I980011,Luke,Power,1980-01-08,2011,other,,1998,180,MEDIUM_DEFENDER,Balwyn/Oakleigh U18
+2012,GWS GIANTS,CD_I980059,Chad,Cornes,1979-11-12,2011,other,,1999,191,KEY_DEFENDER,Glenelg (SA)
+2012,Richmond,CD_I200109,Shane,Tuck,1981-12-24,2003,nationalDraft,73,2004,189,,Drouin/Dandenong U18/West Adelaide (SA)
+2012,Richmond,CD_I210048,Chris,Newman,1982-05-18,2000,nationalDraft,55,2002,183,,Beaconsfield (Vic)/Dandenong U18
+2012,Richmond,CD_I220071,Brad J.,Miller,1983-07-06,2010,rookieElevation,28,2002,194,,Mt Gravatt (Qld)/Melbourne
+2012,Richmond,CD_I230279,Kelvin W.,Moore,1984-03-25,2002,rookieElevation,3,2004,190,,Yarra Valley O.B.
+2012,Richmond,CD_I240130,Nathan,Foley,1985-09-08,2005,rookieElevation,,2005,178,,Colac (Vic)/Geelong U18
+2012,Richmond,CD_I240256,Luke,McGuane,1987-02-12,2004,nationalDraft,36,2006,192,,Broadbeach (Qld)/Richmond
+2012,Richmond,CD_I240336,Brett,Deledio,1987-04-18,2004,nationalDraft,1,2005,188,,Kyabram (Vic)/Murray U18/Richmond
+2012,Richmond,CD_I240389,Matthew,White,1987-04-15,2005,preseason,5,2006,180,,Sunbury (Vic)/Calder U18/Richmond
+2012,Richmond,CD_I240546,Ivan,Maric,1986-01-04,2004,nationalDraft,40,2006,200,,Keilor (Vic)/Calder U18/Adelaide
+2012,Richmond,CD_I240707,Daniel,Jackson,1986-04-25,2003,nationalDraft,53,2004,188,,Carey Grammar/Oakleigh U18
+2012,Richmond,CD_I250298,Shaun,Grigg,1988-04-19,2006,nationalDraft,19,2007,190,,Redan (Vic)/North Ballarat U18/Carlton
+2012,Richmond,CD_I250312,Bachar,Houli,1988-05-12,2006,nationalDraft,42,2007,180,,Spotswood (Vic)/Western U18/Essendon
+2012,Richmond,CD_I250395,Jack,Riewoldt,1988-10-31,2006,nationalDraft,13,2007,193,,Clarence (Tas)/Tasmania U18
+2012,Richmond,CD_I250623,Robin,Nahas,1987-11-10,2014,rookieElevation,63,2009,176,,Oakleigh Dragons (Vic)/Oakleigh U18/Port Melb (VFL)/Rich
+2012,Richmond,CD_I260105,Daniel,Connors,1988-09-22,2006,nationalDraft,58,2007,186,,Echuca/Bendigo U18
+2012,Richmond,CD_I260146,Angus,Graham,1987-04-16,2007,rookieElevation,,2007,202,,Currie (Tas)/Assumption College (Vic)/Calder U18/Richmond
+2012,Richmond,CD_I260433,Steven,Morris,1988-12-31,2011,other,,2012,185,,Aberfeldie (Vic)/Western U18/West Adelaide (SANFL)
+2012,Richmond,CD_I260930,Shane,Edwards,1988-10-25,2006,nationalDraft,26,2007,182,,Golden Grove (SA)/North Adelaide (SANFL)
+2012,Richmond,CD_I261362,Alex,Rance,1989-10-09,2007,nationalDraft,18,2009,194,,Noranda (WA)/Swan Districts (WAFL)
+2012,Richmond,CD_I270315,Jayden,Post,1989-12-05,2008,nationalDraft,26,2009,195,,Altona/Western U18
+2012,Richmond,CD_I270833,Addam,Maric,1990-04-18,2011,rookieElevation,7,2008,176,,Greenvale/Calder U18
+2012,Richmond,CD_I270896,Trent,Cotchin,1990-04-07,2007,nationalDraft,2,2008,183,,PEGS (Vic)/Northern U18
+2012,Richmond,CD_I270941,Ty,Vickery,1990-05-31,2008,nationalDraft,8,2009,200,,East Brighton (Vic)/Haileybury College (Vic)/Sandr U18/Richmond
+2012,Richmond,CD_I270954,Andrew L.,Browne,1990-07-07,2009,rookieElevation,94,2009,203,,Mansfield/Murray U18
+2012,Richmond,CD_I271437,Jake,King,1984-03-26,2007,rookieElevation,,2007,178,,North Heidelberg/Coburg Tigers
+2012,Richmond,CD_I280747,Ben,Griffiths,1991-09-17,2009,nationalDraft,19,2010,200,,Blackburn (Vic)/Eastern U18
+2012,Richmond,CD_I280819,Dylan,Grimes,1991-07-16,2009,preseason,2,2010,194,,Hurstbridge (Vic)/Northern U18
+2012,Richmond,CD_I290198,David,Astbury,1991-02-26,2009,nationalDraft,35,2010,195,,Tatyoon (Vic)/North Ballarat U18
+2012,Richmond,CD_I290823,Reece,Conca,1992-08-12,2010,nationalDraft,6,2011,181,,Victoria Park (WA)/Perth (WAFL)/Richmond
+2012,Richmond,CD_I290847,Dustin,Martin,1991-06-26,2009,nationalDraft,3,2010,187,,Castlemaine (Vic)/Bendigo U18
+2012,Richmond,CD_I291437,Jake,Batchelor,1992-02-13,2010,nationalDraft,30,2011,188,,Frankston Bombers (Vic)/Dandenong U18
+2012,Richmond,CD_I291809,Piva,Wright,1993-06-28,2011,rookieElevation,74,,190,,
+2012,Richmond,CD_I291825,Todd,Elton,1993-04-29,2011,nationalDraft,26,2012,197,,Somerville (Vic)/Dandenong U18
+2012,Richmond,CD_I291835,Matthew,Arnot,1993-10-21,2014,rookieElevation,61,2013,181,,Vermont (Vic)/Oakleigh U18
+2012,Richmond,CD_I291948,Steven,Verrier,1993-06-24,2011,rookieElevation,43,,186,,South Fremantle DFDC
+2012,Richmond,CD_I292025,Matt,Dea,1991-10-13,2009,nationalDraft,44,2010,187,,Ballarat &amp; Clarendon College (Vic)/North Ballarat U18/Rich
+2012,Richmond,CD_I292500,Jeromey,Webberley,1988-07-12,2009,nationalDraft,67,2010,179,,Clarence (Tas)
+2012,Richmond,CD_I293315,Bradley,Helbig,1992-02-28,2010,nationalDraft,47,2011,185,,West Adelaide (SA)
+2012,Richmond,CD_I293713,Brandon,Ellis,1993-08-03,2011,nationalDraft,15,2012,181,,West Coburg (Vic)/Calder U18/Richmond
+2012,Richmond,CD_I293765,Ben,Darrou,1993-11-25,2011,rookieElevation,25,,190,,Ormond (Vic)/Wesley College (Vic)/Sandringham U18
+2012,Richmond,CD_I293798,Dean,Macdonald,1992-07-06,2010,nationalDraft,51,,185,,Morwell/Gippsland U18
+2012,Richmond,CD_I294451,Gibson,Turner,1993-07-22,,,,,180,,
+2012,Richmond,CD_I294797,Tom,Derickx,1987-12-07,2010,nationalDraft,63,2012,200,,SWFL
+2012,Richmond,CD_I295325,Brett,O'Hanlon,1993-07-17,2011,preseason,9,2012,190,,Edithvale-Aspendale (Vic)/Dandenong U18
+2012,Richmond,CD_I296734,John,Heslin,1992-06-27,2011,rookieElevation,84,,187,,
+2012,Melbourne,CD_I200002,Aaron,Davey,1983-06-10,2003,rookieElevation,3,2004,177,,Palmerston (NT)/Port Melbourne
+2012,Melbourne,CD_I200054,Brad,Green,1981-03-13,,other,,2000,184,,Northern Bombers/Tas U18
+2012,Melbourne,CD_I220052,Mark,Jamar,1983-08-09,2002,rookieElevation,,2003,198,,Port Pirie Lions (SA)/North Adelaide (SANFL)
+2012,Melbourne,CD_I230130,Joel,Macdonald,1984-10-10,2003,rookieElevation,,2004,188,,Mt Gravatt (Qld)/Brisbane
+2012,Melbourne,CD_I230151,Brent,Moloney,1984-01-28,2002,preseason,4,2003,181,,South Warrnambool/Geelong U18/Geelong
+2012,Melbourne,CD_I230250,Jared,Rivers,1984-10-18,2002,nationalDraft,26,2003,194,,South Augusta (SA)/North Adelaide (SANFL)/Melbourne
+2012,Melbourne,CD_I240037,Colin,Sylvia,1985-11-08,2003,nationalDraft,3,2004,185,,Merbein (Vic)/Bendigo U18/Melbourne
+2012,Melbourne,CD_I240393,Mitch,Clark,1987-10-19,2005,nationalDraft,9,2006,200,,Riverton (WA)/East Frem (WAFL)/Brisbane/Melbourne
+2012,Melbourne,CD_I250222,Nathan,Jones,1988-01-20,2005,nationalDraft,12,2006,180,,Mt Eliza (Vic)/Dandenong U18
+2012,Melbourne,CD_I250245,Clint,Bartram,1988-02-16,2005,nationalDraft,60,2006,181,,Ocean Grove/Geelong U18
+2012,Melbourne,CD_I250345,Rohan,Bail,1988-06-26,2008,nationalDraft,64,2009,183,,Ferney Grove Falcons (Qld)/Mt Gravatt (Qld)
+2012,Melbourne,CD_I250360,Ricky,Petterd,1988-07-24,2006,nationalDraft,30,2007,185,,Broadbeach (Qld)/Melbourne
+2012,Melbourne,CD_I250418,James,Sellar,1989-03-24,2006,nationalDraft,14,2008,195,,Glenelg (SA)
+2012,Melbourne,CD_I250510,Matthew,Bate,1987-05-24,2004,nationalDraft,13,2006,192,,Croydon/Eastern U18
+2012,Melbourne,CD_I250548,Lynden,Dunn,1987-05-14,2004,nationalDraft,15,2006,192,,Moonee Valley (Vic)/Calder U18/Melbourne
+2012,Melbourne,CD_I260176,James,Magner,1987-08-12,2011,rookieElevation,42,2012,182,,Beaconsfield (Vic)/Dande U18/Frankston (VFL)/Sandr (VFL)/Melbourne
+2012,Melbourne,CD_I260288,James,Frawley,1988-09-20,2006,nationalDraft,12,2007,193,,East Point (Vic)/North Ballarat U18/Melbourne/Hawthorn
+2012,Melbourne,CD_I260952,Liam,Jurrah,1988-09-22,2008,preseason,1,2009,188,,Yuendumu Magpies (NT)/Collingwood VFL
+2012,Melbourne,CD_I261297,Jack,Grimes,1989-05-11,2007,nationalDraft,14,2008,187,,Hurstbridge (Vic)/Northern U18
+2012,Melbourne,CD_I270174,Tom,Couch,1988-06-17,2011,rookieElevation,24,2012,182,,Grovedale (Vic)/Geel U18/St Josephs (Vic Count)/Woodv-WT (SANFL)/Glenelg (SANFL)/Bell Park (Vic)/Geel (VFL)/Coll (VFL)
+2012,Melbourne,CD_I270830,Colin,Garland,1988-04-28,2006,nationalDraft,46,2007,191,,North Hobart (Tas)/Tasmania U18/Tasmania (VFL)
+2012,Melbourne,CD_I270906,Jordie,McKenzie,1990-06-21,2010,rookieElevation,81,2009,186,,Terang-Mortlake (Vic)/Geelong U18
+2012,Melbourne,CD_I270937,James,Strauss,1990-06-14,2008,nationalDraft,19,2010,185,,Canterbury/Scotch College/Oakleigh U18
+2012,Melbourne,CD_I270985,Cale,Morton,1990-01-18,2007,nationalDraft,4,2008,192,,Claremont (WA)
+2012,Melbourne,CD_I280521,Jake,Spencer,1989-10-09,2010,rookieElevation,96,2009,203,,Hermit Park (Qld)/Redland (Qld)
+2012,Melbourne,CD_I280579,Luke,Tapscott,1991-06-28,2009,nationalDraft,18,2011,180,,North Adelaide (SA)
+2012,Melbourne,CD_I280608,Jack,Trengove,1991-09-02,2009,nationalDraft,2,2010,185,,Kybybolite (SA)/Sturt (SANFL)/Melbourne
+2012,Melbourne,CD_I280746,Sam,Blease,1991-02-19,2008,nationalDraft,17,2011,184,,Norwood (Vic)/Yarra Valley Gramm (Vic)/Eastern U18/Melb
+2012,Melbourne,CD_I280748,Jordan,Gysberts,1991-06-11,2009,nationalDraft,11,2010,190,,Norwood (VMFL)/Yarra Valley Grammar/Eastern U18
+2012,Melbourne,CD_I280758,Jack,Fitzpatrick,1991-06-26,2016,rookieElevation,31,2011,200,,Wyndham Vale (Vic)/Western U18/Melbourne
+2012,Melbourne,CD_I280763,Stefan,Martin,1986-11-17,2007,preseason,3,2008,198,,Old Haileybury (Vic)/Sandringham (VFL)/Melbourne/Brisbane
+2012,Melbourne,CD_I280972,Jack,Watts,1991-03-26,2008,nationalDraft,1,2009,196,,East Sandr (Vic)/Brighton Grammar (Vic)/Sandr U18/Melbourne
+2012,Melbourne,CD_I281280,Neville,Jetta,1990-02-12,2008,nationalDraft,51,2009,180,,Carey Park (WA)/Swan Districts (WAFL)
+2012,Melbourne,CD_I290528,Max,Gawn,1991-12-30,2009,National Draft,34,2011,209,,Ormond (Vic)/Sandringham U18
+2012,Melbourne,CD_I290625,Lucas,Cook,1992-03-03,2010,nationalDraft,12,,195,,Hopetoun/North Ballarat U18
+2012,Melbourne,CD_I290795,Troy,Davis,1992-06-10,2010,nationalDraft,50,2013,192,,Kerang/Geelong Grammar/Geelong U18
+2012,Melbourne,CD_I290943,Jamie,Bennell,1990-06-07,2008,nationalDraft,35,2009,179,,Bunbury (WA)/Swan Districts (WAFL)/Melbourne
+2012,Melbourne,CD_I291313,Jeremy,Howe,1990-06-29,2010,National Draft,33,2011,190,,Dodges Ferry (Tas)/Hobart (Tas)/Melbourne
+2012,Melbourne,CD_I291533,Tom,McDonald,1992-09-18,2010,National Draft,53,2011,195,,Edenhope-Apsley (Vic)/North Ballarat U18
+2012,Melbourne,CD_I291592,Kelvin,Lawrence,1992-10-14,2010,rookieElevation,48,,178,,Peel Thunder (WA)
+2012,Melbourne,CD_I291808,Rory,Taggert,1993-06-22,2011,nationalDraft,36,,188,,Horsham Saints (Vic)/North Ballarat U18
+2012,Melbourne,CD_I293827,Jai,Sheahan,1993-01-27,2011,rookieElevation,6,,195,,
+2012,Melbourne,CD_I293877,Josh,Tynan,1993-11-06,2011,nationalDraft,52,2012,188,,Garfield (Vic)/Gippsland U18
+2012,Melbourne,CD_I294741,Michael,Evans,1992-07-13,2012,rookieElevation,72,2011,180,,Claremont (WA)
+2012,Melbourne,CD_I294874,Daniel,Nicholson,1990-11-02,2012,rookieElevation,71,2011,183,,"East Point/St Pats, Ballarat/Uni Blues"
+2012,Melbourne,CD_I296737,Leigh,Williams,1990-05-19,2011,rookieElevation,59,,195,,
+2012,West Coast Eagles,CD_I200074,Darren,Glass,1981-05-14,1999,nationalDraft,11,2000,192,,Perth (WA)
+2012,West Coast Eagles,CD_I200112,Dean,Cox,1981-08-01,2000,rookieElevation,,2001,203,,East Perth (WA)
+2012,West Coast Eagles,CD_I210018,Daniel,Kerr,1983-05-16,2000,nationalDraft,18,2001,178,,East Fremantle (WA)
+2012,West Coast Eagles,CD_I220061,Quinten,Lynch,1983-01-24,2002,rookieElevation,,2002,192,,West Perth (WA)
+2012,West Coast Eagles,CD_I230254,Adam,Selwood,1984-05-01,2002,nationalDraft,53,2003,189,,Sandhurst/Bendigo U18
+2012,West Coast Eagles,CD_I230281,Mark,Nicoski,1983-11-24,2002,rookieElevation,25,2004,188,,Subiaco (WA)
+2012,West Coast Eagles,CD_I240016,Beau,Waters,1986-03-30,2003,nationalDraft,11,2004,188,,Happy Valley (SA)/West Adelaide (SANFL)
+2012,West Coast Eagles,CD_I240119,Mark,LeCras,1986-08-30,2004,nationalDraft,37,2005,183,,CMCFL
+2012,West Coast Eagles,CD_I240124,Matthew,Priddis,1985-03-21,2006,rookieElevation,,2006,182,,Subiaco DFDC
+2012,West Coast Eagles,CD_I240159,Sam,Butler,1986-01-14,2003,nationalDraft,20,2004,187,,South Gawler (SA)/Central District (SANFL)
+2012,West Coast Eagles,CD_I240283,Shannon,Hurn,1987-09-04,2005,nationalDraft,13,2006,187,,Angaston (SA)/Central District (SANFL)
+2012,West Coast Eagles,CD_I240406,Josh J.,Kennedy,1987-08-25,2005,nationalDraft,4,2006,196,,Northampton (WA)/East Fremantle (WAFL)/Carlton
+2012,West Coast Eagles,CD_I250034,Ashton,Hams,1986-09-06,2011,rookieElevation,63,2010,177,,South Fremantle (WA)
+2012,West Coast Eagles,CD_I250111,Matt,Rosa,1986-11-23,2004,nationalDraft,29,2005,191,,Warracknabeal (Vic)/North Ballarat U18/West Coast
+2012,West Coast Eagles,CD_I250317,Eric,Mackenzie,1988-05-19,2006,nationalDraft,29,2007,197,,Claremont JFC (WA)/Claremont (WAFL)
+2012,West Coast Eagles,CD_I260303,Mitchell,Brown,1988-12-17,2006,nationalDraft,16,2007,195,,
+2012,West Coast Eagles,CD_I260446,Andrew,Strijk,1987-10-18,2010,rookieElevation,93,2010,183,,Subiaco DFDC
+2012,West Coast Eagles,CD_I260546,Bradd,Dalziell,1987-03-15,2007,nationalDraft,52,2008,184,,East Fremantle (WA)/Brisbane
+2012,West Coast Eagles,CD_I261209,Josh,Hill,1989-01-19,2006,nationalDraft,61,2007,187,,Armadale (WA)/Claremont (WAFL)/Western Bulldogs
+2012,West Coast Eagles,CD_I261214,Will,Schofield,1989-01-24,2006,nationalDraft,50,2007,197,,Newtown &amp; Chilwell (Vic)/Geelong College (Vic)/Geelong U18
+2012,West Coast Eagles,CD_I261290,Chris,Masten,1989-05-02,2007,nationalDraft,3,2008,180,,Rossmoyne (WA)/East Fremantle (WAFL)
+2012,West Coast Eagles,CD_I270571,Brad,Dick,1988-07-25,2006,nationalDraft,44,2007,182,,East Fremantle (WA)
+2012,West Coast Eagles,CD_I270928,Scott,Selwood,1990-03-27,2007,nationalDraft,22,2008,186,,Sandhurst (Vic)/Bendigo U18/West Coast
+2012,West Coast Eagles,CD_I270953,Ashley,Smith,1990-07-20,2008,nationalDraft,36,2010,186,,Berwick/Dandenong U18
+2012,West Coast Eagles,CD_I271045,Nic,Naitanui,1990-05-04,2008,nationalDraft,2,2009,202,,Midvale (WA)/Swan Districts (WAFL)
+2012,West Coast Eagles,CD_I271073,Thomas,Swift,1990-07-06,2008,nationalDraft,20,2009,191,,Claremont (WA)
+2012,West Coast Eagles,CD_I280078,Luke,Shuey,1990-06-02,2008,nationalDraft,18,2010,184,,Bulleen-Templestowe (Vic)/Marcellin College (Vic)/Oakleigh U18
+2012,West Coast Eagles,CD_I280324,Jacob,Brennan,1990-01-24,2010,fatherSon,62,2012,188,,East Fremantle (WA)
+2012,West Coast Eagles,CD_I280379,Lewis,Stevenson,1989-07-30,2010,rookieElevation,78,2010,187,,Claremont (WA)
+2012,West Coast Eagles,CD_I280441,Patrick,McGinnity,1989-02-18,2007,preseason,7,2009,183,,Claremont DFDC
+2012,West Coast Eagles,CD_I280946,Koby,Stevens,1991-06-18,2009,nationalDraft,23,2010,189,,Lucknow (Vic)/Gippsland U18/West Coast/W Bulldogs
+2012,West Coast Eagles,CD_I280994,Ryan,Neates,1991-06-21,2009,preseason,5,2012,170,,Claremont (WA)
+2012,West Coast Eagles,CD_I281080,Brad,Sheppard,1991-05-23,2009,nationalDraft,7,2010,187,,Attadale (WA)/East Fremantle (WAFL)
+2012,West Coast Eagles,CD_I290746,Scott,Lycett,1992-09-26,2010,nationalDraft,29,2011,203,,Thevenard (SA)/Port Adelaide (SANFL)/West Coast
+2012,West Coast Eagles,CD_I290801,Andrew,Gaff,1992-06-16,2010,nationalDraft,4,2011,184,,Kew (Vic)/Carey Grammar (Vic)/Oakleigh U18
+2012,West Coast Eagles,CD_I290833,Blayne,Wilson,1992-01-26,2010,preseason,2,2013,188,,Peel FL
+2012,West Coast Eagles,CD_I290838,Jack,Darling,1992-06-13,2010,National Draft,26,2011,191,,Sorrento-Duncraig (WA)/West Perth (WAFL)/West Coast
+2012,West Coast Eagles,CD_I290932,Gerrick,Weedon,1991-05-25,2009,nationalDraft,22,2011,186,,Claremont (WA)
+2012,West Coast Eagles,CD_I291787,Michael,Mascoulis,1993-01-27,2011,rookieElevation,15,,186,,
+2012,West Coast Eagles,CD_I291927,Simon,Tunbridge,1993-04-01,2015,rookieElevation,61,2013,187,,NMFL
+2012,West Coast Eagles,CD_I291929,Fraser,McInnes,1993-07-19,2016,rookieElevation,44,2015,198,,South Perth (WA)/Perth (WAFL)
+2012,West Coast Eagles,CD_I294147,Anton,Hamp,1992-07-21,,,,,191,,
+2012,West Coast Eagles,CD_I294169,Murray,Newman,1993-11-18,2013,rookieElevation,38,2012,179,,Swan Districts DFDC
+2012,West Coast Eagles,CD_I294859,Jeremy,McGovern,1992-04-15,2013,rookieElevation,74,2014,197,,North Albany (WA)/Claremont (WAFL)
+2012,West Coast Eagles,CD_I295835,Callum,Papertalk,1992-08-12,2011,rookieElevation,33,,184,,GNFL
+2012,West Coast Eagles,CD_I990020,Andrew,Embley,1981-06-27,,other,,1999,189,,Swan Districts (WA)
