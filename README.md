@@ -62,6 +62,8 @@ Check against 2026 (projected from 2023 to 2025, 406 players with 10+ games): av
 
 The trade calculator raises each player's value to the power 1.25 before adding, so one star outweighs two players with the same combined value. Trades within 5% are called fair.
 
+In keeper mode, future draft picks (next three drafts, rounds 1 to 6, early / mid / late) can be added to either side. A pick is worth the keeper value of the player expected at that spot once every team has kept its players (keepers per team is set on the page, default 4), times 85% for next year's draft, 70% the year after and 55% after that.
+
 ```
 cd web
 npm install

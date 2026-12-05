@@ -4,7 +4,8 @@ import { draftRanking } from "@/lib/data";
 export const metadata = { title: "Trade calculator · FieldSource" };
 
 export default function Trade() {
-  const redraft = draftRanking("redraft").rows;
+  const { rows: redraft, label } = draftRanking("redraft");
+  const keeperValues = draftRanking("keeper").rows.map((r) => Number(r.value) || 0).sort((x, y) => y - x);
   const keeper = new Map(draftRanking("keeper").rows.map((r) => [String(r.player_id), Number(r.value) || 0]));
   const players: TradePlayer[] = redraft.map((r) => ({
     id: String(r.player_id),
@@ -18,7 +19,8 @@ export default function Trade() {
   return (
     <>
       <h1>Trade calculator</h1>
-      <TradeCalculator players={players} />
+      <TradeCalculator players={players} season={Number(label) || new Date().getFullYear()}
+        keeperValues={keeperValues} />
     </>
   );
 }

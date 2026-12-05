@@ -60,3 +60,11 @@ tbody tr:last-child td { border-bottom: 0; }
   color: var(--accent); font-weight: 600; font-size: 16px; text-align: center; }
 .verdict.muted { background: var(--panel); color: var(--muted); border: 1px solid var(--line); font-weight: 400; }
 .note { color: var(--muted); font-size: 13px; }
+.pick-adder { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.pick-adder select, .keepers input { padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px;
+  background: var(--panel); color: var(--ink); font: inherit; }
+.add-pick { padding: 6px 12px; border: 1px solid var(--accent); border-radius: 8px; background: var(--accent-soft);
+  color: var(--accent); font: inherit; font-weight: 600; cursor: pointer; }
+.keepers { display: flex; align-items: center; gap: 8px; color: var(--muted); }
+.keepers input { width: 64px; }
+.picked li.inactive { opacity: .55; }
