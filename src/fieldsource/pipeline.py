@@ -116,7 +116,11 @@ def build_sqlite(db_path: Path = DATA / "fieldsource.db") -> Path:
 def run(stats_seasons: list[int], fixture_seasons: list[int], limit: int | None = None) -> None:
     s = session()
     for year in fixture_seasons:
-        update_fixture(year, s)
+        try:
+            update_fixture(year, s)
+        except Exception as exc:  # keep the stored fixture; player stats still update
+            log.warning("Squiggle fixture %s unavailable (%s). Set FIELDSOURCE_CONTACT so Squiggle "
+                        "can identify this bot.", year, exc)
         if year not in stats_seasons:
             update_matches(year, s)
     for year in stats_seasons:
