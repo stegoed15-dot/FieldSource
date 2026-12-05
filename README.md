@@ -45,7 +45,7 @@ How a projection is built (`projections.py`):
 
 `status.csv` gives each player with news a status for the next round: **named**, **sub**, **emergency**, **out** (not named, or injured for a week or more) or **test** (injury list says Test or TBC). Named teams win over the injury list.
 
-`fieldsource project` then sets out and emergency players to 0 and substitutes to 35% of their projection, and re-ranks. The site shows a badge (Out, Test, Emg, Sub) on the weekly list and profiles, and an Inj or Test badge from the injury list on the redraft and keeper lists.
+`fieldsource project` then sets out and emergency players to 0 and substitutes to 35% of their projection, and re-ranks. Teams currently list 23 players with no separate substitute, so **sub** only applies if the AFL lists one again. The site shows a badge (Out, Test, Emg, Sub) on the weekly list and profiles, and an Inj or Test badge from the injury list on the redraft and keeper lists.
 
 The **Team news** GitHub Action runs this from February to September: every day late morning (Adelaide time), Wednesday and Thursday evenings after teams are announced, and every two hours from early afternoon to night Thursday to Sunday for final teams. It commits only when something changed, which rebuilds the site. The weekly **Update data** Action runs it too.
 

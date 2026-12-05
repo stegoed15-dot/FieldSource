@@ -11,7 +11,7 @@ export default function Weekly() {
     <>
       <h1>Weekly projections {label && <span className="sub">{label}</span>}</h1>
       <p className="lead">Projected AFL Fantasy score this round, with a likely low to high range.
-        Players who are injured or not named in their team are projected 0; substitutes get about a third.</p>
+        Players who are injured, not named or named only as an emergency are projected 0.</p>
       <p className="news-line">
         {checked ? `Injury list and team selections last changed ${checked} (Adelaide time).`
           : "No current injury or team news yet. It appears once the season's injury lists and teams are out."}
