@@ -1,0 +1,19 @@
+{
+  "weights": {
+    "season": 0.4,
+    "form": 0.3,
+    "base": 0.3,
+    "form_games": 5,
+    "alpha": 1.0
+  },
+  "backtest_seasons": [
+    2026
+  ],
+  "mae": 16.0,
+  "rank_corr": 0.607,
+  "season_average_only": {
+    "mae": 16.65,
+    "rank_corr": 0.582,
+    "player_games": 8618
+  }
+}
