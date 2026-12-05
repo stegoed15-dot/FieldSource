@@ -10,7 +10,9 @@ export default function Keeper() {
     <>
       <h1>Keeper rankings {label && <span className="sub">{label}</span>}</h1>
       <p className="lead">Startup draft order for keeper leagues. Value counts five seasons,
-        weighted toward the next, so younger players rise.</p>
+        weighted toward the next. Each season&apos;s points and games are learned from how players
+        of the same age and output went in 2012 to 2026, including retirements, so younger players
+        rise. New draftees are valued from what past picks at a similar spot went on to do.</p>
       <RankingTable rows={withNews(withTrend(rows, keeperTrend))} tierKey="value"
         trendLegend="Expected to average at least 4 points more or less in three seasons than next season."
         columns={[

@@ -37,6 +37,10 @@ jobs:
           else
             fieldsource update
           fi
+      - name: Club lists (dates of birth, draft picks) for this season
+        env:
+          FIELDSOURCE_CONTACT: ${{ secrets.FIELDSOURCE_CONTACT }}
+        run: fieldsource history || echo "club lists unavailable; keeping the saved copy"
       - name: Injury list and named teams
         env:
           FIELDSOURCE_CONTACT: ${{ secrets.FIELDSOURCE_CONTACT }}

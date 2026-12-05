@@ -20,7 +20,7 @@ def main(argv: list[str] | None = None) -> None:
 
     hi = sub.add_parser("history", help="backfill older seasons and club lists (dates of birth, draft picks)")
     hi.add_argument("--stats-seasons", type=int, nargs="*", default=[])
-    hi.add_argument("--details-seasons", type=int, nargs="*", default=[year, year + 1])
+    hi.add_argument("--details-seasons", type=int, nargs="*", default=[year])
 
     sub.add_parser("news", help="injury list and named teams for the next round -> data/news/")
 
@@ -38,6 +38,9 @@ def main(argv: list[str] | None = None) -> None:
     bt = sub.add_parser("backtest", help="score the projections on past rounds and tune the weights")
     bt.add_argument("--seasons", type=int, nargs="+", default=[year - 1])
 
+    db = sub.add_parser("draft-backtest", help="simulate past drafts: our rankings vs drafting by last season's average")
+    db.add_argument("--seasons", type=int, nargs="+", default=list(range(2016, year + 1)))
+
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     if args.command == "update":
@@ -54,6 +57,8 @@ def main(argv: list[str] | None = None) -> None:
         league = draft.League(args.teams, dict(zip(("DEF", "MID", "RUC", "FWD"), args.lineup)))
         for path in weekly.write_draft_rankings(args.season, league):
             print(path)
+    elif args.command == "draft-backtest":
+        print(weekly.run_draft_backtest(args.seasons).to_string(index=False))
     elif args.command == "backtest":
         print(weekly.run_backtest(args.seasons).head(15).to_string())
 
