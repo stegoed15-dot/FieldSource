@@ -8,6 +8,7 @@ from pathlib import Path
 import pandas as pd
 
 from . import backtest, draft, pipeline
+from . import fantasy as fantasy_lists
 from .players import link_fantasy
 from .projections import Weights, prepare, project_round
 
@@ -44,6 +45,13 @@ def linked_players() -> pd.DataFrame | None:
     stats, fantasy = pipeline.load("player_stats"), pipeline.load("players")
     if fantasy.empty:
         return None
+    # Between seasons the AFL publishes next year's positions before the Fantasy game opens.
+    # Use them until the new season's first games are in; after that the game's own list
+    # (with its in-season position updates) is current.
+    official = fantasy_lists.season_positions(int(stats.season.max()) + 1)
+    if official is not None:
+        fantasy = fantasy_lists.apply_season_positions(fantasy, official)
+        log.info("using %d official positions for %d", len(fantasy), int(stats.season.max()) + 1)
     linked = link_fantasy(stats, fantasy)
     log.info("linked %d of %d players to the AFL Fantasy list",
              linked.positions.notna().sum(), stats.player_id.nunique())
