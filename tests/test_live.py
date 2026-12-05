@@ -1,4 +1,6 @@
 """Checks against the real data sites. Run with: pytest -m live"""
+import re
+
 import pytest
 
 from fieldsource import afl, fantasy, squiggle
@@ -49,9 +51,15 @@ def test_afl_injury_list():
             print("tables:", len(soup.find_all("table")))
             print("headings:", [h.get_text(" ", strip=True)[:50] for h in soup.find_all(["h1", "h2", "h3", "h4", "strong"])][:40])
             print("img alts:", [i.get("alt") for i in soup.find_all("img") if i.get("alt")][:40])
-            first = soup.find("table")
-            if first is not None:
-                print(str(first)[:1500])
+            html = resp.text
+            start = 0
+            for _ in range(2):
+                i = html.find("<table", start)
+                if i < 0:
+                    break
+                print("---- before table ----")
+                print(re.sub(r"\s+", " ", html[max(0, i - 3000):i]))
+                start = i + 10
     inj = news.fetch_injury_list(s)
     print(inj.to_string(max_rows=60))
     print(inj.club.value_counts(dropna=False), inj.updated.value_counts(dropna=False))
