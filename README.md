@@ -13,7 +13,7 @@ AFL Fantasy Draft rankings: pre-season redraft and keeper rankings, plus weekly 
 | Player match stats, one row per player per game | AFL website data endpoints | `data/player_stats/player_stats_<year>.csv` |
 | Fantasy positions (DEF, MID, RUC, FWD) | AFL Fantasy player list | `data/players/fantasy_players.csv` |
 
-Runs are incremental: matches already stored are skipped. The **Update data** GitHub Action runs every Tuesday night and commits new data; it can also be started by hand from the Actions tab.
+Runs are incremental: matches already stored are skipped. Injury and team news is separate; see below. The **Update data** GitHub Action runs every Tuesday night and commits new data; it can also be started by hand from the Actions tab.
 
 `fieldsource build-db` loads the CSVs into `data/fieldsource.db` (SQLite) for local querying.
 
@@ -35,6 +35,19 @@ How a projection is built (`projections.py`):
 | 2026, season average only | 16.7 | 0.582 |
 | 2025 (weights tuned on 2026) | 16.4 | 0.614 |
 | 2025, season average only | 17.0 | 0.594 |
+
+### Injury and team news
+
+`fieldsource news` (`news.py`) checks two sources on the AFL website and writes `data/news/`:
+
+- **Injury list** (`injuries.csv`): every club's table of player, injury and estimated return. Tables not updated in the last 21 days are ignored, so last season's list doesn't mark anyone out over summer.
+- **Named teams** (`lineups.csv`) for the next round, once announced. A club counts as named once 22 or more players appear.
+
+`status.csv` gives each player with news a status for the next round: **named**, **sub**, **emergency**, **out** (not named, or injured for a week or more) or **test** (injury list says Test or TBC). Named teams win over the injury list.
+
+`fieldsource project` then sets out and emergency players to 0 and substitutes to 35% of their projection, and re-ranks. Teams currently list 23 players with no separate substitute, so **sub** only applies if the AFL lists one again. The site shows a badge (Out, Test, Emg, Sub) on the weekly list and profiles, and an Inj or Test badge from the injury list on the redraft and keeper lists.
+
+The **Team news** GitHub Action runs this from February to September: every day late morning (Adelaide time), Wednesday and Thursday evenings after teams are announced, and every two hours from early afternoon to night Thursday to Sunday for final teams. It commits only when something changed, which rebuilds the site. The weekly **Update data** Action runs it too.
 
 ## Phase 3: pre-season redraft and keeper rankings
 

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import BackLink from "@/components/BackLink";
-import { Avatar, ClubChip, PosBadges } from "@/components/PlayerCell";
+import { Avatar, ClubChip, PosBadges, StatusBadge } from "@/components/PlayerCell";
 import ScoreChart from "@/components/ScoreChart";
 import { roundLabel } from "@/lib/rounds";
 import { club } from "@/lib/clubs";
@@ -75,6 +75,12 @@ export default async function PlayerPage({ params }: Props) {
             <ClubChip team={p.team} /> <PosBadges positions={p.positions} />
             <span className="sub">{p.team}{p.age !== null ? ` · Age ${Math.floor(p.age)}` : ""}</span>
           </div>
+          {p.news && (
+            <div className="profile-news">
+              <StatusBadge status={p.news.status} detail={p.news.detail} showNamed />
+              <span>{p.news.detail || "No details"} · for {roundLabel(p.news.round)} {p.news.season}</span>
+            </div>
+          )}
         </div>
       </header>
 

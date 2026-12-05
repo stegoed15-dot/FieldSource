@@ -2,7 +2,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import Papa from "papaparse";
-import { draftRanking, weeklyRanking, type Row } from "./data";
+import { draftRanking, playerNews, weeklyRanking, type News, type Row } from "./data";
 
 const DATA = path.join(process.cwd(), "..", "data");
 
@@ -18,6 +18,7 @@ export type Profile = {
   games: Game[]; seasons: SeasonLine[];
   redraft: Row | null; keeper: Row | null; weekly: Row | null;
   redraftCount: number; keeperCount: number; weeklyLabel: string; draftSeason: string;
+  news: News | null;
 };
 
 const n = (v: unknown): number | null => {
@@ -81,6 +82,7 @@ export function allProfiles(): Map<string, Profile> {
   const index = (rows: Row[]) => new Map(rows.map((r) => [String(r.player_id), r]));
   const rd = index(redraft.rows), kp = index(keeper.rows), wk = index(weekly.rows);
   const games = allGames();
+  const news = playerNews();
   const ids = new Set([...rd.keys(), ...kp.keys(), ...wk.keys()]);
   const map = new Map<string, Profile>();
   for (const id of ids) {
@@ -94,6 +96,7 @@ export function allProfiles(): Map<string, Profile> {
       redraft: rd.get(id) ?? null, keeper: kp.get(id) ?? null, weekly: wk.get(id) ?? null,
       redraftCount: redraft.rows.length, keeperCount: keeper.rows.length,
       weeklyLabel: weekly.label, draftSeason: redraft.label || keeper.label,
+      news: news.get(id) ?? null,
     });
   }
   profilesCache = map;
