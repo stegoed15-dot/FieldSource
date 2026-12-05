@@ -1,23 +1,34 @@
 import Link from "next/link";
 import { draftRanking, weeklyRanking } from "@/lib/data";
+import { LogoMark } from "@/components/Logo";
 
 export default function Home() {
   const weekly = weeklyRanking();
   const season = draftRanking("redraft").label;
   const cards = [
-    ["/weekly", "Weekly projections", `Projected scores for ${weekly.label || "the next round"}: who to start and who to sit.`],
-    ["/redraft", "Redraft rankings", `${season} draft order for a league drafting from scratch.`],
-    ["/keeper", "Keeper rankings", `${season} startup draft order. Younger players rise.`],
-    ["/trade", "Trade calculator", "Compare both sides of a trade on redraft or keeper value."],
+    ["/weekly", "Weekly", "Start / sit", `Projected scores for ${weekly.label || "the next round"}: who to start and who to sit.`],
+    ["/redraft", "Redraft", "Draft board", `${season} draft order for a league drafting from scratch.`],
+    ["/keeper", "Keeper", "Startup draft", `${season} startup draft order. Younger players rise.`],
+    ["/trade", "Trade", "Calculator", "Compare both sides of a trade on redraft or keeper value."],
   ];
   return (
-    <div className="cards">
-      {cards.map(([href, title, text]) => (
-        <Link key={href} href={href} className="card">
-          <h2>{title}</h2>
-          <p>{text}</p>
-        </Link>
-      ))}
-    </div>
+    <>
+      <section className="hero">
+        <LogoMark size={64} />
+        <div>
+          <h1 className="hero-title">Rankings for AFL Fantasy Draft</h1>
+          <p className="hero-sub">Weekly start/sit projections, redraft and keeper draft boards, and a trade calculator.</p>
+        </div>
+      </section>
+      <div className="cards">
+        {cards.map(([href, title, kicker, text]) => (
+          <Link key={href} href={href} className="card">
+            <span className="kicker">{kicker}</span>
+            <h2>{title}</h2>
+            <p>{text}</p>
+          </Link>
+        ))}
+      </div>
+    </>
   );
 }
