@@ -1,0 +1,219 @@
+id,year,round,roundname,date,tz,unixtime,venue,hteam,hteamid,ateam,ateamid,hscore,ascore,complete,is_final,winner
+38494,2026,0,Opening Round,2026-03-05 19:30:00,+11:00,1772699400,S.C.G.,Sydney,16,Carlton,3,132,69,100,0,Sydney
+38495,2026,0,Opening Round,2026-03-06 20:05:00,+11:00,1772787900,Carrara,Gold Coast,8,Geelong,7,125,69,100,0,Gold Coast
+38496,2026,0,Opening Round,2026-03-07 16:15:00,+11:00,1772860500,Sydney Showground,Greater Western Sydney,9,Hawthorn,10,122,95,100,0,Greater Western Sydney
+38497,2026,0,Opening Round,2026-03-07 19:35:00,+11:00,1772872500,Gabba,Brisbane Lions,2,Western Bulldogs,18,106,111,100,0,Western Bulldogs
+38498,2026,0,Opening Round,2026-03-08 19:20:00,+11:00,1772958000,M.C.G.,St Kilda,15,Collingwood,4,66,78,100,0,Collingwood
+38499,2026,1,Round 1,2026-03-12 19:30:00,+11:00,1773304200,M.C.G.,Carlton,3,Richmond,14,75,71,100,0,Carlton
+38500,2026,1,Round 1,2026-03-13 19:40:00,+11:00,1773391200,M.C.G.,Essendon,5,Hawthorn,10,83,145,100,0,Hawthorn
+38501,2026,1,Round 1,2026-03-14 13:15:00,+11:00,1773454500,Docklands,Western Bulldogs,18,Greater Western Sydney,9,134,53,100,0,Western Bulldogs
+38502,2026,1,Round 1,2026-03-14 16:15:00,+11:00,1773465300,Kardinia Park,Geelong,7,Fremantle,6,110,100,100,0,Geelong
+38503,2026,1,Round 1,2026-03-14 19:10:00,+11:00,1773475800,S.C.G.,Sydney,16,Brisbane Lions,2,104,60,100,0,Sydney
+38504,2026,1,Round 1,2026-03-14 19:35:00,+11:00,1773477300,M.C.G.,Collingwood,4,Adelaide,1,79,93,100,0,Adelaide
+38505,2026,1,Round 1,2026-03-15 13:10:00,+11:00,1773540600,Docklands,North Melbourne,12,Port Adelaide,13,113,67,100,0,North Melbourne
+38506,2026,1,Round 1,2026-03-15 15:15:00,+11:00,1773548100,M.C.G.,Melbourne,11,St Kilda,15,120,107,100,0,Melbourne
+38507,2026,1,Round 1,2026-03-15 18:10:00,+11:00,1773558600,Carrara,Gold Coast,8,West Coast,17,131,72,100,0,Gold Coast
+38508,2026,2,Round 2,2026-03-19 19:30:00,+11:00,1773909000,M.C.G.,Hawthorn,10,Sydney,16,99,82,100,0,Hawthorn
+38509,2026,2,Round 2,2026-03-20 19:40:00,+11:00,1773996000,Adelaide Oval,Adelaide,1,Western Bulldogs,18,88,94,100,0,Western Bulldogs
+38510,2026,2,Round 2,2026-03-21 13:15:00,+11:00,1774059300,M.C.G.,Richmond,14,Gold Coast,8,60,128,100,0,Gold Coast
+38511,2026,2,Round 2,2026-03-21 16:15:00,+11:00,1774070100,Sydney Showground,Greater Western Sydney,9,St Kilda,15,74,78,100,0,St Kilda
+38512,2026,2,Round 2,2026-03-21 19:35:00,+11:00,1774082100,Perth Stadium,Fremantle,6,Melbourne,11,118,70,100,0,Fremantle
+38513,2026,2,Round 2,2026-03-22 15:15:00,+11:00,1774152900,Adelaide Oval,Port Adelaide,13,Essendon,5,133,70,100,0,Port Adelaide
+38514,2026,2,Round 2,2026-03-22 18:10:00,+11:00,1774163400,Perth Stadium,West Coast,17,North Melbourne,12,111,94,100,0,West Coast
+38515,2026,3,Round 3,2026-03-26 19:30:00,+11:00,1774513800,Kardinia Park,Geelong,7,Adelaide,1,68,60,100,0,Geelong
+38516,2026,3,Round 3,2026-03-27 19:40:00,+11:00,1774600800,Docklands,Collingwood,4,Greater Western Sydney,9,87,54,100,0,Collingwood
+38517,2026,3,Round 3,2026-03-28 12:35:00,+11:00,1774661700,Docklands,St Kilda,15,Brisbane Lions,2,80,113,100,0,Brisbane Lions
+38518,2026,3,Round 3,2026-03-28 16:15:00,+11:00,1774674900,Perth Stadium,Fremantle,6,Richmond,14,103,43,100,0,Fremantle
+38519,2026,3,Round 3,2026-03-28 19:35:00,+11:00,1774686900,Docklands,Essendon,5,North Melbourne,12,69,81,100,0,North Melbourne
+38520,2026,3,Round 3,2026-03-29 12:30:00,+11:00,1774747800,Adelaide Oval,Port Adelaide,13,West Coast,17,90,92,100,0,West Coast
+38521,2026,3,Round 3,2026-03-29 15:15:00,+11:00,1774757700,M.C.G.,Carlton,3,Melbourne,11,77,100,100,0,Melbourne
+38522,2026,4,Round 4,2026-04-02 19:30:00,+11:00,1775118600,Gabba,Brisbane Lions,2,Collingwood,4,119,65,100,0,Brisbane Lions
+38523,2026,4,Round 4,2026-04-03 15:15:00,+11:00,1775189700,Docklands,North Melbourne,12,Carlton,3,96,86,100,0,North Melbourne
+38524,2026,4,Round 4,2026-04-03 19:15:00,+11:00,1775204100,Adelaide Oval,Adelaide,1,Fremantle,6,76,78,100,0,Fremantle
+38525,2026,4,Round 4,2026-04-04 16:15:00,+11:00,1775279700,M.C.G.,Richmond,14,Port Adelaide,13,48,90,100,0,Port Adelaide
+38526,2026,4,Round 4,2026-04-04 19:35:00,+11:00,1775291700,Perth Stadium,West Coast,17,Sydney,16,35,163,100,0,Sydney
+38527,2026,4,Round 4,2026-04-05 15:15:00,+10:00,1775366100,M.C.G.,Melbourne,11,Gold Coast,8,109,89,100,0,Melbourne
+38528,2026,4,Round 4,2026-04-05 19:20:00,+10:00,1775380800,Docklands,Western Bulldogs,18,Essendon,5,99,65,100,0,Western Bulldogs
+38529,2026,4,Round 4,2026-04-06 15:15:00,+10:00,1775452500,M.C.G.,Hawthorn,10,Geelong,7,92,91,100,0,Hawthorn
+38530,2026,5,Round 5,2026-04-09 19:40:00,+10:00,1775727600,Adelaide Oval,Adelaide,1,Carlton,3,114,86,100,0,Adelaide
+38531,2026,5,Round 5,2026-04-10 19:40:00,+10:00,1775814000,Adelaide Oval,Collingwood,4,Fremantle,6,39,45,100,0,Fremantle
+38532,2026,5,Round 5,2026-04-11 12:35:00,+10:00,1775874900,Barossa Park,North Melbourne,12,Brisbane Lions,2,66,92,100,0,Brisbane Lions
+38533,2026,5,Round 5,2026-04-11 13:15:00,+10:00,1775877300,Adelaide Oval,Essendon,5,Melbourne,11,113,68,100,0,Essendon
+38534,2026,5,Round 5,2026-04-11 16:15:00,+10:00,1775888100,Norwood Oval,Sydney,16,Gold Coast,8,100,68,100,0,Sydney
+38535,2026,5,Round 5,2026-04-11 19:35:00,+10:00,1775900100,Adelaide Oval,Hawthorn,10,Western Bulldogs,18,104,64,100,0,Hawthorn
+38536,2026,5,Round 5,2026-04-12 12:30:00,+10:00,1775961000,Norwood Oval,Geelong,7,West Coast,17,122,76,100,0,Geelong
+38537,2026,5,Round 5,2026-04-12 15:15:00,+10:00,1775970900,Barossa Park,Greater Western Sydney,9,Richmond,14,131,75,100,0,Greater Western Sydney
+38538,2026,5,Round 5,2026-04-12 19:15:00,+10:00,1775985300,Adelaide Oval,Port Adelaide,13,St Kilda,15,67,81,100,0,St Kilda
+38539,2026,6,Round 6,2026-04-16 19:30:00,+10:00,1776331800,M.C.G.,Carlton,3,Collingwood,4,83,88,100,0,Collingwood
+38540,2026,6,Round 6,2026-04-17 19:20:00,+10:00,1776417600,Kardinia Park,Geelong,7,Western Bulldogs,18,131,56,100,0,Geelong
+38541,2026,6,Round 6,2026-04-17 19:50:00,+10:00,1776419400,S.C.G.,Sydney,16,Greater Western Sydney,9,107,66,100,0,Sydney
+38542,2026,6,Round 6,2026-04-18 13:15:00,+10:00,1776482100,Carrara,Gold Coast,8,Essendon,5,119,110,100,0,Gold Coast
+38543,2026,6,Round 6,2026-04-18 16:15:00,+10:00,1776492900,Docklands,Hawthorn,10,Port Adelaide,13,89,86,100,0,Hawthorn
+38544,2026,6,Round 6,2026-04-18 19:35:00,+10:00,1776504900,Adelaide Oval,Adelaide,1,St Kilda,15,103,102,100,0,Adelaide
+38545,2026,6,Round 6,2026-04-19 13:10:00,+10:00,1776568200,Docklands,North Melbourne,12,Richmond,14,130,55,100,0,North Melbourne
+38546,2026,6,Round 6,2026-04-19 15:15:00,+10:00,1776575700,M.C.G.,Melbourne,11,Brisbane Lions,2,104,102,100,0,Melbourne
+38547,2026,6,Round 6,2026-04-19 17:10:00,+10:00,1776582600,Perth Stadium,West Coast,17,Fremantle,6,41,97,100,0,Fremantle
+38548,2026,7,Round 7,2026-04-23 19:30:00,+10:00,1776936600,Docklands,Western Bulldogs,18,Sydney,16,60,126,100,0,Sydney
+38549,2026,7,Round 7,2026-04-24 19:40:00,+10:00,1777023600,M.C.G.,Richmond,14,Melbourne,11,72,126,100,0,Melbourne
+38550,2026,7,Round 7,2026-04-25 12:30:00,+10:00,1777084200,York Park,Hawthorn,10,Gold Coast,8,112,63,100,0,Hawthorn
+38551,2026,7,Round 7,2026-04-25 15:20:00,+10:00,1777094400,M.C.G.,Essendon,5,Collingwood,4,60,137,100,0,Collingwood
+38552,2026,7,Round 7,2026-04-25 18:35:00,+10:00,1777106100,Adelaide Oval,Port Adelaide,13,Geelong,7,95,65,100,0,Port Adelaide
+38553,2026,7,Round 7,2026-04-25 20:15:00,+10:00,1777112100,Perth Stadium,Fremantle,6,Carlton,3,103,89,100,0,Fremantle
+38554,2026,7,Round 7,2026-04-26 13:10:00,+10:00,1777173000,Docklands,St Kilda,15,West Coast,17,143,42,100,0,St Kilda
+38555,2026,7,Round 7,2026-04-26 15:15:00,+10:00,1777180500,Gabba,Brisbane Lions,2,Adelaide,1,127,75,100,0,Brisbane Lions
+38556,2026,7,Round 7,2026-04-26 16:40:00,+10:00,1777185600,Manuka Oval,Greater Western Sydney,9,North Melbourne,12,105,98,100,0,Greater Western Sydney
+38557,2026,8,Round 8,2026-04-30 19:30:00,+10:00,1777541400,M.C.G.,Collingwood,4,Hawthorn,10,93,93,100,0,
+38558,2026,8,Round 8,2026-05-01 19:30:00,+10:00,1777627800,Docklands,Western Bulldogs,18,Fremantle,6,102,114,100,0,Fremantle
+38559,2026,8,Round 8,2026-05-01 20:10:00,+10:00,1777630200,Adelaide Oval,Adelaide,1,Port Adelaide,13,76,75,100,0,Adelaide
+38560,2026,8,Round 8,2026-05-02 12:35:00,+10:00,1777689300,Docklands,Essendon,5,Brisbane Lions,2,79,143,100,0,Brisbane Lions
+38561,2026,8,Round 8,2026-05-02 16:15:00,+10:00,1777702500,Perth Stadium,West Coast,17,Richmond,14,88,99,100,0,Richmond
+38562,2026,8,Round 8,2026-05-02 16:35:00,+10:00,1777703700,Kardinia Park,Geelong,7,North Melbourne,12,135,86,100,0,Geelong
+38563,2026,8,Round 8,2026-05-02 19:35:00,+10:00,1777714500,Docklands,Carlton,3,St Kilda,15,69,108,100,0,St Kilda
+38564,2026,8,Round 8,2026-05-03 15:15:00,+10:00,1777785300,S.C.G.,Sydney,16,Melbourne,11,131,114,100,0,Sydney
+38565,2026,8,Round 8,2026-05-03 19:20:00,+10:00,1777800000,Carrara,Gold Coast,8,Greater Western Sydney,9,83,63,100,0,Gold Coast
+38566,2026,9,Round 9,2026-05-07 20:10:00,+10:00,1778148600,Perth Stadium,Fremantle,6,Hawthorn,10,88,73,100,0,Fremantle
+38567,2026,9,Round 9,2026-05-08 19:30:00,+10:00,1778232600,Gabba,Brisbane Lions,2,Carlton,3,100,89,100,0,Brisbane Lions
+38568,2026,9,Round 9,2026-05-08 20:10:00,+10:00,1778235000,Adelaide Oval,Port Adelaide,13,Western Bulldogs,18,72,74,100,0,Western Bulldogs
+38569,2026,9,Round 9,2026-05-09 13:15:00,+10:00,1778296500,Docklands,North Melbourne,12,Sydney,16,97,105,100,0,Sydney
+38570,2026,9,Round 9,2026-05-09 16:15:00,+10:00,1778307300,Sydney Showground,Greater Western Sydney,9,Essendon,5,103,89,100,0,Greater Western Sydney
+38571,2026,9,Round 9,2026-05-09 19:10:00,+10:00,1778317800,Marrara Oval,Gold Coast,8,St Kilda,15,89,60,100,0,Gold Coast
+38572,2026,9,Round 9,2026-05-09 19:35:00,+10:00,1778319300,M.C.G.,Geelong,7,Collingwood,4,122,68,100,0,Geelong
+38573,2026,9,Round 9,2026-05-10 13:10:00,+10:00,1778382600,Docklands,Melbourne,11,West Coast,17,99,67,100,0,Melbourne
+38574,2026,9,Round 9,2026-05-10 15:15:00,+10:00,1778390100,M.C.G.,Richmond,14,Adelaide,1,61,98,100,0,Adelaide
+38575,2026,10,Round 10,2026-05-14 19:30:00,+10:00,1778751000,Gabba,Brisbane Lions,2,Geelong,7,76,117,100,0,Geelong
+38576,2026,10,Round 10,2026-05-15 19:30:00,+10:00,1778837400,S.C.G.,Sydney,16,Collingwood,4,81,75,100,0,Sydney
+38577,2026,10,Round 10,2026-05-15 20:10:00,+10:00,1778839800,Marrara Oval,Gold Coast,8,Port Adelaide,13,98,73,100,0,Gold Coast
+38578,2026,10,Round 10,2026-05-16 13:15:00,+10:00,1778901300,Adelaide Oval,Adelaide,1,North Melbourne,12,133,65,100,0,Adelaide
+38579,2026,10,Round 10,2026-05-16 16:15:00,+10:00,1778912100,M.C.G.,Melbourne,11,Hawthorn,10,120,81,100,0,Melbourne
+38580,2026,10,Round 10,2026-05-16 19:35:00,+10:00,1778924100,Docklands,Carlton,3,Western Bulldogs,18,74,62,100,0,Carlton
+38581,2026,10,Round 10,2026-05-17 13:10:00,+10:00,1778987400,M.C.G.,Essendon,5,Fremantle,6,61,104,100,0,Fremantle
+38582,2026,10,Round 10,2026-05-17 15:15:00,+10:00,1778994900,Docklands,St Kilda,15,Richmond,14,109,73,100,0,St Kilda
+38583,2026,10,Round 10,2026-05-17 18:15:00,+10:00,1779005700,Perth Stadium,West Coast,17,Greater Western Sydney,9,88,71,100,0,West Coast
+38584,2026,11,Round 11,2026-05-21 19:30:00,+10:00,1779355800,York Park,Hawthorn,10,Adelaide,1,75,66,100,0,Hawthorn
+38585,2026,11,Round 11,2026-05-22 19:45:00,+10:00,1779443100,M.C.G.,Richmond,14,Essendon,5,74,56,100,0,Richmond
+38586,2026,11,Round 11,2026-05-22 20:30:00,+10:00,1779445800,Perth Stadium,Fremantle,6,St Kilda,15,104,74,100,0,Fremantle
+38587,2026,11,Round 11,2026-05-23 13:15:00,+10:00,1779506100,Docklands,North Melbourne,12,Gold Coast,8,111,105,100,0,North Melbourne
+38588,2026,11,Round 11,2026-05-23 16:15:00,+10:00,1779516900,Kardinia Park,Geelong,7,Sydney,16,107,80,100,0,Geelong
+38589,2026,11,Round 11,2026-05-23 16:35:00,+10:00,1779518100,M.C.G.,Collingwood,4,West Coast,17,92,82,100,0,Collingwood
+38590,2026,11,Round 11,2026-05-23 19:35:00,+10:00,1779528900,Adelaide Oval,Port Adelaide,13,Carlton,3,58,92,100,0,Carlton
+38591,2026,11,Round 11,2026-05-24 12:30:00,+10:00,1779589800,Sydney Showground,Greater Western Sydney,9,Brisbane Lions,2,166,88,100,0,Greater Western Sydney
+38592,2026,11,Round 11,2026-05-24 15:15:00,+10:00,1779599700,Docklands,Western Bulldogs,18,Melbourne,11,93,90,100,0,Western Bulldogs
+38593,2026,12,Round 12,2026-05-28 19:30:00,+10:00,1779960600,Docklands,St Kilda,15,Hawthorn,10,67,119,100,0,Hawthorn
+38594,2026,12,Round 12,2026-05-29 19:40:00,+10:00,1780047600,M.C.G.,Carlton,3,Geelong,7,88,84,100,0,Carlton
+38595,2026,12,Round 12,2026-05-30 13:15:00,+10:00,1780110900,S.C.G.,Sydney,16,Richmond,14,170,56,100,0,Sydney
+38596,2026,12,Round 12,2026-05-30 16:15:00,+10:00,1780121700,Gabba,Brisbane Lions,2,Fremantle,6,78,103,100,0,Fremantle
+38597,2026,12,Round 12,2026-05-30 19:35:00,+10:00,1780133700,Docklands,Western Bulldogs,18,Collingwood,4,97,93,100,0,Western Bulldogs
+38598,2026,12,Round 12,2026-05-31 15:15:00,+10:00,1780204500,Traeger Park,Melbourne,11,Greater Western Sydney,9,70,119,100,0,Greater Western Sydney
+38599,2026,12,Round 12,2026-05-31 19:20:00,+10:00,1780219200,Perth Stadium,West Coast,17,Essendon,5,85,55,100,0,West Coast
+38600,2026,13,Round 13,2026-06-04 19:30:00,+10:00,1780565400,Adelaide Oval,Adelaide,1,Geelong,7,75,74,100,0,Adelaide
+38601,2026,13,Round 13,2026-06-05 19:40:00,+10:00,1780652400,M.C.G.,Hawthorn,10,Western Bulldogs,18,71,77,100,0,Western Bulldogs
+38602,2026,13,Round 13,2026-06-06 14:15:00,+10:00,1780719300,Hands Oval,North Melbourne,12,Fremantle,6,31,155,100,0,Fremantle
+38603,2026,13,Round 13,2026-06-06 17:15:00,+10:00,1780730100,Carrara,Gold Coast,8,Brisbane Lions,2,75,106,100,0,Brisbane Lions
+38604,2026,13,Round 13,2026-06-06 20:15:00,+10:00,1780740900,Perth Stadium,West Coast,17,Port Adelaide,13,71,77,100,0,Port Adelaide
+38605,2026,13,Round 13,2026-06-07 15:15:00,+10:00,1780809300,S.C.G.,Sydney,16,St Kilda,15,104,102,100,0,Sydney
+38606,2026,13,Round 13,2026-06-07 19:20:00,+10:00,1780824000,M.C.G.,Essendon,5,Carlton,3,67,72,100,0,Carlton
+38607,2026,13,Round 13,2026-06-08 15:15:00,+10:00,1780895700,M.C.G.,Collingwood,4,Melbourne,11,75,83,100,0,Melbourne
+38608,2026,14,Round 14,2026-06-11 19:30:00,+10:00,1781170200,Docklands,Western Bulldogs,18,Adelaide,1,64,121,100,0,Adelaide
+38609,2026,14,Round 14,2026-06-12 19:40:00,+10:00,1781257200,Kardinia Park,Geelong,7,Gold Coast,8,105,60,100,0,Geelong
+38610,2026,14,Round 14,2026-06-13 13:15:00,+10:00,1781320500,M.C.G.,Melbourne,11,Essendon,5,95,50,100,0,Melbourne
+38611,2026,14,Round 14,2026-06-13 16:15:00,+10:00,1781331300,Perth Stadium,North Melbourne,12,West Coast,17,74,73,100,0,North Melbourne
+38612,2026,14,Round 14,2026-06-13 19:35:00,+10:00,1781343300,Adelaide Oval,Port Adelaide,13,Sydney,16,90,93,100,0,Sydney
+38613,2026,14,Round 14,2026-06-14 13:10:00,+10:00,1781406600,Bellerive Oval,Richmond,14,Brisbane Lions,2,80,115,100,0,Brisbane Lions
+38614,2026,14,Round 14,2026-06-14 15:15:00,+10:00,1781414100,Docklands,St Kilda,15,Greater Western Sydney,9,96,88,100,0,St Kilda
+38615,2026,15,Round 15,2026-06-18 20:10:00,+10:00,1781777400,Perth Stadium,Fremantle,6,Geelong,7,99,90,100,0,Fremantle
+38616,2026,15,Round 15,2026-06-19 19:40:00,+10:00,1781862000,Carrara,Gold Coast,8,Hawthorn,10,97,113,100,0,Hawthorn
+38617,2026,15,Round 15,2026-06-20 13:15:00,+10:00,1781925300,Adelaide Oval,Adelaide,1,Melbourne,11,79,62,100,0,Adelaide
+38618,2026,15,Round 15,2026-06-20 16:15:00,+10:00,1781936100,Sydney Showground,Greater Western Sydney,9,Carlton,3,65,88,100,0,Carlton
+38619,2026,15,Round 15,2026-06-20 19:35:00,+10:00,1781948100,M.C.G.,Collingwood,4,Port Adelaide,13,78,52,100,0,Collingwood
+38620,2026,15,Round 15,2026-06-21 13:10:00,+10:00,1782011400,M.C.G.,Richmond,14,North Melbourne,12,48,73,100,0,North Melbourne
+38621,2026,15,Round 15,2026-06-21 15:15:00,+10:00,1782018900,Docklands,St Kilda,15,Western Bulldogs,18,61,83,100,0,Western Bulldogs
+38622,2026,16,Round 16,2026-06-25 19:30:00,+10:00,1782379800,Gabba,Brisbane Lions,2,Sydney,16,126,83,100,0,Brisbane Lions
+38625,2026,16,Round 16,2026-06-26 19:40:00,+10:00,1782466800,M.C.G.,Hawthorn,10,Greater Western Sydney,9,96,82,100,0,Hawthorn
+38623,2026,16,Round 16,2026-06-27 13:15:00,+10:00,1782530100,Docklands,Carlton,3,West Coast,17,117,64,100,0,Carlton
+38624,2026,16,Round 16,2026-06-27 16:15:00,+10:00,1782540900,M.C.G.,Collingwood,4,Richmond,14,106,72,100,0,Collingwood
+38627,2026,16,Round 16,2026-06-27 19:35:00,+10:00,1782552900,Adelaide Oval,Port Adelaide,13,Adelaide,1,97,71,100,0,Port Adelaide
+38626,2026,16,Round 16,2026-06-28 15:15:00,+10:00,1782623700,Docklands,North Melbourne,12,Essendon,5,79,65,100,0,North Melbourne
+38628,2026,16,Round 16,2026-06-28 17:10:00,+10:00,1782630600,Perth Stadium,Fremantle,6,Gold Coast,8,80,29,100,0,Fremantle
+38630,2026,17,Round 17,2026-07-02 19:30:00,+10:00,1782984600,Kardinia Park,Geelong,7,Brisbane Lions,2,101,123,100,0,Brisbane Lions
+38635,2026,17,Round 17,2026-07-03 19:40:00,+10:00,1783071600,S.C.G.,Sydney,16,Western Bulldogs,18,90,55,100,0,Sydney
+38637,2026,17,Round 17,2026-07-03 20:10:00,+10:00,1783073400,Perth Stadium,West Coast,17,Adelaide,1,74,99,100,0,Adelaide
+38633,2026,17,Round 17,2026-07-04 13:15:00,+10:00,1783134900,York Park,Hawthorn,10,Melbourne,11,90,125,100,0,Melbourne
+38632,2026,17,Round 17,2026-07-04 13:35:00,+10:00,1783136100,Manuka Oval,Greater Western Sydney,9,Fremantle,6,109,88,100,0,Greater Western Sydney
+38631,2026,17,Round 17,2026-07-04 16:15:00,+10:00,1783145700,Carrara,Gold Coast,8,Collingwood,4,98,104,100,0,Collingwood
+38634,2026,17,Round 17,2026-07-04 19:35:00,+10:00,1783157700,M.C.G.,Richmond,14,Carlton,3,72,74,100,0,Carlton
+38629,2026,17,Round 17,2026-07-05 15:15:00,+10:00,1783228500,Docklands,Essendon,5,St Kilda,15,50,117,100,0,St Kilda
+38636,2026,17,Round 17,2026-07-05 16:40:00,+10:00,1783233600,Adelaide Oval,Port Adelaide,13,North Melbourne,12,73,52,100,0,Port Adelaide
+38646,2026,18,Round 18,2026-07-09 20:10:00,+10:00,1783591800,Perth Stadium,Fremantle,6,Sydney,16,111,73,100,0,Fremantle
+38640,2026,18,Round 18,2026-07-10 19:40:00,+10:00,1783676400,Docklands,Collingwood,4,North Melbourne,12,89,85,100,0,Collingwood
+38643,2026,18,Round 18,2026-07-11 13:15:00,+10:00,1783739700,Docklands,St Kilda,15,Port Adelaide,13,87,73,100,0,St Kilda
+38641,2026,18,Round 18,2026-07-11 16:15:00,+10:00,1783750500,Sydney Showground,Greater Western Sydney,9,Geelong,7,86,73,100,0,Greater Western Sydney
+38639,2026,18,Round 18,2026-07-11 19:35:00,+10:00,1783762500,M.C.G.,Carlton,3,Hawthorn,10,39,103,100,0,Hawthorn
+38645,2026,18,Round 18,2026-07-11 20:10:00,+10:00,1783764600,Adelaide Oval,Adelaide,1,Gold Coast,8,128,49,100,0,Adelaide
+38644,2026,18,Round 18,2026-07-12 13:10:00,+10:00,1783825800,Docklands,Western Bulldogs,18,West Coast,17,86,70,100,0,Western Bulldogs
+38642,2026,18,Round 18,2026-07-12 15:15:00,+10:00,1783833300,M.C.G.,Melbourne,11,Richmond,14,111,65,100,0,Melbourne
+38638,2026,18,Round 18,2026-07-12 16:40:00,+10:00,1783838400,Gabba,Brisbane Lions,2,Essendon,5,149,59,100,0,Brisbane Lions
+38649,2026,19,Round 19,2026-07-16 19:30:00,+10:00,1784194200,Kardinia Park,Geelong,7,St Kilda,15,102,75,100,0,Geelong
+38653,2026,19,Round 19,2026-07-17 19:40:00,+10:00,1784281200,S.C.G.,Sydney,16,Adelaide,1,71,87,100,0,Adelaide
+38654,2026,19,Round 19,2026-07-18 13:15:00,+10:00,1784344500,Adelaide Oval,Port Adelaide,13,Fremantle,6,75,103,100,0,Fremantle
+38651,2026,19,Round 19,2026-07-18 16:15:00,+10:00,1784355300,Docklands,North Melbourne,12,Melbourne,11,76,92,100,0,Melbourne
+38647,2026,19,Round 19,2026-07-18 19:35:00,+10:00,1784367300,M.C.G.,Collingwood,4,Carlton,3,90,69,100,0,Collingwood
+38655,2026,19,Round 19,2026-07-18 20:10:00,+10:00,1784369400,Perth Stadium,West Coast,17,Brisbane Lions,2,69,93,100,0,Brisbane Lions
+38652,2026,19,Round 19,2026-07-19 13:10:00,+10:00,1784430600,M.C.G.,Richmond,14,Hawthorn,10,52,122,100,0,Hawthorn
+38650,2026,19,Round 19,2026-07-19 15:15:00,+10:00,1784438100,Carrara,Gold Coast,8,Western Bulldogs,18,68,77,100,0,Western Bulldogs
+38648,2026,19,Round 19,2026-07-19 16:40:00,+10:00,1784443200,Docklands,Essendon,5,Greater Western Sydney,9,67,64,100,0,Essendon
+38663,2026,20,Round 20,2026-07-23 19:30:00,+10:00,1784799000,Adelaide Oval,Adelaide,1,Collingwood,4,74,108,100,0,Collingwood
+38661,2026,20,Round 20,2026-07-24 19:40:00,+10:00,1784886000,M.C.G.,Melbourne,11,Geelong,7,97,117,100,0,Geelong
+38664,2026,20,Round 20,2026-07-24 20:10:00,+10:00,1784887800,Perth Stadium,Fremantle,6,West Coast,17,112,42,100,0,Fremantle
+38657,2026,20,Round 20,2026-07-25 13:05:00,+10:00,1784948700,Docklands,Carlton,3,Gold Coast,8,110,97,100,0,Carlton
+38659,2026,20,Round 20,2026-07-25 16:15:00,+10:00,1784960100,M.C.G.,Hawthorn,10,Essendon,5,132,39,100,0,Hawthorn
+38658,2026,20,Round 20,2026-07-25 16:35:00,+10:00,1784961300,Sydney Showground,Greater Western Sydney,9,Sydney,16,88,139,100,0,Sydney
+38662,2026,20,Round 20,2026-07-25 19:40:00,+10:00,1784972400,Docklands,Western Bulldogs,18,Richmond,14,105,48,100,0,Western Bulldogs
+38656,2026,20,Round 20,2026-07-26 13:10:00,+10:00,1785035400,Gabba,Brisbane Lions,2,Port Adelaide,13,126,67,100,0,Brisbane Lions
+38660,2026,20,Round 20,2026-07-26 15:15:00,+10:00,1785042900,Docklands,North Melbourne,12,St Kilda,15,62,93,100,0,St Kilda
+38666,2026,21,Round 21,2026-07-30 19:30:00,+10:00,1785403800,M.C.G.,Collingwood,4,Geelong,7,72,97,100,0,Geelong
+38673,2026,21,Round 21,2026-07-31 20:10:00,+10:00,1785492600,Perth Stadium,Fremantle,6,Western Bulldogs,18,78,41,100,0,Fremantle
+38671,2026,21,Round 21,2026-08-01 13:05:00,+10:00,1785553500,Docklands,St Kilda,15,Sydney,16,88,107,100,0,Sydney
+38669,2026,21,Round 21,2026-08-01 13:35:00,+10:00,1785555300,York Park,Hawthorn,10,North Melbourne,12,99,83,100,0,Hawthorn
+38672,2026,21,Round 21,2026-08-01 18:35:00,+10:00,1785573300,Adelaide Oval,Port Adelaide,13,Greater Western Sydney,9,63,75,100,0,Greater Western Sydney
+38665,2026,21,Round 21,2026-08-01 19:40:00,+10:00,1785577200,Docklands,Carlton,3,Brisbane Lions,2,154,78,100,0,Carlton
+38670,2026,21,Round 21,2026-08-02 13:10:00,+10:00,1785640200,M.C.G.,Richmond,14,West Coast,17,84,73,100,0,Richmond
+38668,2026,21,Round 21,2026-08-02 15:15:00,+10:00,1785647700,Carrara,Gold Coast,8,Melbourne,11,105,114,100,0,Melbourne
+38667,2026,21,Round 21,2026-08-02 16:40:00,+10:00,1785652800,Docklands,Essendon,5,Adelaide,1,73,145,100,0,Adelaide
+38680,2026,22,Round 22,2026-08-06 19:30:00,+10:00,1786008600,Docklands,Western Bulldogs,18,North Melbourne,12,77,100,100,0,North Melbourne
+38674,2026,22,Round 22,2026-08-07 19:40:00,+10:00,1786095600,Gabba,Brisbane Lions,2,Hawthorn,10,125,58,100,0,Brisbane Lions
+38677,2026,22,Round 22,2026-08-08 13:15:00,+10:00,1786158900,M.C.G.,Melbourne,11,Fremantle,6,113,109,100,0,Melbourne
+38679,2026,22,Round 22,2026-08-08 16:15:00,+10:00,1786169700,S.C.G.,Sydney,16,Port Adelaide,13,167,70,100,0,Sydney
+38675,2026,22,Round 22,2026-08-08 16:35:00,+10:00,1786170900,Kardinia Park,Geelong,7,Essendon,5,117,50,100,0,Geelong
+38681,2026,22,Round 22,2026-08-08 19:35:00,+10:00,1786181700,Adelaide Oval,Adelaide,1,Richmond,14,63,54,100,0,Adelaide
+38676,2026,22,Round 22,2026-08-09 13:10:00,+10:00,1786245000,Manuka Oval,Greater Western Sydney,9,Gold Coast,8,77,79,100,0,Gold Coast
+38682,2026,22,Round 22,2026-08-09 16:10:00,+10:00,1786255800,Perth Stadium,West Coast,17,Collingwood,4,98,117,100,0,Collingwood
+38678,2026,22,Round 22,2026-08-09 19:20:00,+10:00,1786267200,Docklands,St Kilda,15,Carlton,3,62,106,100,0,Carlton
+38691,2026,23,Round 23,2026-08-14 20:10:00,+10:00,1786702200,Perth Stadium,Fremantle,6,Adelaide,1,112,88,100,0,Fremantle
+38688,2026,23,Round 23,2026-08-15 12:35:00,+10:00,1786761300,M.C.G.,Richmond,14,St Kilda,15,45,94,100,0,St Kilda
+38687,2026,23,Round 23,2026-08-15 15:45:00,+10:00,1786772700,Docklands,North Melbourne,12,Geelong,7,110,125,100,0,Geelong
+38683,2026,23,Round 23,2026-08-15 16:15:00,+10:00,1786774500,Gabba,Brisbane Lions,2,Gold Coast,8,95,53,100,0,Brisbane Lions
+38686,2026,23,Round 23,2026-08-15 19:40:00,+10:00,1786786800,M.C.G.,Hawthorn,10,Collingwood,4,92,92,100,0,
+38690,2026,23,Round 23,2026-08-15 20:10:00,+10:00,1786788600,Adelaide Oval,Port Adelaide,13,Melbourne,11,56,132,100,0,Melbourne
+38685,2026,23,Round 23,2026-08-16 13:40:00,+10:00,1786851600,Sydney Showground,Greater Western Sydney,9,West Coast,17,111,57,100,0,Greater Western Sydney
+38689,2026,23,Round 23,2026-08-16 15:15:00,+10:00,1786857300,Docklands,Western Bulldogs,18,Carlton,3,82,82,100,0,
+38684,2026,23,Round 23,2026-08-16 16:40:00,+10:00,1786862400,M.C.G.,Essendon,5,Sydney,16,76,112,100,0,Sydney
+38697,2026,24,Round 24,2026-08-20 19:30:00,+10:00,1787218200,Docklands,St Kilda,15,Gold Coast,8,80,103,100,0,Gold Coast
+38692,2026,24,Round 24,2026-08-21 19:40:00,+10:00,1787305200,M.C.G.,Collingwood,4,Brisbane Lions,2,96,159,100,0,Brisbane Lions
+38693,2026,24,Round 24,2026-08-22 13:15:00,+10:00,1787368500,Docklands,Carlton,3,Fremantle,6,119,82,100,0,Carlton
+38696,2026,24,Round 24,2026-08-22 16:15:00,+10:00,1787379300,M.C.G.,Melbourne,11,Western Bulldogs,18,87,108,100,0,Western Bulldogs
+38695,2026,24,Round 24,2026-08-22 19:45:00,+10:00,1787391900,Kardinia Park,Geelong,7,Richmond,14,133,76,100,0,Geelong
+38699,2026,24,Round 24,2026-08-22 20:10:00,+10:00,1787393400,Adelaide Oval,Adelaide,1,Greater Western Sydney,9,157,101,100,0,Adelaide
+38694,2026,24,Round 24,2026-08-23 12:20:00,+10:00,1787451600,Docklands,Essendon,5,Port Adelaide,13,95,104,100,0,Port Adelaide
+38698,2026,24,Round 24,2026-08-23 15:20:00,+10:00,1787462400,S.C.G.,Sydney,16,North Melbourne,12,123,70,100,0,Sydney
+38700,2026,24,Round 24,2026-08-23 19:20:00,+10:00,1787476800,Perth Stadium,West Coast,17,Hawthorn,10,45,107,100,0,Hawthorn
+38720,2026,25,Wildcard Finals,2026-08-28 19:40:00,+10:00,1787910000,M.C.G.,Western Bulldogs,18,Collingwood,4,96,93,100,7,Western Bulldogs
+38719,2026,25,Wildcard Finals,2026-08-29 19:35:00,+10:00,1787996100,M.C.G.,Melbourne,11,Carlton,3,55,74,100,7,Carlton
+38723,2026,26,Finals Week 1,2026-09-03 20:10:00,+10:00,1788430200,Perth Stadium,Fremantle,6,Hawthorn,10,40,72,100,3,Hawthorn
+38721,2026,26,Finals Week 1,2026-09-04 19:40:00,+10:00,1788514800,M.C.G.,Geelong,7,Carlton,3,107,74,100,2,Geelong
+38724,2026,26,Finals Week 1,2026-09-05 15:15:00,+10:00,1788585300,S.C.G.,Sydney,16,Brisbane Lions,2,141,88,100,3,Sydney
+38722,2026,26,Finals Week 1,2026-09-05 19:35:00,+10:00,1788600900,Adelaide Oval,Adelaide,1,Western Bulldogs,18,90,68,100,2,Adelaide
+38725,2026,27,Semi-Finals,2026-09-11 20:10:00,+10:00,1789121400,Perth Stadium,Fremantle,6,Geelong,7,120,106,100,4,Fremantle
+38726,2026,27,Semi-Finals,2026-09-12 19:35:00,+10:00,1789205700,Gabba,Brisbane Lions,2,Adelaide,1,144,91,100,4,Brisbane Lions
+38728,2026,28,Preliminary Finals,2026-09-18 19:40:00,+10:00,1789724400,S.C.G.,Sydney,16,Fremantle,6,71,83,100,5,Fremantle
+38727,2026,28,Preliminary Finals,2026-09-19 17:15:00,+10:00,1789802100,M.C.G.,Hawthorn,10,Brisbane Lions,2,122,131,100,5,Brisbane Lions
+38729,2026,29,Grand Final,2026-09-26 14:30:00,+10:00,1790397000,M.C.G.,Fremantle,6,Brisbane Lions,2,89,96,100,6,Brisbane Lions
