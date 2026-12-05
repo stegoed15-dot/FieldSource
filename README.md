@@ -49,6 +49,33 @@ How they are built (`draft.py`):
 
 Check against 2026 (projected from 2023 to 2025, 406 players with 10+ games): average miss 7.4 points a game, against 8.3 for "same as last season".
 
+## Phase 4: website
+
+`web/` is a Next.js site built as static pages from the CSV files in `data/`:
+
+| Page | Shows |
+| --- | --- |
+| `/weekly` | Projected scores for the next round, overall and by position |
+| `/redraft` | Redraft draft order, overall and by position |
+| `/keeper` | Keeper startup draft order, overall and by position |
+| `/trade` | Trade calculator: compares both sides on redraft or keeper value |
+
+The trade calculator raises each player's value to the power 1.25 before adding, so one star outweighs two players with the same combined value. Trades within 5% are called fair.
+
+```
+cd web
+npm install
+npm run dev      # http://localhost:3000
+npm test         # trade maths
+npm run build    # static site in web/out
+```
+
+### Hosting on Vercel
+
+1. Sign in at [vercel.com](https://vercel.com) with GitHub and import this repository.
+2. Set **Root Directory** to `web`. Leave the other settings as detected.
+3. Deploy. Every push to `main`, including the weekly data update, rebuilds the site.
+
 ## Running locally
 
 ```
