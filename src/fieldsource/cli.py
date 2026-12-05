@@ -27,7 +27,7 @@ def main(argv: list[str] | None = None) -> None:
     dr = sub.add_parser("rankings", help="pre-season redraft and keeper rankings")
     dr.add_argument("--season", type=int, help="default: the season after the latest stats")
     dr.add_argument("--teams", type=int, default=10)
-    dr.add_argument("--lineup", type=int, nargs=4, metavar=("DEF", "MID", "RUC", "FWD"), default=[6, 8, 2, 6])
+    dr.add_argument("--lineup", type=int, nargs=4, metavar=("DEF", "MID", "RUC", "FWD"), default=[5, 7, 1, 5])
 
     bt = sub.add_parser("backtest", help="score the projections on past rounds and tune the weights")
     bt.add_argument("--seasons", type=int, nargs="+", default=[year - 1])
