@@ -37,6 +37,8 @@ jobs:
           else
             fieldsource update
           fi
+      - name: Project the next round
+        run: fieldsource project
       - name: Commit new data
         run: |
           git config user.name "fieldsource-bot"

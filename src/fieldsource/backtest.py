@@ -21,7 +21,8 @@ def collect(df: pd.DataFrame, seasons: list[int], first_round: int = 3) -> list[
             if rnd < first_round:
                 continue
             actual = df[(df.season == season) & (df["round"] == rnd) & (df.tog_pct.fillna(100) >= MIN_TOG)]
-            actual = actual.set_index("player_id")
+            # a rescheduled game can put a team in one round twice; keep each player's first
+            actual = actual.drop_duplicates("player_id").set_index("player_id")
             feat = features(df, season, rnd, FORM_GAMES)
             feat = feat[feat.index.isin(actual.index)]
             rounds.append((season, rnd, feat, actual.opponent, actual.points))

@@ -129,17 +129,22 @@ def round_opponents(matches: pd.DataFrame, season: int, rnd: int) -> dict[str, s
 
 
 def project_round(df: pd.DataFrame, matches: pd.DataFrame, season: int, rnd: int,
-                  w: Weights = Weights(), squad: pd.Index | None = None) -> pd.DataFrame:
+                  w: Weights = Weights(), squad: pd.Index | None = None,
+                  current_team: pd.Series | None = None) -> pd.DataFrame:
     """Projected scores for an upcoming round.
 
     `squad` limits the list to these player_ids (for example the named teams). By default
-    it is everyone who played in the last season on record.
+    it is everyone who played in the last season on record. `current_team` (player_id ->
+    club) overrides each player's last club, for players who changed clubs.
     """
     feat = features(df, season, rnd, form_games=(w.form_games,))
     if squad is None:
         last_season = df[df.order < season * 100 + rnd].season.max()
         squad = df[df.season == last_season].player_id.unique()
-    feat = feat[feat.index.isin(squad)]
+    feat = feat[feat.index.isin(squad)].copy()
+    if current_team is not None:
+        moved = current_team.reindex(feat.index)
+        feat["team"] = moved.fillna(feat.team)
     opp = feat.team.map(round_opponents(matches, season, rnd))
     proj = combine(feat, opp, w)
     return rank(proj[proj.opponent.notna()])  # drops teams with a bye

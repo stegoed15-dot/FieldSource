@@ -13,7 +13,7 @@ def _norm(name: str) -> str:
 
 
 def link_fantasy(stats: pd.DataFrame, fantasy: pd.DataFrame) -> pd.DataFrame:
-    """One row per AFL player_id with fantasy positions and dob where a match is found.
+    """One row per AFL player_id with fantasy positions, dob and current club where matched.
 
     Players are matched by full name and, where two players share a name, by club. The
     club for each fantasy squad_id is learned from the players whose names are unique.
@@ -36,10 +36,12 @@ def link_fantasy(stats: pd.DataFrame, fantasy: pd.DataFrame) -> pd.DataFrame:
                            on="key", how="left", suffixes=("", "_f"))
     dupes = fp[fp.key.duplicated(keep=False)]
     by_club = latest.merge(dupes, on=["key", "team"], how="inner")
+    by_club["team_f"] = by_club["team"]
     out = by_name.set_index("player_id")
-    for col in ("fantasy_id", "positions", "dob"):
+    for col in ("fantasy_id", "positions", "dob", "team_f"):
         out.loc[by_club.player_id, col] = by_club.set_index("player_id")[col]
-    return out.reset_index()[["player_id", "fantasy_id", "positions", "dob"]]
+    out = out.reset_index().rename(columns={"team_f": "current_team"})
+    return out[["player_id", "fantasy_id", "positions", "dob", "current_team"]]
 
 
 def primary_position(positions: pd.Series) -> pd.Series:
