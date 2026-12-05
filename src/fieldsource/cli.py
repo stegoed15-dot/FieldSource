@@ -5,7 +5,7 @@ import argparse
 import datetime as dt
 import logging
 
-from . import pipeline, weekly
+from . import draft, pipeline, weekly
 
 
 def main(argv: list[str] | None = None) -> None:
@@ -24,6 +24,11 @@ def main(argv: list[str] | None = None) -> None:
     pr.add_argument("--season", type=int)
     pr.add_argument("--round", type=int)
 
+    dr = sub.add_parser("rankings", help="pre-season redraft and keeper rankings")
+    dr.add_argument("--season", type=int, help="default: the season after the latest stats")
+    dr.add_argument("--teams", type=int, default=8)
+    dr.add_argument("--lineup", type=int, nargs=4, metavar=("DEF", "MID", "RUC", "FWD"), default=[6, 8, 2, 6])
+
     bt = sub.add_parser("backtest", help="score the projections on past rounds and tune the weights")
     bt.add_argument("--seasons", type=int, nargs="+", default=[year - 1])
 
@@ -35,6 +40,10 @@ def main(argv: list[str] | None = None) -> None:
         print(pipeline.build_sqlite())
     elif args.command == "project":
         print(weekly.write_projection(args.season, args.round))
+    elif args.command == "rankings":
+        league = draft.League(args.teams, dict(zip(("DEF", "MID", "RUC", "FWD"), args.lineup)))
+        for path in weekly.write_draft_rankings(args.season, league):
+            print(path)
     elif args.command == "backtest":
         print(weekly.run_backtest(args.seasons).head(15).to_string())
 

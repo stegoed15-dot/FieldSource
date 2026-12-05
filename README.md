@@ -36,6 +36,19 @@ How a projection is built (`projections.py`):
 | 2025 (weights tuned on 2026) | 16.4 | 0.614 |
 | 2025, season average only | 17.0 | 0.594 |
 
+## Phase 3: pre-season redraft and keeper rankings
+
+`fieldsource rankings` writes `data/rankings/redraft_<season>.csv` and `data/rankings/keeper_<season>.csv`. Both are ranked as if every team drafts from scratch, overall and within each position. Only players on the current AFL Fantasy list are ranked; players with no AFL games yet are not.
+
+How they are built (`draft.py`):
+
+- **Per-game projection:** the last three seasons weighted 0.6 / 0.25 / 0.15 (and by games played), pulled toward a typical player when there are few games, then moved by one year of the **age curve**. The curve is learned from the data (`data/model/age_curve.csv`): about +3 points a game per year at 19 to 21, flat at 25, about -1.5 to -2 a year from 27.
+- **Games:** recent games played, capped at 23.
+- **Value:** season total minus the replacement level at the player's best position. Replacement is the best player left after every team fills its starting lineup. Default league: 8 teams, 6 DEF, 8 MID, 2 RUC, 6 FWD; change it with `--teams 10 --lineup 6 8 1 6`.
+- **Keeper value:** the same value over five seasons (weights 1, 0.85, 0.7, 0.55, 0.4), with each future season aged by the curve and discounted by the chance an older player has retired (assumed: 95% stay on at 30, 82% at 33, 65% at 35).
+
+Check against 2026 (projected from 2023 to 2025, 406 players with 10+ games): average miss 7.4 points a game, against 8.3 for "same as last season".
+
 ## Running locally
 
 ```
@@ -45,6 +58,7 @@ pytest -m live -s   # checks against the real data sites
 fieldsource update --stats-seasons 2026 --limit 5
 fieldsource project
 fieldsource backtest --seasons 2026
+fieldsource rankings --teams 8 --lineup 6 8 2 6
 ```
 
 Set `FIELDSOURCE_CONTACT` (an email) so Squiggle can identify the bot, as its usage rules ask. In GitHub, add it as a repository secret.

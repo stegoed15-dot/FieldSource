@@ -39,6 +39,8 @@ jobs:
           fi
       - name: Project the next round
         run: fieldsource project
+      - name: Pre-season redraft and keeper rankings
+        run: fieldsource rankings
       - name: Commit new data
         run: |
           git config user.name "fieldsource-bot"
