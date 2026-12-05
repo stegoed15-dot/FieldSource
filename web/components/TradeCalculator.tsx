@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { pickValue, verdict } from "@/lib/trade.mjs";
+import { Avatar, ClubChip, PosBadges } from "./PlayerCell";
 
 export type TradePlayer = {
   id: string;
@@ -83,7 +84,7 @@ function Side({ label, assets, all, onAdd, onRemove, ctx }: {
           {matches.map((p) => (
             <li key={p.id}>
               <button onClick={() => { onAdd({ kind: "player", player: p }); setQuery(""); }}>
-                {p.name} <span className="sub">{p.team} · {p.positions}</span>
+                <span className="name">{p.name}</span> <ClubChip team={p.team} /> <PosBadges positions={p.positions} />
               </button>
             </li>
           ))}
@@ -98,23 +99,49 @@ function Side({ label, assets, all, onAdd, onRemove, ctx }: {
           return (
             <li key={id} className={inactive ? "inactive" : ""}>
               {a.kind === "player" ? (
-                <span>
-                  <span className="name">{a.player.name}</span>
-                  <span className="sub"> {a.player.positions}{a.player.age ? ` · ${a.player.age.toFixed(0)}` : ""}</span>
+                <span className="asset">
+                  <Avatar given={a.player.name.split(" ")[0]} surname={a.player.name.split(" ").slice(1).join(" ")} team={a.player.team} />
+                  <span>
+                    <span className="name">{a.player.name}</span>
+                    <span className="meta"><ClubChip team={a.player.team} /> <PosBadges positions={a.player.positions} />
+                      {a.player.age ? <span className="sub">Age {a.player.age.toFixed(0)}</span> : null}</span>
+                  </span>
                 </span>
               ) : (
-                <span>
+                <span className="asset">
+                  <span className="avatar pick-avatar" aria-hidden="true">R{a.pick.round}</span>
+                  <span>
                   <span className="name">{a.pick.year} Round {a.pick.round} pick</span>
                   <span className="sub"> {SLOT_LABEL[a.pick.slot]}{inactive ? " · keeper only" : ""}</span>
+                  </span>
                 </span>
               )}
-              <span className="num">{inactive ? "–" : Math.round(value)}</span>
+              <span className="num value">{inactive ? "–" : Math.round(value)}</span>
               <button className="remove" aria-label="Remove" onClick={() => onRemove(id)}>×</button>
             </li>
           );
         })}
       </ul>
     </section>
+  );
+}
+
+function ValueBar({ give, get }: { give: number; get: number }) {
+  const total = give + get;
+  const share = total > 0 ? (get / total) * 100 : 50;
+  return (
+    <div className="value-bar" role="img"
+      aria-label={`You give ${Math.round(100 - share)}% of the total value, you get ${Math.round(share)}%`}>
+      <div className="value-bar-labels">
+        <span>You give <b>{Math.round(100 - share)}%</b></span>
+        <span>You get <b>{Math.round(share)}%</b></span>
+      </div>
+      <div className="value-bar-track">
+        <div className="value-bar-give" style={{ width: `${100 - share}%` }} />
+        <div className="value-bar-get" style={{ width: `${share}%` }} />
+        <div className="value-bar-mid" />
+      </div>
+    </div>
   );
 }
 
@@ -154,7 +181,8 @@ export default function TradeCalculator({ players, season, keeperValues }: {
         <Side label="You get" assets={b} all={players} ctx={ctx}
           onAdd={(x) => setB([...b, x])} onRemove={(id) => setB(b.filter((x) => assetId(x) !== id))} />
       </div>
-      <div className={"verdict" + (ready ? "" : " muted")}>
+      {ready && <ValueBar give={result.a} get={result.b} />}
+      <div className={"verdict" + (ready ? "" : " muted") + (ready && !result.fair ? (result.winner === "B" ? " win" : " lose") : "")}>
         {!ready && "Add players or picks to both sides."}
         {ready && result.fair && "Fair trade: within 5% either way."}
         {ready && !result.fair && result.winner === "B" &&
