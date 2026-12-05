@@ -81,29 +81,58 @@ def _cells(row) -> list[str]:
     return [c.get_text(" ", strip=True) for c in row.find_all(["td", "th"])]
 
 
+# The AFL page marks each club's table with a badge image whose file name carries a club
+# code, for example "..._Straps-Badge-Refresh_BRIS_FA_v2-1x.jpg". Code prefix -> team name.
+BADGE_RE = re.compile(r"Badge[A-Za-z-]*_([A-Z]{2,5})_")
+BADGE_CODES = [
+    ("ADEL", "Adelaide Crows"), ("ADE", "Adelaide Crows"), ("BRI", "Brisbane Lions"), ("BL", "Brisbane Lions"),
+    ("CAR", "Carlton"), ("COL", "Collingwood"), ("ESS", "Essendon"), ("FRE", "Fremantle"),
+    ("GEE", "Geelong Cats"), ("GCS", "Gold Coast SUNS"), ("GC", "Gold Coast SUNS"), ("GOLD", "Gold Coast SUNS"),
+    ("GWS", "GWS GIANTS"), ("HAW", "Hawthorn"), ("MEL", "Melbourne"), ("NM", "North Melbourne"),
+    ("NOR", "North Melbourne"), ("KAN", "North Melbourne"), ("PA", "Port Adelaide"), ("POR", "Port Adelaide"),
+    ("RIC", "Richmond"), ("STK", "St Kilda"), ("SK", "St Kilda"), ("SYD", "Sydney Swans"),
+    ("WCE", "West Coast Eagles"), ("WC", "West Coast Eagles"), ("WB", "Western Bulldogs"),
+    ("FOO", "Western Bulldogs"),
+]
+HEADING_RE = re.compile(r"<(h[1-6]|strong|b|figcaption)\b[^>]*>(.*?)</\1>", re.S | re.I)
+ALT_RE = re.compile(r"\balt=\"([^\"]{1,60})\"", re.I)
+
+
+def badge_club(code: str) -> str | None:
+    code = code.upper()
+    return next((name for prefix, name in BADGE_CODES if code.startswith(prefix)), None)
+
+
+def _club_before(segment: str) -> str | None:
+    """The last club named in the HTML between the previous table and this one."""
+    hits: list[tuple[int, str]] = []
+    for m in BADGE_RE.finditer(segment):
+        if badge_club(m.group(1)):
+            hits.append((m.start(), badge_club(m.group(1))))
+    for m in HEADING_RE.finditer(segment):
+        text = re.sub(r"<[^>]+>", " ", m.group(2)).strip()
+        if 0 < len(text) <= 40 and club_name(text):
+            hits.append((m.start(), club_name(text)))
+    for m in ALT_RE.finditer(segment):
+        if club_name(m.group(1)):
+            hits.append((m.start(), club_name(m.group(1))))
+    return max(hits)[1] if hits else None
+
+
 def parse_injury_list(html: str) -> pd.DataFrame:
     """Every injury table on the page, with the club it belongs to.
 
-    The club comes from the nearest heading, bold text or image caption before the table
-    that names a club (the page shows each club's name or logo above its table).
+    The club comes from what sits between the previous table and this one: the club badge
+    image (also inside HTML comments), a short heading, or an image caption.
     """
     from bs4 import BeautifulSoup
 
-    soup = BeautifulSoup(html, "html.parser")
-    rows, club = [], None
-    for el in soup.find_all(True):
-        if el.name in ("h1", "h2", "h3", "h4", "h5", "h6", "strong", "b", "figcaption", "caption"):
-            text = el.get_text(" ", strip=True)
-            if 0 < len(text) <= 40 and club_name(text):
-                club = club_name(text)
-        elif el.name == "img":
-            alt = el.get("alt") or el.get("title") or ""
-            if alt and len(alt) <= 60 and club_name(alt):
-                club = club_name(alt)
-        elif el.name == "table":
-            caption = el.find("caption")
-            table_club = club_name(caption.get_text(" ", strip=True)) if caption else None
-            rows.extend(_parse_table(el, table_club or club))
+    rows, prev_end = [], 0
+    for m in re.finditer(r"<table\b.*?</table>", html, re.S | re.I):
+        club = _club_before(html[prev_end:m.start()])
+        prev_end = m.end()
+        table = BeautifulSoup(m.group(0), "html.parser").find("table")
+        rows.extend(_parse_table(table, club))
     return pd.DataFrame(rows, columns=INJURY_COLUMNS)
 
 

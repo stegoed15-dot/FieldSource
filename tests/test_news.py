@@ -9,6 +9,7 @@ HTML = """
 <h2>Medical room</h2>
 <p>Port Adelaide's star is close.</p>
 <div><img alt="Adelaide Crows logo"></div>
+<!-- <picture><img src="https://x/26_0134_Editorial-GFX_Straps-Badge-Refresh_ADEL_FA_v2-1x.jpg?width=839" alt=""></picture> -->
 <table>
   <tr><th>PLAYER</th><th>INJURY</th><th>ESTIMATED RETURN</th></tr>
   <tr><td>Jordan Dawson</td><td>Hamstring</td><td>2-3 weeks</td></tr>
@@ -16,6 +17,8 @@ HTML = """
   <tr><td>Updated: March 10, 2027</td><td></td><td></td></tr>
 </table>
 <h3>Port Adelaide</h3>
+<!-- <img src="https://x/26_0134_Editorial-GFX_Straps-Badge-Refresh_FREM_FA-1x.jpg?width=1511" alt=""> -->
+<div><img src="https://x/Badge-Refresh_PORT_FA-1x.jpg" alt=""></div>
 <table>
   <tr><th>Player</th><th>Injury</th><th>Estimated return</th></tr>
   <tr><td>Zak Butters</td><td>Ankle</td><td>Season</td></tr>
@@ -31,6 +34,14 @@ def test_parse_injury_list_finds_club_tables():
     assert list(inj.player) == ["Jordan Dawson", "Taylor Walker", "Zak Butters"]
     assert list(inj.club) == ["Adelaide Crows", "Adelaide Crows", "Port Adelaide"]
     assert list(inj.updated) == ["2027-03-10", "2027-03-10", "2026-09-02"]
+
+
+def test_badge_codes():
+    assert news.badge_club("BRIS") == "Brisbane Lions"
+    assert news.badge_club("FREM") == "Fremantle"
+    assert news.badge_club("WCE") == "West Coast Eagles"
+    assert news.badge_club("WB") == "Western Bulldogs"
+    assert news.badge_club("GWS") == "GWS GIANTS"
 
 
 def test_weeks_out():
