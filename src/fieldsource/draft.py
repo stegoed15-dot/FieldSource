@@ -33,8 +33,8 @@ POSITIONS = ("DEF", "MID", "RUC", "FWD")
 
 @dataclass
 class League:
-    teams: int = 8
-    starters: dict = field(default_factory=lambda: {"DEF": 6, "MID": 8, "RUC": 2, "FWD": 6})
+    teams: int = 10
+    starters: dict = field(default_factory=lambda: {"DEF": 5, "MID": 7, "RUC": 1, "FWD": 5})
 
 
 def ages(dob: pd.Series, season: int) -> pd.Series:
