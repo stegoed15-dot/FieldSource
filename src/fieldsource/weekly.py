@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from . import backtest, pipeline
+from . import backtest, draft, pipeline
 from .players import link_fantasy
 from .projections import Weights, prepare, project_round
 
@@ -96,3 +96,31 @@ def run_backtest(seasons: list[int]) -> pd.DataFrame:
     }, indent=2))
     results.to_csv(WEIGHTS_FILE.with_name("weekly_backtest.csv"), index=False)
     return results
+
+
+DRAFT_COLUMNS = {
+    "redraft": ["rank", "given_name", "surname", "team", "positions", "age", "proj_avg", "proj_games",
+                "total", "value", "rank_DEF", "rank_MID", "rank_RUC", "rank_FWD",
+                "last_season_avg", "last_season_games"],
+    "keeper": ["rank", "given_name", "surname", "team", "positions", "age", "y1_avg", "y2_avg", "y3_avg",
+               "y4_avg", "y5_avg", "value", "rank_DEF", "rank_MID", "rank_RUC", "rank_FWD"],
+}
+
+
+def write_draft_rankings(season: int | None = None, league: draft.League = draft.League()) -> list[Path]:
+    linked = linked_players()
+    if linked is None:
+        raise SystemExit("No AFL Fantasy player list in data/players yet; run `fieldsource update` first.")
+    df, _ = load_prepared(linked)
+    season = season or int(df.season.max()) + 1
+    red, keep, curve = draft.rankings(df, linked, season, league)
+    out_dir = Path("data/rankings")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    paths = []
+    for kind, frame in (("redraft", red), ("keeper", keep)):
+        path = out_dir / f"{kind}_{season}.csv"
+        frame[DRAFT_COLUMNS[kind]].round(1).to_csv(path, index_label="player_id")
+        paths.append(path)
+    curve.round(2).to_csv(Path("data/model/age_curve.csv"), index_label="age")
+    log.info("ranked %d players for %d (%d teams, lineup %s)", len(red), season, league.teams, league.starters)
+    return paths
