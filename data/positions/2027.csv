@@ -1,0 +1,786 @@
+club,name,positions
+GWS,"Lachie Ash",DEF
+St Kilda,"Bradley Hill",DEF
+Gold Coast,"John Noble",DEF
+Carlton,"Lachie Whitfield",DEF
+Collingwood,"Josh Daicos",DEF
+St Kilda,"Jack Sinclair",DEF
+Brisbane,"Dayne Zorko",DEF
+Essendon,"Archie Roberts",DEF
+Western Bulldogs,"Bailey Dale",DEF
+Adelaide,"Wayne Milera",DEF
+St Kilda,"Callum Wilkie",DEF
+North Melbourne,"Luke Parker",DEF
+St Kilda,"Sam Flanders",DEF/MID
+Hawthorn,"Jarman Impey",DEF
+Melbourne,"Jake Bowey",DEF
+North Melbourne,"Caleb Daniel",DEF
+Adelaide,"Rory Laird",DEF
+West Coast,"Tom McCarthy",DEF
+Richmond,"Jayden Short",DEF
+Carlton,"Nic Newman",DEF
+Sydney,"Callum Mills",DEF
+Collingwood,"Dan Houston",DEF
+Gold Coast,"Bodhi Uwland",DEF
+North Melbourne,"Nick Blakey",DEF
+Brisbane,"Darcy Wilmot",DEF
+St Kilda,"Marcus Windhager",DEF/MID
+Hawthorn,"James Sicily",DEF
+Geelong,"Lawson Humphries",DEF
+Geelong,"Tanner Bruhn",DEF
+Carlton,"Oliver Florent",DEF
+Port Adelaide,"Kane Farrell",DEF
+Carlton,"Adam Cerra",DEF/MID
+Fremantle,"Jordan Clark",DEF
+Hawthorn,"Karl Amon",DEF
+Fremantle,"Luke Ryan",DEF
+GWS,"Connor Idun",DEF
+Collingwood,"Brayden Maynard",DEF
+Hawthorn,"Josh Battle",DEF
+Geelong,"Tom Stewart",DEF
+Adelaide,"Josh Worrell",DEF
+Western Bulldogs,"Bailey Williams",DEF/MID
+Port Adelaide,"Darcy Byrne-Jones",DEF
+West Coast,"Trent Rivers",DEF
+Hawthorn,"Blake Hardwick",DEF
+West Coast,"Marcus Herbert",DEF
+Fremantle,"Karl Worner",DEF
+Sydney,"Riley Bice",DEF
+Carlton,"Nick Haynes",DEF
+North Melbourne,"Colby McKercher",DEF/FWD
+West Coast,"Liam Duggan",DEF
+Carlton,"Billy Wilson",DEF
+Gold Coast,"Wil Powell",DEF
+Adelaide,"Hugo Hall-Kahan",DEF
+Brisbane,"Jaspa Fletcher",DEF
+GWS,"Joe Fonti",DEF
+Port Adelaide,"Miles Bergman",DEF
+Gold Coast,"Mac Andrew",DEF
+Essendon,"Jacob Farrow",DEF
+Hawthorn,"Noah Mraz",DEF
+Port Adelaide,"Logan Evans",DEF
+Collingwood,"Isaac Quaynor",DEF
+Adelaide,"Oscar Ryan",DEF
+Essendon,"Mason Redman",DEF
+Gold Coast,"Daniel Rioli",DEF
+Gold Coast,"Joel Jeffrey",DEF
+Essendon,"Andrew McGrath",DEF
+Sydney,"Tom McCartin",DEF
+Collingwood,"Jeremy Howe",DEF
+Western Bulldogs,"Connor Budarick",DEF
+Port Adelaide,"Aliir Aliir",DEF
+Essendon,"Jaxon Prior",DEF
+Brisbane,"Ryan Lester",DEF
+Collingwood,"Harry Perryman",DEF
+Geelong,"Zach Guthrie",DEF
+Geelong,"Jhye Clark",DEF
+Essendon,"Keidean Coleman",DEF
+West Coast,"Josh Lindsay",DEF
+North Melbourne,"Cameron Zurhaar",DEF/FWD
+Geelong,"Connor O'Sullivan",DEF
+Fremantle,"Corey Wagner",DEF/MID
+Collingwood,"Sam Swadling",DEF/MID
+Hawthorn,"Josh Weddle",DEF
+Melbourne,"Koltyn Tholstrup",DEF
+North Melbourne,"Luke McDonald",DEF
+Brisbane,"Harris Andrews",DEF
+Gold Coast,"Sam Clohesy",DEF/MID
+GWS,"Harry Himmelberg",DEF
+Carlton,"Lachlan Cowan",DEF
+Western Bulldogs,"Rory Lobb",DEF/RUC
+Melbourne,"Jake Lever",DEF
+Essendon,"Kyle Langford",DEF/FWD
+Richmond,"Nick Vlastuin",DEF
+Melbourne,"Daniel Turner",DEF
+St Kilda,"Jack Silvagni",DEF
+Richmond,"Noah Balta",DEF
+Sydney,"Sam Wicks",DEF
+Carlton,"Jacob Weitering",DEF
+Fremantle,"Heath Chapman",DEF
+Melbourne,"Harrison Petty",DEF/FWD
+Western Bulldogs,"Lachlan Bramble",DEF
+Western Bulldogs,"Lachie Jaques",DEF
+Geelong,"Mark O'Connor",DEF/MID
+Melbourne,"Changkuoth Jiath",DEF
+Adelaide,"Max Michalanney",DEF
+GWS,"Jayden Laverde",DEF
+Essendon,"Zach Reid",DEF
+Hawthorn,"Jack Scrimshaw",DEF
+Richmond,"Ben Miller",DEF
+Brisbane,"Lincoln McCarthy",DEF/FWD
+Melbourne,"Blake Howes",DEF
+West Coast,"Liam Baker",DEF
+Adelaide,"Luke Nankervis",DEF
+Melbourne,"Christian Salem",DEF
+St Kilda,"Hunter Clark",DEF
+Adelaide,"Mark Keane",DEF
+Richmond,"Tom Brown",DEF
+Geelong,"Jordan Ridley",DEF
+Gold Coast,"Sam Collins",DEF
+Fremantle,"Oscar McDonald",DEF
+Geelong,"Sam De Koning",DEF/RUC
+Richmond,"Sam Banks",DEF
+Western Bulldogs,"Michael Sellwood",DEF
+West Coast,"Reuben Ginbey",DEF
+Western Bulldogs,"Jedd Busslinger",DEF
+Brisbane,"Shadeau Brain",DEF
+Hawthorn,"Josh Goater",DEF
+Richmond,"Sam Grlj",DEF
+West Coast,"Tylar Young",DEF
+Carlton,"Wade Derksen",DEF
+West Coast,"Brady Hough",DEF
+St Kilda,"Liam Stocker",DEF
+Fremantle,"Judd McVee",DEF
+Essendon,"Zak Johnson",DEF
+Richmond,"Luke Trainor",DEF
+North Melbourne,"Charlie Comben",DEF
+Adelaide,"Nick Murray",DEF
+Port Adelaide,"Lachie Jones",DEF
+Essendon,"Bailey Banfield",DEF
+Melbourne,"Xavier Lindsay",DEF
+Adelaide,"Harry Cunningham",DEF
+Port Adelaide,"Josh Lai",DEF
+Brisbane,"Noah Answerth",DEF
+Richmond,"Josh Gibcus",DEF
+Hawthorn,"Bailey Macdonald",DEF
+North Melbourne,"Riley Hardeman",DEF
+GWS,"Sam Taylor",DEF
+Western Bulldogs,"Buku Khamis",DEF
+Carlton,"Harry Dean",DEF
+GWS,"James Leake",DEF
+Fremantle,"Brennan Cox",DEF
+Essendon,"Jaxon Artemis",DEF
+Collingwood,"Billy Frampton",DEF
+St Kilda,"Angus Hastie",DEF
+Port Adelaide,"Esava Ratugolea",DEF
+St Kilda,"Liam O'Connell",DEF
+North Melbourne,"Toby Pink",DEF
+North Melbourne,"Darragh Joyce",DEF
+Adelaide,"Hugh Bond",DEF
+Brisbane,"Ty Gallop",DEF
+St Kilda,"Tobie Travaglia",DEF
+West Coast,"Brandon Starcevich",DEF
+Brisbane,"Zane Zakostelsky",DEF/RUC
+Sydney,"Lewis Melican",DEF
+Richmond,"Kye Annand",DEF
+West Coast,"Rhett Bazzo",DEF
+North Melbourne,"Aidan Corr",DEF
+Adelaide,"James Borlase",DEF
+North Melbourne,"Griffin Logue",DEF
+Geelong,"Jack Henry",DEF
+Essendon,"Ben McKay",DEF
+GWS,"Jack Buckley",DEF
+Brisbane,"Darcy Gardiner",DEF
+Essendon,"Lachlan Blakiston",DEF/RUC
+Sydney,"Harry Kyle",DEF
+Western Bulldogs,"James O'Donnell",DEF
+Western Bulldogs,"Jordon Butts",DEF
+Essendon,"Harrison Jones",DEF
+Melbourne,"Bodie Ryan",DEF
+Essendon,"Jayden Nguyen",DEF/FWD
+GWS,"Harrison Oliver",DEF
+Carlton,"Wil Parker",DEF
+Hawthorn,"Tom Barrass",DEF
+Gold Coast,"Oscar Adams",DEF
+Gold Coast,"Charlie Ballard",DEF
+St Kilda,"Alix Tauru",DEF
+Sydney,"William Edwards",DEF
+Sydney,"Joel Hamling",DEF
+GWS,"Toby McMullin",DEF
+Melbourne,"Lukas Cooke",DEF
+Adelaide,"Mitchell Hinge",DEF
+West Coast,"Sandy Brock",DEF
+Fremantle,"Alex Pearce",DEF
+St Kilda,"Anthony Caminiti",DEF/FWD
+Richmond,"Campbell Gray",DEF
+Port Adelaide,"Brandon Zerk-Thatcher",DEF
+Fremantle,"Brandon Walker",DEF
+Western Bulldogs,"Lachlan Carmichael",DEF
+Melbourne,"Xavier Taylor",DEF
+Port Adelaide,"Balyn O'Brien",DEF
+Collingwood,"Darcy Moore",DEF
+Collingwood,"Liam Puncher",DEF
+Port Adelaide,"Harrison Ramm",DEF
+Western Bulldogs,"Luke Cleary",DEF
+West Coast,"Harry Edwards",DEF
+Brisbane,"Archie Spencer",DEF/MID
+Gold Coast,"Avery Thomas",DEF
+Melbourne,"Ben Forster",DEF/MID
+Brisbane,"Ben Murphy",DEF
+North Melbourne,"Blake Thredgold",DEF
+Sydney,"Caylen Murray",DEF/MID
+Essendon,"Cillian Bourke",DEF
+Geelong,"Cillian Burke",DEF
+Port Adelaide,"Clancy Snell",DEF
+West Coast,"Cody Lee",DEF
+Fremantle,"Cooper Simpson",DEF
+Port Adelaide,"Douglas Cochrane",DEF
+St Kilda,"Eamonn Armstrong",DEF
+GWS,"Finnegan Davis",DEF
+Collingwood,"Gus Kennedy",DEF/MID
+Richmond,"Harry Franz",DEF
+Carlton,"Harry O'Farrell",DEF
+Fremantle,"Hugh Davies",DEF
+Brisbane,"Jack Payne",DEF
+North Melbourne,"Jackson Archer",DEF
+GWS,"Jacob Marron",DEF
+GWS,"Jake Eime",DEF/MID
+Fremantle,"Jake Medved",DEF
+West Coast,"Jake Miles-Wrency",DEF
+West Coast,"Jake Soutar",DEF
+St Kilda,"James Barrat",DEF/FWD
+Melbourne,"Jed Adams",DEF
+Port Adelaide,"Josh Sinn",DEF
+Fremantle,"Joshua Draper",DEF
+Brisbane,"Kai Parker",DEF
+St Kilda,"Kobe McDonald",DEF
+St Kilda,"Kye Fincher",DEF/MID
+North Melbourne,"Lachy Brewer",DEF
+Geelong,"Lennox Hofmann",DEF
+Essendon,"Lewis Hayes",DEF
+Gold Coast,"Liam Jones",DEF
+Melbourne,"Lochie Burrows",DEF/MID
+West Coast,"Lucca Grego",DEF
+Brisbane,"Luke Lloyd",DEF
+Sydney,"Mason McGroder",DEF
+Melbourne,"Mitchell Harris",DEF
+Essendon,"Nathan Kreuger",DEF
+Melbourne,"Oscar Berry",DEF
+GWS,"Oskar Taylor",DEF
+Sydney,"Patrick Snell",DEF/FWD
+Collingwood,"Reef McInnes",DEF
+Sydney,"Riak Andrew",DEF
+Melbourne,"Ricky Mentha",DEF/FWD
+Western Bulldogs,"Sam Devers",DEF
+Adelaide,"Sam Tassone",DEF/MID
+Collingwood,"Tew Jiath",DEF
+Brisbane,"Tom Doedee",DEF
+Essendon,"Tyler Sellers",DEF
+West Coast,"Tyrell Dewar",DEF/MID
+St Kilda,"Tyson Bradley",DEF
+Port Adelaide,"Wil Antrobus",DEF
+Western Bulldogs,"Will Darcy",DEF/FWD
+Adelaide,"Xavier Ladbrook",DEF/FWD
+Geelong,"Bailey Smith",MID
+Collingwood,"Nick Daicos",MID
+North Melbourne,"Harry Sheezel",MID
+Adelaide,"Jordan Dawson",MID
+Sydney,"Errol Gulden",MID
+Brisbane,"Will Ashcroft",MID
+Sydney,"Isaac Heeney",MID
+St Kilda,"Nasiah Wanganeen-Milera",MID
+Western Bulldogs,"Zak Butters",MID
+Hawthorn,"Zach Merrett",MID
+Western Bulldogs,"Marcus Bontempelli",MID
+Geelong,"Max Holmes",MID
+Collingwood,"Lachie Neale",MID
+Gold Coast,"Noah Anderson",MID
+Western Bulldogs,"Ed Richards",MID
+Gold Coast,"Matt Rowell",MID
+Carlton,"Sam Walsh",MID
+Adelaide,"Izak Rankine",MID
+GWS,"Clayton Oliver",MID
+Port Adelaide,"Jason Horne-Francis",MID
+GWS,"Finn Callaghan",MID
+Richmond,"Tim Taranto",MID
+Melbourne,"Kysaiah Pickett",MID
+Fremantle,"Andrew Brayshaw",MID
+Brisbane,"Josh Dunkley",MID
+Fremantle,"Caleb Serong",MID
+Sydney,"Chad Warner",MID
+Carlton,"Patrick Cripps",MID
+Adelaide,"Sam Berry",MID
+Melbourne,"Tom Sparrow",MID
+Port Adelaide,"Jase Burgoyne",MID
+Carlton,"George Hewett",MID
+Melbourne,"Jack Steele",MID
+St Kilda,"Hugo Garcia",MID
+North Melbourne,"Luke Davies-Uniacke",MID
+Essendon,"Will Setterfield",MID
+Hawthorn,"Jai Newcombe",MID
+Western Bulldogs,"Matthew Kennedy",MID
+Carlton,"Blake Acres",MID
+West Coast,"Tim Kelly",MID
+Sydney,"Justin McInerney",MID
+Richmond,"Jack Ross",MID
+Hawthorn,"Josh Ward",MID
+Collingwood,"Jack Crisp",MID
+Fremantle,"Shai Bolton",MID
+Carlton,"Jagga Smith",MID
+North Melbourne,"Jy Simpkin",MID
+Hawthorn,"Will Day",MID
+Essendon,"Darcy Parish",MID
+Western Bulldogs,"Ryley Sanders",MID
+Port Adelaide,"Connor Rozee",MID
+Geelong,"Oliver Dempsey",MID
+Gold Coast,"Scott Pendlebury",MID
+Geelong,"James Worpel",MID
+North Melbourne,"Elijah Tsatas",MID
+Hawthorn,"Massimo D'Ambrosio",MID
+West Coast,"Harley Reid",MID
+Adelaide,"James Peatling",MID
+Carlton,"Cooper Lord",MID
+Port Adelaide,"Ollie Wines",MID
+Brisbane,"Levi Ashcroft",MID
+St Kilda,"Jack Macrae",MID
+Port Adelaide,"Willem Drew",MID
+Hawthorn,"Cam Mackenzie",MID
+Melbourne,"Ed Langdon",MID
+Essendon,"Sam Durham",MID
+Melbourne,"Joel Fitzgerald",MID
+Brisbane,"Jarrod Berry",MID
+West Coast,"Oliver Francou",MID
+Essendon,"Jye Caldwell",MID
+West Coast,"Deven Robertson",MID
+Hawthorn,"Conor Nash",MID
+North Melbourne,"Dylan Stephens",MID
+GWS,"Harvey Thomas",MID
+Adelaide,"Billy Dowling",MID
+West Coast,"Elliot Yeo",MID
+Hawthorn,"Harry Morrison",MID
+Fremantle,"Hayden Young",MID
+Sydney,"Jai Serong",MID
+North Melbourne,"Finn O'Sullivan",MID
+Carlton,"Oliver Hollands",MID
+West Coast,"Willem Duursma",MID
+St Kilda,"Mason Wood",MID
+North Melbourne,"George Wardlaw",MID
+Brisbane,"Hugh McCluggage",MID
+Richmond,"Patrick Retschko",MID
+Geelong,"Tom Atkins",MID
+Essendon,"Jack Bowes",MID
+Sydney,"Angus Sheldrick",MID
+Richmond,"Kane McAuliffe",MID
+Adelaide,"Daniel Curtin",MID
+Fremantle,"Neil Erasmus",MID
+Sydney,"Matt Roberts",MID
+Adelaide,"Brayden Cook",MID
+Richmond,"Jacob Hopper",MID
+St Kilda,"Hugh Boxshall",MID
+West Coast,"Ryan Maric",MID
+Essendon,"Xavier Duursma",MID
+St Kilda,"Ryan Byrnes",MID
+Fremantle,"Matthew Johnson",MID
+Collingwood,"Edward Allan",MID
+Richmond,"Nathan O'Driscoll",MID
+Melbourne,"Harvey Langford",MID
+Carlton,"Campbell Chesser",MID
+GWS,"Harry Rowston",MID
+GWS,"Ryan Angwin",MID
+North Melbourne,"Tom Blamires",MID
+Gold Coast,"Beau Addinsall",MID
+Brisbane,"Bruce Reville",MID
+Adelaide,"Isaac Cumming",MID
+Gold Coast,"Alex Davies",MID
+Geelong,"Oisin Mullin",MID
+Collingwood,"Roan Steele",MID
+Richmond,"Sam Cumming",MID
+Sydney,"James Jordon",MID
+Fremantle,"Jaeger O'Meara",MID
+GWS,"Xavier O'Halloran",MID
+Gold Coast,"Zeke Uwland",MID
+Carlton,"Matthew Carroll",MID
+St Kilda,"Sam Marshall",MID
+Gold Coast,"Lachie Weller",MID
+St Kilda,"Charlie Banfield",MID
+Essendon,"Brayden Fiorini",MID
+Western Bulldogs,"Sam Davidson",MID
+Adelaide,"Charlie Edwards",MID
+West Coast,"Hamish Davis",MID
+Port Adelaide,"Jacob Wehr",MID
+Gold Coast,"Jai Murray",MID
+Brisbane,"James Tunstill",MID
+Port Adelaide,"Ewan Mackinlay",MID
+West Coast,"Bo Allan",MID
+Melbourne,"Jai Culley",MID
+Gold Coast,"Ben Jepson",MID
+Richmond,"Judson Clarke",MID
+Brisbane,"Daniel Annable",MID
+GWS,"Jack Ough",MID
+Essendon,"Max Kondogiannis",MID
+Fremantle,"Adam Sweid",MID
+Hawthorn,"Albert Macgowan",MID
+GWS,"Andrio Sousa",MID
+Port Adelaide,"Angus White",MID
+Brisbane,"Archie van Dyk",MID
+Essendon,"Blake Justice",MID
+Geelong,"Charlie Robbins",MID
+Carlton,"Cody Walker",MID
+Western Bulldogs,"Cooper Craig-Peters",MID
+Hawthorn,"Cooper Hodge",MID
+Essendon,"Ethan Drever",MID
+GWS,"Ethan Matthews",MID
+North Melbourne,"George Gale",MID
+Geelong,"Harley Barker",MID
+Hawthorn,"Harper Banfield",MID
+Essendon,"Harvie Cooke",MID
+West Coast,"Heath Mellody",MID
+Geelong,"Hunter Holmes",MID
+West Coast,"Jack Viney",MID
+Brisbane,"Jackson Phillips",MID
+Carlton,"Jackson Watkins",MID
+GWS,"James Bell",MID
+Fremantle,"Jaren Carr",MID
+Sydney,"Jevan Phillipou",MID
+Collingwood,"Jordan Knapp",MID
+GWS,"Josh Kelly",MID
+Richmond,"Josh Smillie",MID
+Melbourne,"Kaie Sullivan",MID
+Gold Coast,"Koby Coulson",MID
+Brisbane,"Kodah Edwards",MID
+Geelong,"Lachlan Hicks",MID
+Gold Coast,"Leo Steed",MID
+Hawthorn,"Matthew LeRay",MID
+Geelong,"Max Downes",MID
+Geelong,"Nicholas Driscoll",MID
+Richmond,"Noah Williams",MID
+Brisbane,"Reece Torrent",MID
+Western Bulldogs,"Riley Garcia",MID
+Adelaide,"Toby Krasna",MID
+Fremantle,"Toby Whan",MID
+GWS,"Tom Green",MID
+Collingwood,"Tyan Prindable",MID
+Gold Coast,"Zak Evans",MID
+Melbourne,"Max Gawn",RUC
+Fremantle,"Luke Jackson",RUC
+Sydney,"Brodie Grundy",RUC
+North Melbourne,"Tristan Xerri",RUC
+Collingwood,"Darcy Cameron",RUC
+Essendon,"Vigo Visentini",RUC
+Western Bulldogs,"Tim English",RUC
+Adelaide,"Lachlan McAndrew",RUC
+West Coast,"Bailey J. Williams",RUC
+Geelong,"Rowan Marshall",RUC
+Richmond,"Toby Nankervis",RUC
+Port Adelaide,"Jordon Sweet",RUC
+Hawthorn,"Lloyd Meek",RUC
+Gold Coast,"Ned Moyle",RUC
+Richmond,"Kieren Briggs",RUC
+Carlton,"Marc Pittonet",RUC
+Sydney,"Peter Ladhams",RUC
+Essendon,"Peter Wright",FWD/RUC
+Collingwood,"Flynn Riley",RUC
+St Kilda,"Tom De Koning",RUC
+Gold Coast,"Jarrod Witts",RUC
+Brisbane,"Sam Draper",RUC
+Geelong,"Mark Blicavs",MID/RUC
+Essendon,"Nick Bryan",RUC
+Adelaide,"Reilly O'Brien",RUC
+GWS,"Jake Riccardi",FWD/RUC
+Brisbane,"Darcy Fort",RUC
+West Coast,"Matt Flynn",RUC
+Geelong,"Mitchell Edwards",RUC
+Hawthorn,"Ned Reeves",RUC
+Carlton,"Liam Reidy",RUC
+GWS,"Leek Aleer",RUC
+Sydney,"William Green",RUC
+Port Adelaide,"Alex Van Wyk",RUC
+Fremantle,"Mason Cox",FWD/RUC
+Collingwood,"Oscar Steene",RUC
+Adelaide,"Toby Murray",FWD/RUC
+Fremantle,"Sean Darcy",RUC
+North Melbourne,"Samson Ryan",RUC
+Port Adelaide,"Dante Visentini",RUC
+Melbourne,"Max Heath",RUC
+North Melbourne,"Wil Dawson",RUC
+North Melbourne,"Taylor Goad",RUC
+Western Bulldogs,"Louis Emmett",FWD/RUC
+Western Bulldogs,"Hudson O'Keeffe",FWD/RUC
+Fremantle,"Aiden Riddle",RUC
+St Kilda,"Alex Dodson",RUC
+GWS,"Alex Mirkov",RUC
+Hawthorn,"Benji Van Rooyen",RUC
+Essendon,"Boston Dowling",FWD/RUC
+Western Bulldogs,"Caleb May",RUC
+Carlton,"Ethan Herbert",RUC
+Richmond,"Harry Van Hattum",RUC
+Geelong,"Jacob Molier",RUC
+Carlton,"Jai Leach",RUC
+Geelong,"Joe Pike",RUC
+St Kilda,"Lewis Houndsome",RUC
+GWS,"Logan Smith",RUC
+Gold Coast,"Max Knobel",RUC
+Melbourne,"Max Mapley",RUC
+GWS,"Nicholas Madden",RUC
+Richmond,"Patrick Carr",RUC
+Geelong,"Toby Conway",RUC
+Collingwood,"Zac McCarthy",FWD/RUC
+St Kilda,"Max Hall",MID/FWD
+Brisbane,"Zac Bailey",MID/FWD
+Gold Coast,"Touk Miller",MID/FWD
+Geelong,"Toby Greene",MID/FWD
+Hawthorn,"Connor Macdonald",FWD
+Collingwood,"Jordan De Goey",MID/FWD
+St Kilda,"Darcy Wilson",MID/FWD
+Port Adelaide,"Joe Richards",FWD
+Gold Coast,"Christian Petracca",MID/FWD
+Hawthorn,"Jack Ginnivan",FWD
+Fremantle,"Murphy Reid",FWD
+Fremantle,"Josh Treacy",FWD
+Geelong,"Jeremy Cameron",FWD
+Sydney,"Jesse Dattoli",FWD
+Geelong,"Gryan Miers",FWD
+Hawthorn,"Dylan Moore",FWD
+West Coast,"Jack Graham",MID/FWD
+Geelong,"Shaun Mannagh",FWD
+Western Bulldogs,"Joel Freijah",MID/FWD
+Collingwood,"Patrick Lipinski",MID/FWD
+Brisbane,"Logan Morris",FWD
+Hawthorn,"Jack Gunston",FWD
+Collingwood,"Lachie Schultz",FWD
+Carlton,"Ben Ainsworth",FWD
+Adelaide,"Alex Neal-Bullen",FWD
+GWS,"Brent Daniels",MID/FWD
+Sydney,"James Rowbottom",MID/FWD
+Port Adelaide,"Mitch Georgiades",FWD
+Carlton,"Will Hayward",FWD
+West Coast,"Jake Waterman",FWD
+Collingwood,"Ned Long",MID/FWD
+Adelaide,"Riley Thilthorpe",FWD
+North Melbourne,"Tom Powell",FWD
+Essendon,"Dyson Sharp",MID/FWD
+Adelaide,"Josh Rachele",FWD
+Melbourne,"Kade Chandler",FWD
+West Coast,"Milan Murdock",FWD
+Sydney,"Braeden Campbell",FWD
+Brisbane,"Cam Rayner",FWD
+Sydney,"Jake Lloyd",FWD
+North Melbourne,"Paul Curtis",FWD
+Sydney,"Charlie Curnow",FWD
+Carlton,"Harry McKay",FWD
+St Kilda,"Mattaes Phillipou",MID/FWD
+Hawthorn,"Nick Watson",FWD
+Adelaide,"Darcy Fogarty",FWD
+Adelaide,"Jake Soligo",MID/FWD
+Brisbane,"Kai Lohmann",FWD
+Geelong,"Shannon Neale",FWD
+Sydney,"Tom Papley",FWD
+Brisbane,"Charlie Cameron",FWD
+Hawthorn,"Mitch Lewis",FWD
+St Kilda,"Jake Stringer",FWD
+Adelaide,"Ben Keays",FWD
+Melbourne,"Bayley Fritsch",FWD
+GWS,"Stephen Coniglio",MID/FWD
+Carlton,"Francis Evans",FWD
+Collingwood,"Daniel McStay",FWD
+Melbourne,"Jacob van Rooyen",FWD
+Richmond,"Rhyan Mansell",FWD
+Western Bulldogs,"Sam Darcy",FWD
+Richmond,"Sam Lalor",MID/FWD
+Collingwood,"Beau McCreery",FWD
+Western Bulldogs,"Aaron Naughton",FWD
+Carlton,"Brodie Kemp",FWD
+Carlton,"Matthew Cottrell",FWD
+St Kilda,"Mitch Owens",FWD
+Essendon,"Sullivan Robey",MID/FWD
+Fremantle,"Tobyn Murray",FWD
+GWS,"Phoenix Gothard",FWD
+Fremantle,"Patrick Voss",FWD
+Port Adelaide,"Jack Lukosius",MID/FWD
+Fremantle,"Jye Amiss",FWD
+GWS,"Toby Bedford",MID/FWD
+GWS,"Aaron Cadman",FWD
+North Melbourne,"Cooper Trembath",FWD
+Geelong,"Patrick Dangerfield",FWD
+Essendon,"Archie Perkins",FWD
+Richmond,"Seth Campbell",FWD
+North Melbourne,"Jack Darling",FWD
+Hawthorn,"Mabior Chol",FWD
+Fremantle,"Michael Frederick",FWD
+Fremantle,"Jeremy Sharp",MID/FWD
+Essendon,"Nate Caddy",FWD
+Gold Coast,"Sam Butler",MID/FWD
+Gold Coast,"Bailey Humphrey",FWD
+Hawthorn,"Max Beattie",FWD
+Carlton,"Mitch McGovern",FWD
+North Melbourne,"Nick Larkey",FWD
+Collingwood,"Tim Membrey",FWD
+Collingwood,"Angus Anderson",FWD
+Western Bulldogs,"Rhylee West",FWD
+Melbourne,"Caleb Windsor",MID/FWD
+Geelong,"Oliver Henry",FWD
+Gold Coast,"Leonardo Lombard",FWD
+Melbourne,"Harry Sharp",FWD
+Sydney,"Logan McDonald",FWD
+Geelong,"Jack Martin",FWD
+St Kilda,"Cooper Sharman",FWD
+Collingwood,"Jamie Elliott",FWD
+West Coast,"Tom Cole",FWD
+Hawthorn,"Jack Dalton",FWD
+North Melbourne,"Charlie Spargo",FWD
+GWS,"Callum Brown",FWD
+Melbourne,"Bailey Laurie",FWD
+Essendon,"Angus Clarke",MID/FWD
+Western Bulldogs,"Arthur Jones",FWD
+Brisbane,"Eric Hipwood",FWD
+Sydney,"Mitch Knevitt",MID/FWD
+St Kilda,"Jack Higgins",FWD
+Adelaide,"Zac Taylor",FWD
+Western Bulldogs,"Cooper Hynes",MID/FWD
+Collingwood,"Harvey Harrison",FWD
+Richmond,"Hugo Ralphsmith",MID/FWD
+Port Adelaide,"Joe Berry",FWD
+Port Adelaide,"Jack Watkins",MID/FWD
+Port Adelaide,"Xavier Bamert",FWD
+Western Bulldogs,"Cody Weightman",FWD
+Hawthorn,"Oliver Greeves",FWD
+Sydney,"Billy Cootee",FWD
+Gold Coast,"Ben Long",FWD
+Sydney,"Caiden Cleary",FWD
+Brisbane,"Conor McKenna",FWD
+Port Adelaide,"Corey Durdin",FWD
+Port Adelaide,"Todd Marshall",FWD
+Sydney,"Tom Hanily",FWD
+Hawthorn,"Calsher Dear",FWD
+Carlton,"Joel Amartey",FWD
+St Kilda,"Campbell Lake",FWD
+Geelong,"Jay Polkinghorne",FWD
+Port Adelaide,"Christian Moraes",FWD
+Carlton,"Jack Ison",FWD
+Richmond,"Steely Green",FWD
+Richmond,"Tom Lynch",FWD
+Essendon,"Archer Day-Wicks",FWD
+Collingwood,"Jesse Hogan",FWD
+Richmond,"Mykelti Lefau",FWD
+Gold Coast,"Aidan Schubert",FWD
+Brisbane,"Oscar Allen",FWD
+Hawthorn,"Ben King",FWD
+Carlton,"Talor Byrne",FWD
+St Kilda,"Liam Henry",FWD
+Richmond,"Taj Hotton",MID/FWD
+Gold Coast,"Will Graham",MID/FWD
+Adelaide,"Callum Ah Chee",FWD
+West Coast,"Jobe Shanahan",FWD
+Western Bulldogs,"Josh Dolan",FWD
+St Kilda,"Dan Butler",FWD
+Hawthorn,"Cameron Nairn",MID/FWD
+West Coast,"Tom Gross",FWD
+North Melbourne,"Zac Banch",FWD
+Gold Coast,"Lachlan Gulbin",FWD
+Fremantle,"Isaiah Dudley",FWD
+Port Adelaide,"Luke Pedlar",FWD
+GWS,"Cody Angove",FWD
+Sydney,"Hayden McLean",FWD
+Gold Coast,"Jed Walter",FWD
+Western Bulldogs,"Finn Maginness",MID/FWD
+Carlton,"Ashton Moir",FWD
+GWS,"Max Gruzewski",FWD
+Melbourne,"Brody Mihocek",FWD
+West Coast,"Elijah Hewett",MID/FWD
+Port Adelaide,"Jack Whitlock",FWD
+Gold Coast,"Ethan Read",FWD
+Geelong,"Brad Close",FWD
+West Coast,"Cooper Duff-Tytler",FWD
+St Kilda,"Liam Ryan",FWD
+Geelong,"Oliver Wiltshire",FWD
+Western Bulldogs,"Will Lewis",FWD
+Richmond,"Jasper Alger",FWD
+North Melbourne,"Jacob Konstanty",FWD
+Sydney,"Malcolm Rosas",FWD
+Western Bulldogs,"Luke Kennedy",FWD
+Essendon,"Archer May",FWD
+Adelaide,"Finnbar Maley",FWD
+Essendon,"Isaac Kako",FWD
+Western Bulldogs,"Laitham Vandermeer",FWD
+GWS,"Josaia Delana",FWD
+GWS,"Riley Hamilton",FWD
+Hawthorn,"William McCabe",MID/FWD
+Melbourne,"Matthew Jefferson",FWD
+Richmond,"Zane Peucker",FWD
+Melbourne,"Paddy Cross",MID/FWD
+Port Adelaide,"Tom Cochrane",FWD
+Gold Coast,"Jake Rogers",FWD
+North Melbourne,"Lachy Dovaston",FWD
+Collingwood,"Charlie West",FWD
+Port Adelaide,"Isaac Keeler",FWD
+Collingwood,"Jack Buller",FWD
+West Coast,"Jack Hutchinson",FWD
+Essendon,"Rhys Unwin",FWD
+Essendon,"Hussien El Achkar",FWD
+Sydney,"Corey Warner",FWD
+Western Bulldogs,"Jordan Croft",FWD
+GWS,"Oliver Hannaford",FWD
+Richmond,"Jonty Faull",FWD
+Richmond,"Noah Roberts-Thomson",FWD
+Gold Coast,"Jamarra Ugle-Hagan",FWD
+Melbourne,"Zane Duursma",FWD
+St Kilda,"Max Ramsden",FWD
+Collingwood,"William Hayes",FWD
+West Coast,"Archer Reid",FWD
+Richmond,"Maurice Rioli",FWD
+Melbourne,"Latrelle Pickett",FWD
+Adelaide,"Archie Ludowyke",FWD
+West Coast,"Jacob Newton",FWD
+Port Adelaide,"Mitch Zadow",FWD
+West Coast,"Malakai Champion",FWD
+Gold Coast,"Dylan Patterson",FWD
+North Melbourne,"Matt Whitlock",FWD
+Fremantle,"Christopher Scerri",FWD
+Richmond,"Tom Burton",FWD
+Melbourne,"Luker Kentfield",FWD
+Melbourne,"Will McLachlan",FWD
+Brisbane,"Cody Curtin",FWD
+Gold Coast,"Jy Farrar",FWD
+Hawthorn,"Matt Hill",FWD
+Gold Coast,"Caleb Lewis",FWD
+Richmond,"Harry Armstrong",FWD
+St Kilda,"Max King",FWD
+Sydney,"Max King",FWD
+North Melbourne,"Aidan McCartney",FWD
+Geelong,"Anthony Long",MID/FWD
+Essendon,"Archie Elliott",FWD
+Richmond,"Arki Butler",MID/FWD
+Sydney,"Brady Wright",FWD
+Richmond,"Cameron Maynard",FWD
+Fremantle,"Charlie Nicholls",FWD
+Adelaide,"Cody Templeton",MID/FWD
+GWS,"Darcy Jones",FWD
+Fremantle,"Dominic Bedendo",FWD
+Gold Coast,"Elliott Himmelberg",FWD
+West Coast,"Finlay Macrae",MID/FWD
+Fremantle,"Finlay Yeo",MID/FWD
+West Coast,"Fred Rodriguez",FWD
+Port Adelaide,"Gabriel Patterson",MID/FWD
+Fremantle,"George Dimer",FWD
+St Kilda,"Gustavo Teixeira",MID/FWD
+Collingwood,"Harry DeMattia",MID/FWD
+Carlton,"Harvey Spawton-Guy",FWD
+Brisbane,"Henry Smith",FWD
+North Melbourne,"Hugo Mikunda",MID/FWD
+Adelaide,"Indy Cotton",FWD
+Essendon,"Jack Pickett",FWD
+Western Bulldogs,"Jack Riding",MID/FWD
+Collingwood,"Jai Saxena",FWD
+Geelong,"Jesse Mellor",FWD
+Carlton,"Jesse Motlop",FWD
+GWS,"Kallan Dawson",FWD
+Fremantle,"Kane Johnston",FWD
+Hawthorn,"Keenan Boi",MID/FWD
+Western Bulldogs,"Khaled El Souki",FWD
+Brisbane,"Koby Evans",FWD
+Collingwood,"Koby LeCras",FWD
+St Kilda,"Lance Collard",FWD
+Fremantle,"Leon Kickett",MID/FWD
+Sydney,"Liam Hetherton",FWD
+Carlton,"Marcus Prasad",FWD
+Adelaide,"Mitchell Marsh",FWD
+GWS,"Nathan Wardius",FWD
+Sydney,"Ned Bowman",FWD
+Essendon,"Nic Martin",MID/FWD
+Sydney,"Noah Chamberlain",FWD
+West Coast,"Noah Long",FWD
+North Melbourne,"Oliver Griffin",FWD
+North Melbourne,"River Stevens",MID/FWD
+Carlton,"Rob Monahan",FWD
+West Coast,"Sam Allen",MID/FWD
+Collingwood,"Sam Gayfer",FWD
+Port Adelaide,"Sam Powell-Pepper",FWD
+North Melbourne,"Seb Marsic",FWD
+Adelaide,"Sid Draper",MID/FWD
+Collingwood,"Sonny Smiler",FWD
+Brisbane,"Tai Hayes",MID/FWD
+Melbourne,"Thomas Matthews",FWD
+Richmond,"Tom Sims",FWD
+West Coast,"Tylah Williams",MID/FWD
+Port Adelaide,"Wil Malady",FWD
+Geelong,"Zach Stevens",FWD

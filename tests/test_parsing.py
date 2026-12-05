@@ -55,3 +55,30 @@ def test_parse_squiggle_games_fills_missing_columns():
 def test_parse_fantasy_positions():
     df = fantasy.parse_players([{"id": 9, "first_name": "Max", "last_name": "Gawn", "positions": [3, 4]}])
     assert df.iloc[0].positions == "RUC/FWD"
+
+
+def test_apply_season_positions_swaps_positions_and_clubs():
+    players = pd.DataFrame([
+        {"fantasy_id": 1, "first_name": "Harry", "last_name": "Sheezel", "squad_id": 100,
+         "positions": "DEF/MID", "dob": "2004-10-13", "cost": 1},
+        {"fantasy_id": 2, "first_name": "Toby", "last_name": "Greene", "squad_id": 1010,
+         "positions": "FWD", "dob": "1993-12-25", "cost": 1},
+        {"fantasy_id": 3, "first_name": "Jeremy", "last_name": "Cameron", "squad_id": 70,
+         "positions": "FWD", "dob": "1993-04-01", "cost": 1},
+        {"fantasy_id": 5, "first_name": "Gryan", "last_name": "Miers", "squad_id": 70,
+         "positions": "FWD", "dob": "1999-02-01", "cost": 1},
+        {"fantasy_id": 4, "first_name": "Retired", "last_name": "Player", "squad_id": 70,
+         "positions": "MID", "dob": "1990-01-01", "cost": 1},
+    ])
+    official = pd.DataFrame([
+        {"club": "North Melbourne", "name": "Harry Sheezel", "positions": "MID"},
+        {"club": "Geelong", "name": "Toby Greene", "positions": "MID/FWD"},
+        {"club": "Geelong", "name": "Jeremy Cameron", "positions": "FWD"},
+        {"club": "Geelong", "name": "Gryan Miers", "positions": "FWD"},
+        {"club": "Geelong", "name": "New Draftee", "positions": "MID"},
+    ])
+    out = fantasy.apply_season_positions(players, official).set_index("fantasy_id")
+    assert sorted(out.index) == [1, 2, 3, 5]  # not on the new list: dropped
+    assert out.loc[1, "positions"] == "MID"
+    assert out.loc[2, "positions"] == "FWD/MID"  # kept position stays first
+    assert out.loc[2, "squad_id"] == 70  # moved to Geelong
