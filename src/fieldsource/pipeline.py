@@ -33,6 +33,13 @@ def update_fixture(year: int, s) -> pd.DataFrame:
     return games
 
 
+def update_matches(year: int, s) -> pd.DataFrame:
+    matches = afl.fetch_matches(year, s)
+    if not matches.empty:
+        matches.to_csv(_path("matches", f"matches_{year}.csv"), index=False)
+    return matches
+
+
 def update_player_stats(year: int, s, limit: int | None = None) -> pd.DataFrame:
     """Add stats for every finished match of `year` not already stored."""
     matches = afl.fetch_matches(year, s)
@@ -81,6 +88,20 @@ def check_scoring(stats: pd.DataFrame) -> float:
     return float((fantasy_points(known) == known["afl_fantasy_points"]).mean())
 
 
+def load(kind: str) -> pd.DataFrame:
+    files = sorted((DATA / kind).glob("*.csv"))
+    return pd.concat([pd.read_csv(f) for f in files], ignore_index=True) if files else pd.DataFrame()
+
+
+def next_round(matches: pd.DataFrame) -> tuple[int, int]:
+    """The first round, in season order, that has a match not yet played."""
+    todo = matches[matches.status != "CONCLUDED"].sort_values(["season", "round"])
+    if todo.empty:
+        last = matches.sort_values(["season", "round"]).iloc[-1]
+        return int(last.season), int(last["round"]) + 1
+    return int(todo.iloc[0].season), int(todo.iloc[0]["round"])
+
+
 def build_sqlite(db_path: Path = DATA / "fieldsource.db") -> Path:
     """Load every CSV under data/ into one SQLite file for local querying."""
     with sqlite3.connect(db_path) as con:
@@ -96,6 +117,8 @@ def run(stats_seasons: list[int], fixture_seasons: list[int], limit: int | None 
     s = session()
     for year in fixture_seasons:
         update_fixture(year, s)
+        if year not in stats_seasons:
+            update_matches(year, s)
     for year in stats_seasons:
         stats = update_player_stats(year, s, limit)
         if not stats.empty:
