@@ -18,6 +18,10 @@ def main(argv: list[str] | None = None) -> None:
     up.add_argument("--fixture-seasons", type=int, nargs="+", default=[year, year + 1])
     up.add_argument("--limit", type=int, help="fetch at most this many new matches per season (testing)")
 
+    hi = sub.add_parser("history", help="backfill older seasons and club lists (dates of birth, draft picks)")
+    hi.add_argument("--stats-seasons", type=int, nargs="*", default=[])
+    hi.add_argument("--details-seasons", type=int, nargs="*", default=[year, year + 1])
+
     sub.add_parser("news", help="injury list and named teams for the next round -> data/news/")
 
     sub.add_parser("build-db", help="load data/ CSVs into data/fieldsource.db (SQLite)")
@@ -38,6 +42,8 @@ def main(argv: list[str] | None = None) -> None:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     if args.command == "update":
         pipeline.run(args.stats_seasons, args.fixture_seasons, args.limit)
+    elif args.command == "history":
+        pipeline.history(args.stats_seasons, args.details_seasons)
     elif args.command == "news":
         print(weekly.write_news())
     elif args.command == "build-db":
