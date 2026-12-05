@@ -1,3 +1,6 @@
+"use client";
+
+import Link from "next/link";
 import { club } from "@/lib/clubs";
 
 const POS = ["DEF", "MID", "RUC", "FWD"];
@@ -39,8 +42,18 @@ export function TrendArrow({ dir, note }: { dir: unknown; note: unknown }) {
   );
 }
 
-export default function PlayerCell({ given, surname, team, positions, trend, trendNote, opponent }: {
-  given: unknown; surname: unknown; team: unknown; positions: unknown;
+/** Link to a player's profile page. Remembers that he came from a list so Back returns there. */
+export function PlayerLink({ id, children, className }: { id: unknown; children: React.ReactNode; className?: string }) {
+  return (
+    <Link href={`/player/${encodeURIComponent(String(id))}`} className={`player-link${className ? " " + className : ""}`}
+      onClick={() => { try { sessionStorage.setItem("fs-from-list", "1"); } catch {} }}>
+      {children}
+    </Link>
+  );
+}
+
+export default function PlayerCell({ id, given, surname, team, positions, trend, trendNote, opponent }: {
+  id: unknown; given: unknown; surname: unknown; team: unknown; positions: unknown;
   trend?: unknown; trendNote?: unknown; opponent?: unknown;
 }) {
   return (
@@ -48,7 +61,7 @@ export default function PlayerCell({ given, surname, team, positions, trend, tre
       <Avatar given={given} surname={surname} team={team} />
       <div className="player-text">
         <div className="name">
-          {String(given ?? "")} {String(surname ?? "")} <TrendArrow dir={trend} note={trendNote} />
+          <PlayerLink id={id}>{String(given ?? "")} {String(surname ?? "")}</PlayerLink> <TrendArrow dir={trend} note={trendNote} />
         </div>
         <div className="meta">
           <ClubChip team={team} />
