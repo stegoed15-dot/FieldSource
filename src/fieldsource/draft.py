@@ -33,7 +33,7 @@ POSITIONS = ("DEF", "MID", "RUC", "FWD")
 
 @dataclass
 class League:
-    teams: int = 8
+    teams: int = 10
     starters: dict = field(default_factory=lambda: {"DEF": 6, "MID": 8, "RUC": 2, "FWD": 6})
 
 
