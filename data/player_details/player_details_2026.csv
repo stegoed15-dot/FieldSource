@@ -64,7 +64,7 @@ season,team,player_id,given_name,surname,dob,draft_year,draft_type,draft_pick,de
 2026,Brisbane Lions,CD_I1027985,Luke,Lloyd,2005-08-08,2026,Rookie Elevation,31,,193,KEY_DEFENDER,St Paul's McKinnon JFC (Vic)/Sandringham U18
 2026,Brisbane Lions,CD_I1028019,Logan,Morris,2005-05-10,2023,National Draft,31,2024,191,KEY_FORWARD,Werribee Districts (Vic)/Western U18
 2026,Brisbane Lions,CD_I1028105,Shadeau,Brain,2004-02-13,2022,Cat B Rookie,,2024,183,MEDIUM_DEFENDER,Finley (NSW)/Noosa (Qld)
-2026,Brisbane Lions,CD_I1028520,Sam,Marshall,2006-01-19,2024,National Draft,25,2025,185,MIDFIELDER,Kawana Park JAFC/Sandringham U18/Brisbane Lions Academy
+2026,Brisbane Lions,CD_I1028520,Sam,Marshall,2006-01-19,2024,National Draft,25,2025,185,MIDFIELDER,Kawana Park JAFC (Vic)/Sandringham U18/Brisbane Lions Academy U18/Brisbane
 2026,Brisbane Lions,CD_I1028560,Levi,Ashcroft,2006-12-18,2024,Father/Son,5,2025,181,MIDFIELDER,St Kilda City Junior Football Club (Vic)/Sandringham U18
 2026,Brisbane Lions,CD_I1029326,Daniel,Annable,2007-04-05,2025,National Draft,6,2026,184,MIDFIELDER,Redland-Victoria Point (Qld)/Brisbane Lions Academy U18
 2026,Brisbane Lions,CD_I1029405,Will,McLachlan,2005-04-13,2024,Mid-Season Draft,6,2025,185,MEDIUM_FORWARD,Geelong U18/Brisbane
@@ -197,7 +197,7 @@ season,team,player_id,given_name,surname,dob,draft_year,draft_type,draft_pick,de
 2026,Carlton,CD_I1023495,Oliver,Hollands,2004-01-16,2022,National Draft,11,2023,184,MIDFIELDER,Wodonga (Vic)/Geelong Grammar (Vic)/Murray U18
 2026,Carlton,CD_I1027282,Ben,Camporeale,2006-07-21,2024,Father/Son,43,,186,MIDFIELDER,Brighton Bombers/Glenelg (SANFL)
 2026,Carlton,CD_I1027678,Billy,Wilson,2005-06-16,2023,National Draft,34,2025,183,MEDIUM_DEFENDER,Dromana Football Netball Club (Vic)/Dandenong U18
-2026,Carlton,CD_I1027903,Flynn,Riley,2004-04-05,2026,Mid-Season Draft,4,2026,209,RUCK,South Morang FC/Carlton (VFL)
+2026,Carlton,CD_I1027903,Flynn,Riley,2004-04-05,2026,Mid-Season Draft,4,2026,209,RUCK,South Morang FC/Carlton (VFL)/Carlton
 2026,Carlton,CD_I1027964,Matthew,Carroll,2005-11-28,2024,Pre-Season,,2025,190,MIDFIELDER,East Malvern (Vic)/Sandringham U18
 2026,Carlton,CD_I1028496,Harry,Charleson,2006-06-26,2024,Rookie Elevation,9,,182,MEDIUM_DEFENDER,East Point FNC/GWV Rebels U18
 2026,Carlton,CD_I1028515,Jagga,Smith,2006-01-28,2024,National Draft,3,2026,182,MIDFIELDER,Richmond JFC (Vic)/Oakleigh U18
@@ -234,7 +234,7 @@ season,team,player_id,given_name,surname,dob,draft_year,draft_type,draft_pick,de
 2026,North Melbourne,CD_I1011659,Tom,Powell,2002-03-02,2020,National Draft,13,2021,184,MEDIUM_FORWARD,Unley (SA)/Scotch College (SA)/Sturt (SANFL)
 2026,North Melbourne,CD_I1015781,Charlie,Comben,2001-07-20,2019,National Draft,31,2021,199,KEY_DEFENDER,Sale (Vic)/Catholic College Sale (Vic)/Gippsland U18
 2026,North Melbourne,CD_I1015883,Tom,Blamires,2002-08-13,2025,Pre-Season,,2026,181,MIDFIELDER,Old Brighton (Vic)/Swinburne University/Frankston (VFL)
-2026,North Melbourne,CD_I1017118,Josh,Goater,2003-06-02,2021,nationalDraft,22,2022,190,MEDIUM_DEFENDER,Sunbury (Vic)/Sunbury College (Vic)/Calder U18
+2026,North Melbourne,CD_I1017118,Josh,Goater,2003-06-02,2021,National Draft,22,2022,190,MEDIUM_DEFENDER,Sunbury (Vic)/Sunbury College (Vic)/Calder U18/North Melbourne
 2026,North Melbourne,CD_I1020930,Zac,Banch,2003-01-21,2025,Mid-Season Draft,2,2025,173,MEDIUM_FORWARD,Werribee (VFL)/North Melbourne (VFL)
 2026,North Melbourne,CD_I1020968,Jackson,Archer,2003-01-09,2021,Father/Son,59,2022,187,MEDIUM_DEFENDER,Park Orchards (Vic)/Whitefriars College (Vic)/Northern U18
 2026,North Melbourne,CD_I1020979,Cooper,Harvey,2004-07-12,2022,Father/Son,56,2023,180,MEDIUM_DEFENDER,Yarrambat (Vic)/Assumption College (Vic)/Northern U18
@@ -300,7 +300,7 @@ season,team,player_id,given_name,surname,dob,draft_year,draft_type,draft_pick,de
 2026,Port Adelaide,CD_I1028563,Christian,Moraes,2006-11-08,2024,National Draft,38,2025,183,MEDIUM_FORWARD,Knox (Vic)/Eastern U18
 2026,Port Adelaide,CD_I1029158,Xavier,Walsh,2005-09-06,2023,Rookie Elevation,13,,195,KEY_FORWARD,Mt Lawley Inglewood (WA)/East Perth (WAFL)
 2026,Port Adelaide,CD_I1029262,Will,Lorenz,2005-02-19,2023,National Draft,57,2024,186,MEDIUM_DEFENDER,Kew Rovers Football Club (Vic)/Oakleigh Chargers U18
-2026,Port Adelaide,CD_I1029603,Mitch,Zadow,2004-03-11,2025,Pre-Season,,2026,180,MEDIUM_FORWARD,Pinjarra FNC (WA)/East Fremantle (WAFL)
+2026,Port Adelaide,CD_I1029603,Mitchell,Zadow,2004-03-11,2025,Pre-Season,,2026,180,MEDIUM_FORWARD,Pinjarra FNC (WA)/East Fremantle (WAFL)
 2026,Port Adelaide,CD_I1032053,Jack,Whitlock,2006-05-16,2024,National Draft,33,2025,200,KEY_FORWARD,Shepparton FNC (Vic)/Murray U18
 2026,Port Adelaide,CD_I1032329,Balyn,O'Brien,2007-01-26,2025,Pre-Season,,2026,187,MEDIUM_DEFENDER,Norwood (SANFL)
 2026,Port Adelaide,CD_I1033049,Xavier,Bamert,2007-01-29,2026,Mid-Season Draft,5,2026,186,MEDIUM_FORWARD,East Malvern JFC/Sandringham (U18)/North Melbourne (VFL)
@@ -507,7 +507,7 @@ season,team,player_id,given_name,surname,dob,draft_year,draft_type,draft_pick,de
 2026,Essendon,CD_I1018987,Jayden,Nguyen,2006-07-27,2024,Cat B Rookie,,2025,177,MEDIUM_FORWARD,Aberfeldie (VIC)/Calder U18
 2026,Essendon,CD_I1023487,Lewis,Hayes,2004-12-17,2022,National Draft,25,2025,199,MEDIUM_DEFENDER,Lysterfield (Vic)/Rowville Secondary College (Vic)/Eastern U18
 2026,Essendon,CD_I1023515,Archie,Roberts,2005-11-18,2023,National Draft,54,2024,184,MEDIUM_DEFENDER,Hampton Rovers AFC (Vic)/Sandringham Rovers U18
-2026,Essendon,CD_I1023785,Elijah,Tsatas,2004-10-18,2022,nationalDraft,5,2023,187,MIDFIELDER,Surrey Park (Vic)/Wesley College (Vic)/Oakleigh U18
+2026,Essendon,CD_I1023785,Elijah,Tsatas,2004-10-18,2022,National Draft,5,2023,187,MIDFIELDER,Surrey Park (Vic)/Wesley College (Vic)/Oakleigh U18/Essendon
 2026,Essendon,CD_I1027168,Dyson,Sharp,2007-05-23,2025,National Draft,13,2026,187,MIDFIELDER_FORWARD,Barossa District (SA)/Central District (SANFL)
 2026,Essendon,CD_I1027284,Angus,Clarke,2006-11-02,2024,National Draft,39,2025,189,MIDFIELDER_FORWARD,East Gambier FC/Glenelg (SANFL)
 2026,Essendon,CD_I1027899,Nate,Caddy,2005-07-14,2023,National Draft,10,2024,193,KEY_FORWARD,Yarrambat JFC (Vic)/Northern Knights U18
@@ -655,7 +655,7 @@ season,team,player_id,given_name,surname,dob,draft_year,draft_type,draft_pick,de
 2026,GWS GIANTS,CD_I1032161,Logan,Smith,2006-09-24,2024,National Draft,71,,204,RUCK,Queanbeyan Tigers AFC (ACT)/GWS Giants Academy U18
 2026,GWS GIANTS,CD_I1032619,Cody,Angove,2006-05-28,2024,National Draft,24,2025,182,MEDIUM_FORWARD,Scarborough JFC (WA)/Claremont (WAFL)
 2026,GWS GIANTS,CD_I1032629,Joe,Fonti,2004-12-24,2023,National Draft,44,2024,189,MEDIUM_DEFENDER,East Fremantle JFC (WA)/Claremont (WAFL)
-2026,GWS GIANTS,CD_I1033070,Finnegan,Davis,2007-01-21,2025,National Draft,51,,187,MEDIUM_DEFENDER,Williamstown JFC (Vic)/Western Jets U18
+2026,GWS GIANTS,CD_I1033070,Finn,Davis,2007-01-21,2025,National Draft,51,,187,MEDIUM_DEFENDER,Williamstown JFC (Vic)/Western Jets U18
 2026,GWS GIANTS,CD_I1034066,Nathan,Wardius,2004-10-12,2023,Cat B Rookie,,,181,MEDIUM_FORWARD,Rand-Walbundrie-Walla (NSW)/GWS Giants (VFL)
 2026,GWS GIANTS,CD_I1036379,Oskar,Taylor,2007-08-01,2025,National Draft,15,,182,MEDIUM_DEFENDER,Upwey Tecoma JFC (Vic)/Eatern Ranges U18
 2026,GWS GIANTS,CD_I291969,Stephen,Coniglio,1993-12-15,2011,National Draft,2,2012,182,MIDFIELDER_FORWARD,Upper Swan (WA)/Swan Districts (WAFL)
